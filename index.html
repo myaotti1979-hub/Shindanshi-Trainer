@@ -670,7 +670,7 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 <script>
 (function(){
 'use strict';
-var APP_VER='v76';   // sw.js の VER と同じ値にする
+var APP_VER='v77';   // sw.js の VER と同じ値にする
 var STORE='shindan1';
 
 /* ---------- 定数 ---------- */
@@ -777,12 +777,12 @@ function renderContent(src){
 // from：どこから開いたか。1（true）＝演習、2＝2次のテキスト、3＝模試の見直し。閉じるとそこに戻る
 function openText(s,ch,sec,from,qid){
   var T=DATA.text[s];if(!T)return;from=from===true?1:(+from||0);
-  var an=qid?ancOf(s,qid):null;if(an){sec=an.sec;ch=T.secCh[an.sec];}
+  var an=qid?ancOf(s,qid):null;if(an){s=an.s;T=DATA.text[s];sec=an.sec;ch=T.secCh[an.sec];}
   if(!ch&&sec)ch=T.secCh[sec];if(!ch)return;
   UI.reader={s:s,ch:ch,sec:sec||null,from:from,fromSess:from>0,from2:from===2,q:qid||null,an:an};$('#reader').hidden=false;renderReader();rdLand();
   if(qid&&!DATA.anchor)loadAnchor().then(function(){   // 場所の表をまだ読み込んでいなかったとき：読み込めたら、その箇所へ移る
     var r=UI.reader,a=ancOf(s,qid);if(!r||r.q!==qid||r.an||!a)return;
-    r.an=a;r.sec=a.sec;r.ch=T.secCh[a.sec];renderReader();rdLand();
+    r.an=a;r.s=a.s;r.sec=a.sec;r.ch=DATA.text[a.s].secCh[a.sec];renderReader();rdLand();
   });
 }
 /* ---------- テキストの場所（v76） ----------
@@ -796,7 +796,7 @@ function loadAnchor(){
   if(!DATA.anchorP)DATA.anchorP=fetch('data/tx_anchor.json').then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}).then(function(j){DATA.anchorP=null;if(j)DATA.anchor=j;return DATA.anchor||null;});
   return DATA.anchorP;
 }
-function ancOf(s,qid){var a=DATA.anchor&&DATA.anchor[qid],T=DATA.text[s];return a&&T&&T.secCh[a[0]]?{sec:a[0],b:a[1],n:a[2]}:null;}
+function ancOf(s,qid){var a=DATA.anchor&&DATA.anchor[qid];if(!a)return null;var s2=String(a[0]).split('.')[0],T=DATA.text[s2];return T&&T.secCh[a[0]]?{s:s2,sec:a[0],b:a[1],n:a[2]}:null;}   // 別の科目の節でもよい（節の id の頭が科目）
 function bmOf(ch){var b=ST.bm&&ST.bm[ch];return b&&!b.off&&b.sec?b:null;}
 function mkOf(g){var m=ST.mk&&ST.mk[g];return {i:!!(m&&m.i),u:!!(m&&m.u)};}
 function setMk(g,k){var m=mkOf(g),o={i:m.i?1:0,u:m.u?1:0,at:Date.now()};o[k]=o[k]?0:1;if(!ST.mk)ST.mk={};ST.mk[g]=o;save();return !!o[k];}
