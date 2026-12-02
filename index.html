@@ -627,7 +627,7 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 .gt-lo{color:var(--bad)}.gt-hi{color:var(--good)}.gt-up{color:var(--good)}.gt-dn{color:var(--bad)}.gt-mu{color:var(--ink-2)}
 .gt-line{fill:none;stroke:var(--mark);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
 .gt-pt{fill:var(--mark)}.gt-pre{fill:var(--sheet);stroke:var(--ink-3);stroke-width:1.4}
-.gt-mk{fill:var(--drop)}
+.gt-mk{fill:var(--drop)}.gt-pm{fill:var(--sheet);stroke:var(--drop);stroke-width:1.6}.wk-nx-mk.up{fill:var(--good)}.wk-nx-mk.dn{fill:var(--bad)}.wk-sub{margin:14px 0 2px;font-size:13px;font-weight:700}
 .gt-pass{stroke:var(--warn);stroke-width:1;stroke-dasharray:3 3}
 .gt-base{stroke:var(--guide-soft);stroke-width:1}
 .wk-row{display:grid;grid-template-columns:minmax(0,1fr) 128px auto;align-items:center;gap:8px;padding-block:8px;border-bottom:1px dashed var(--guide)}
@@ -670,7 +670,7 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 <script>
 (function(){
 'use strict';
-var APP_VER='v78';   // sw.js の VER と同じ値にする
+var APP_VER='v79';   // sw.js の VER と同じ値にする
 var STORE='shindan1';
 
 /* ---------- 定数 ---------- */
@@ -1252,6 +1252,12 @@ function mGOf(a){   // 模試の論点ごとの [得点, 配点]
   if(a.g)return a.g;var set=DATA.mset[a.s+'-'+a.r];if(!set||mStale(a))return null;
   var o={};mGroupStats(set.items,a.ans||{},a.s).forEach(function(x){o[x.g]=[x.got,x.poss];});a.g=o;save();return o;
 }
+function pGOf(a){   // 過去問（答案用紙で採点した回）の論点ごとの [得点, 配点]。設問に論点の対応づけがある年度だけ
+  if(a.mode!=='sheet'||!a.marks)return null;var e=pastYear(a.y),se=e&&e.subjects[a.s];if(!se||!se.items)return null;
+  var o={},any=false;se.items.forEach(function(it){if(!it.t)return;any=true;var g=groupOf(it.t),v=o[g]||(o[g]=[0,0]);v[1]+=it.p;if(keyOk(it,a.marks[it.n]))v[0]+=it.p;});
+  return any?o:null;
+}
+function pyLabel(y){var e=pastYear(y);return e&&e.label?e.label:y+'年度';}
 var MG_LOAD={};
 function mGNeed(k){   // 論点ごとの得点がまだない模試の問題を読み込み、読み込めたら描き直す
   ST.mock.forEach(function(a){if((k&&a.s!==k)||a.g||mStale(a))return;var key=a.s+'-'+a.r;if(DATA.mset[key]||MG_LOAD[key])return;MG_LOAD[key]=1;
@@ -1262,29 +1268,33 @@ function gSubj(k){   // 科目の論点ごとの推移（週の軸は科目で�
   var sub=DATA.syl.subjects.filter(function(x){return x.k===k;})[0];if(!sub)return null;
   var A=gAgg(),P=gPre(A),now=weekStart(Date.now()).getTime(),first=now,G=[];
   sub.parts.forEach(function(pt){pt.groups.forEach(function(g){G.push(g);});});
-  var mk=ST.mock.filter(function(a){return a.s===k;}).sort(function(a,b){return a.at-b.at;}).map(function(a){return {a:a,g:mGOf(a)};}).filter(function(x){return x.g;});
+  var mk=ST.mock.filter(function(a){return a.s===k&&mFirst(a.r,a.s)===a;}).sort(function(a,b){return a.at-b.at;}).map(function(a){return {a:a,g:mGOf(a)};}).filter(function(x){return x.g;});   // 模試は各回の1回目（受け直しは同じ問題の2回目なので入れない）
   G.forEach(function(g){var o=A[g.id];if(o)Object.keys(o.W).forEach(function(w){first=Math.min(first,+w);});});
+  var pk=ST.past.filter(function(a){return a.s===k;}).sort(function(a,b){return a.at-b.at;}).map(function(a){return {a:a,g:pGOf(a)};}).filter(function(x){return x.g;});
   mk.forEach(function(x){first=Math.min(first,weekStart(x.a.at).getTime());});
+  pk.forEach(function(x){first=Math.min(first,weekStart(x.a.at).getTime());});
   var nW=Math.max(4,Math.min(GT_W,Math.round((now-first)/WK)+1)),w0=now-(nW-1)*WK,hasPre=false;
   var rows=G.map(function(g){
-    var o=A[g.id]||{W:{},D:{}},pre=(P[g.id]||[0,0]).slice(),pts=[],acc=[0,0],rec=[0,0],prv=[0,0],ms=[];
+    var o=A[g.id]||{W:{},D:{}},pre=(P[g.id]||[0,0]).slice(),pts=[],acc=[0,0],rec=[0,0],prv=[0,0],ms=[],ps=[];
     Object.keys(o.W).forEach(function(w){if(+w<w0){pre[0]+=o.W[w][0];pre[1]+=o.W[w][1];}});   // 軸より前の週は「以前」にまとめる
     for(var i=0;i<nW;i++){var x=o.W[w0+i*WK];
       if(x){acc[0]+=x[0];acc[1]+=x[1];if(i>=nW-4){rec[0]+=x[0];rec[1]+=x[1];}else if(i>=nW-8){prv[0]+=x[0];prv[1]+=x[1];}}
       if(acc[0]>=4||(i===nW-1&&acc[0]>0)){pts.push({i:i,n:acc[0],r:acc[1]/acc[0]});acc=[0,0];}}   // 4問たまるごとに1点（少ない週は次の週とまとめる）
     mk.forEach(function(x){var v=x.g[g.id];if(!v||!v[1])return;var i=Math.round((weekStart(x.a.at).getTime()-w0)/WK);ms.push({i:Math.max(-1,i),r:v[0]/v[1],at:x.a.at,rd:x.a.r});});
+    pk.forEach(function(x){var v=x.g[g.id];if(!v||!v[1])return;var i=Math.round((weekStart(x.a.at).getTime()-w0)/WK);ps.push({i:Math.max(-1,i),r:v[0]/v[1],at:x.a.at,y:x.a.y});});
     if(pre[0]>=3)hasPre=true;
     var rr=rec[0]>=3?rec[1]/rec[0]:null,rp=prv[0]>=3?prv[1]/prv[0]:(pre[0]>=3?pre[1]/pre[0]:null);
-    var M=[];if(pre[0]>=3)M.push({i:-1,k:0,r:pre[1]/pre[0]});ms.forEach(function(m){M.push({i:m.i,k:1,r:m.r});});pts.forEach(function(p){M.push({i:p.i,k:2,r:p.r});});
+    var M=[];if(pre[0]>=3)M.push({i:-1,k:0,r:pre[1]/pre[0]});ms.forEach(function(m){M.push({i:m.i,k:1,r:m.r});});ps.forEach(function(m){M.push({i:m.i,k:1,r:m.r});});pts.forEach(function(p){M.push({i:p.i,k:2,r:p.r});});
     M.sort(function(a,b){return a.i-b.i||a.k-b.k;});
     var last=rr!=null?rr:M.length?M[M.length-1].r:null,wasWeak=M.slice(0,-1).some(function(m){return m.r<GT_PASS;});
-    return {g:g,pre:pre,pts:pts,ms:ms,rec:rec,rr:rr,rp:rp,last:last,st:last==null?'none':last<GT_PASS?'weak':wasWeak?'fixed':'ok'};
+    return {g:g,pre:pre,pts:pts,ms:ms,ps:ps,rec:rec,rr:rr,rp:rp,last:last,st:last==null?'none':last<GT_PASS?'weak':wasWeak?'fixed':'ok'};
   });
   return {k:k,nW:nW,w0:w0,hasPre:hasPre,rows:rows};
 }
 function gAria(row){var a=[];
   if(row.rr!=null)a.push('直近4週の演習 '+gPc(row.rr)+'%（'+row.rec[0]+'問）');else if(row.last!=null)a.push('いま '+gPc(row.last)+'%');
   if(row.ms.length){var m=row.ms[row.ms.length-1];a.push('模試 '+gPc(m.r)+'%（'+md(new Date(m.at))+'）');}
+  if(row.ps&&row.ps.length){var p=row.ps[row.ps.length-1];a.push('過去問 '+gPc(p.r)+'%（'+pyLabel(p.y)+'）');}
   if(row.pre[0]>=3)a.push('記録を始める前 '+gPc(row.pre[1]/row.pre[0])+'%');
   return row.g.n+'。'+(a.join('、')||'記録なし');}
 function gSpark(T,row){
@@ -1296,11 +1306,13 @@ function gSpark(T,row){
   if(P.length>1)s+='<polyline class="gt-line" points="'+P.map(function(p){return p.x.toFixed(1)+','+p.y.toFixed(1);}).join(' ')+'"/>';
   P.forEach(function(p,j){s+=p.pre?'<circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="2.6" class="gt-pre"/>':'<circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="'+(j===P.length-1?3:2.2)+'" class="gt-pt"/>';});
   row.ms.forEach(function(m){var x=X(m.i),y=Yv(m.r);s+='<path d="M'+x.toFixed(1)+' '+(y-3.8).toFixed(1)+'l3.8 3.8l-3.8 3.8l-3.8-3.8z" class="gt-mk"/>';});
+  (row.ps||[]).forEach(function(m){var x=X(m.i),y=Yv(m.r);s+='<rect x="'+(x-3.1).toFixed(1)+'" y="'+(y-3.1).toFixed(1)+'" width="6.2" height="6.2" class="gt-pm"/>';});
   return '<svg class="gt-svg" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(gAria(row))+'">'+s+'</svg>';
 }
 function gRowHTML(T,row){
   var d=row.rr!=null&&row.rp!=null?Math.round((row.rr-row.rp)*100):null;
-  var sub=row.rr!=null?'直近4週 '+row.rec[0]+'問':row.ms.length&&row.ms[row.ms.length-1].i>=T.nW-4?'直近は模試だけ':'直近4週は未回答';
+  var rM=row.ms.some(function(m){return m.i>=T.nW-4;}),rP=(row.ps||[]).some(function(m){return m.i>=T.nW-4;});
+  var sub=row.rr!=null?'直近4週 '+row.rec[0]+'問':rM&&rP?'直近は模試と過去問だけ':rM?'直近は模試だけ':rP?'直近は過去問だけ':'直近4週は未回答';
   return '<div class="gt-row"><div class="gt-n"><span>'+esc(row.g.n)+'</span><small>'+sub+'</small>'+(row.st==='weak'?'<span class="gt-st weak">要補強</span>':row.st==='fixed'?'<span class="gt-st fixed">補強できた</span>':'')+'</div>'
    +gSpark(T,row)
    +'<div class="gt-v"><b class="'+(row.last<GT_PASS?'gt-lo':'gt-hi')+'">'+gPc(row.last)+'%</b>'+(d?'<small class="'+(d>0?'gt-up':'gt-dn')+'">'+(d>0?'▲':'▼')+Math.abs(d)+'</small>':'')+'</div></div>';
@@ -1316,14 +1328,14 @@ function gTrendSec(k){
   return h+'<p class="fine">'+(wk?'60%未満の論点が'+wk+'つあります（弱い順）。':'いま60%未満の論点はありません。')+(fx?'以前は60%未満だった論点のうち'+fx+'つが、60%以上になりました。':'')+'</p>'
    +'<div class="gt-row gt-ax" aria-hidden="true"><span></span><div class="gt-axl"><span>'+(T.hasPre?'以前':md(new Date(T.w0))+'の週')+'</span><span>今週</span></div><span></span></div>'
    +R.map(function(r){return gRowHTML(T,r);}).join('')
-   +'<div class="legend"><span>● 演習の正答率（4問ずつ）</span><span>◆ 模試の得点率</span>'+(T.hasPre?'<span>○ 記録を始める前の累計</span>':'')+'<span>点線＝60%</span><span>右の数字＝直近4週の演習（なければ最新の記録）。▲▼は前の4週との差</span></div>'
+   +'<div class="legend"><span>● 演習の正答率（4問ずつ）</span><span>◆ 模試の得点率（各回の1回目）</span>'+(T.rows.some(function(r){return r.ps.length;})?'<span>■ 過去問の得点率（答案用紙で採点した回）</span>':'')+(T.hasPre?'<span>○ 記録を始める前の累計</span>':'')+'<span>点線＝60%</span><span>右の数字＝直近4週の演習（なければ最新の記録）。▲▼は前の4週との差</span></div>'
    +(none?'<p class="fine">まだ記録のない論点：'+none+'</p>':'')+'</section>';
 }
 /* 弱点の補強：前回の模試（模試がまだの科目は、4週より前の演習）で60%未満だった論点の、その後の演習の正答率 */
 function weakRows(){
   var A=gAgg(),P=gPre(A),cut=ymd(new Date(Date.now()-28*DAY)),rows=[],any=false;
   SUBJ.forEach(function(sx){var k=sx.k,sub=DATA.syl.subjects.filter(function(x){return x.k===k;})[0];if(!sub)return;
-    var mk=ST.mock.filter(function(a){return a.s===k;}).map(function(a){return {a:a,g:mGOf(a)};}).filter(function(x){return x.g;}).sort(function(a,b){return b.a.at-a.a.at;})[0];
+    var mk=ST.mock.filter(function(a){return a.s===k&&mFirst(a.r,a.s)===a;}).map(function(a){return {a:a,g:mGOf(a)};}).filter(function(x){return x.g;}).sort(function(a,b){return b.a.at-a.a.at;})[0];   // 受け直しは同じ問題の2回目なので、各回の1回目で決める
     sub.parts.forEach(function(pt){pt.groups.forEach(function(g){var o=A[g.id]||{D:{}},B,n=0,c=0;
       if(mk){var v=mk.g[g.id];if(!v||!v[1])return;any=true;B=v[0]/v[1];var d0=ymd(new Date(mk.a.at));Object.keys(o.D).forEach(function(d){if(d>=d0){n+=o.D[d][0];c+=o.D[d][1];}});}
       else{var pre=P[g.id]||[0,0],bn=pre[0],bc=pre[1];Object.keys(o.D).forEach(function(d){if(d<cut){bn+=o.D[d][0];bc+=o.D[d][1];}else{n+=o.D[d][0];c+=o.D[d][1];}});
@@ -1344,17 +1356,54 @@ function wkBar(r){
   var t=gPc(r.B)+'% → '+(r.A!=null?gPc(r.A)+'%（'+r.n+'問）':'未回答');
   return '<div class="wk-b"><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc((r.src==='m'?'模試 ':'以前の演習 ')+t)+'">'+s+'</svg><span class="'+(r.A==null?'gt-mu':r.A>=GT_PASS?'gt-hi':'gt-lo')+'">'+t+'</span></div>';
 }
+/* 前の模試の弱点の、次の模試での得点率：最新の1つ前の模試（各回の1回目）で60%未満だった論点の、最新の模試での得点率と、そのあいだの演習 */
+function weakNextRows(){
+  var A=gAgg(),rows=[];
+  SUBJ.forEach(function(sx){var k=sx.k,sub=DATA.syl.subjects.filter(function(x){return x.k===k;})[0];if(!sub)return;
+    var L=ST.mock.filter(function(a){return a.s===k&&mFirst(a.r,a.s)===a;}).map(function(a){return {a:a,g:mGOf(a)};}).filter(function(x){return x.g;}).sort(function(a,b){return a.a.at-b.a.at;});   // 各回の1回目だけ（受け直しは同じ問題の2回目なので使わない）
+    if(L.length<2)return;
+    var m0=L[L.length-2],later=L.slice(L.length-1),d0=ymd(new Date(m0.a.at));
+    sub.parts.forEach(function(pt){pt.groups.forEach(function(g){var v=m0.g[g.id];if(!v||!v[1])return;var B=v[0]/v[1];if(B>=GT_PASS)return;
+      var nx=later.filter(function(x){var w=x.g[g.id];return w&&w[1];})[0],N=nx?nx.g[g.id][0]/nx.g[g.id][1]:null,d1=ymd(new Date(later[0].a.at)),o=A[g.id]||{D:{}},n=0,c=0;
+      Object.keys(o.D).forEach(function(d){if(d>=d0&&d<d1){n+=o.D[d][0];c+=o.D[d][1];}});
+      rows.push({s:k,g:g,B:B,rd:m0.a.r,N:N,nr:later[0].a.r,A:n>=3?c/n:null,n:n});});});
+  });
+  function rk(r){return r.N==null?1:r.N<GT_PASS?0:2;}   // 次の模試でも60%未満 → 次の模試に出なかった → 60%以上 の順
+  rows.sort(function(a,b){return rk(a)-rk(b)||a.B-b.B;});
+  return rows;
+}
+function wkBar2(r){
+  var W=120,H=22,L=6,R=6,y=11,X=function(v){return (L+(W-L-R)*v).toFixed(1);};
+  var s='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y+'" y2="'+y+'" class="gt-base"/><line x1="'+X(GT_PASS)+'" x2="'+X(GT_PASS)+'" y1="3" y2="19" class="gt-pass"/>';
+  if(r.N!=null)s+='<line x1="'+X(r.B)+'" x2="'+X(r.N)+'" y1="'+y+'" y2="'+y+'" class="wk-seg '+(r.N>=GT_PASS?'up':r.N>r.B?'mid':'dn')+'"/>';
+  s+='<path d="M'+X(r.B)+' '+(y-4)+'l4 4l-4 4l-4-4z" class="gt-mk"/>';
+  if(r.A!=null)s+='<circle cx="'+X(r.A)+'" cy="'+y+'" r="2.6" class="gt-pt"/>';
+  if(r.N!=null)s+='<path d="M'+X(r.N)+' '+(y-5.5)+'l5.5 5.5l-5.5 5.5l-5.5-5.5z" class="wk-nx-mk '+(r.N>=GT_PASS?'up':'dn')+'"/>';
+  var t=gPc(r.B)+'% → '+(r.N!=null?gPc(r.N)+'%':'出題なし');
+  var lab='前の模試 '+gPc(r.B)+'%'+(r.A!=null?'、あいだの演習 '+gPc(r.A)+'%（'+r.n+'問）':'')+'、次の模試 '+(r.N!=null?gPc(r.N)+'%':'出題なし');
+  return '<div class="wk-b"><svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(lab)+'">'+s+'</svg><span class="'+(r.N==null?'gt-mu':r.N>=GT_PASS?'gt-hi':'gt-lo')+'">'+t+'</span></div>';
+}
+function wkNextHTML(NX){
+  if(!NX.length)return '';
+  var up=NX.filter(function(r){return r.N!=null&&r.N>=GT_PASS;}).length,lo=NX.filter(function(r){return r.N!=null&&r.N<GT_PASS;}).length,ns=NX.length-up-lo,MAXN=8;
+  return '<div class="wk-sub">前の模試の弱点は、次の模試で</div>'
+   +'<p class="fine">1つ前の模擬試験（各回の1回目）で60%未満だった論点の、いちばん新しい模試での得点率と、そのあいだの演習の正答率です。60%以上になった論点：'+up+'、60%未満のまま：'+lo+(ns?'、新しい模試に出題なし：'+ns:'')+'。</p>'
+   +NX.slice(0,MAXN).map(function(r){return '<div class="wk-row wk-nx"><div class="wk-n"><small>'+esc(SN[r.s].sh)+'・'+rLabel(r.rd)+'→'+rLabel(r.nr)+'</small><span>'+esc(r.g.n)+'</span></div>'+wkBar2(r)+'<button class="btn small" type="button" data-act="drill-group" data-g="'+r.g.id+'">演習</button></div>';}).join('')
+   +(NX.length>MAXN?'<p class="fine">ほか'+(NX.length-MAXN)+'論点（次の模試でも60%未満の論点から'+MAXN+'まで表示）</p>':'')
+   +'<div class="legend"><span>◆ 前の模試</span><span>● あいだの演習</span><span>大きい◆ 次の模試</span><span>点線＝60%</span></div>';
+}
 function weakSec(){
   mGNeed();
-  var W=weakRows(),R=W.rows,h='<section class="sec" id="weak"><div class="sec-h"><span>弱点の補強</span></div>';
-  if(!R.length)return h+'<p class="fine">'+(W.any?'60%未満の論点はありません。':'演習を解いたり模擬試験を受けたりすると、60%未満だった論点が、その後の演習で補強できているかをここに出します。')+'</p></section>';
+  var W=weakRows(),R=W.rows,NX=weakNextRows(),h='<section class="sec" id="weak"><div class="sec-h"><span>弱点の補強</span></div>';
+  if(!R.length&&!NX.length)return h+'<p class="fine">'+(W.any?'60%未満の論点はありません。':'演習を解いたり模擬試験を受けたりすると、60%未満だった論点が、その後の演習や次の模試で補強できているかをここに出します。')+'</p></section>';
+  if(!R.length)return h+'<p class="fine">いま60%未満の論点はありません。</p>'+wkNextHTML(NX)+'</section>';
   var fx=R.filter(function(r){return r.A!=null&&r.A>=GT_PASS;}).length,MAX=12;
   h+='<div class="kpis"><div class="stat"><span class="k">補強できた</span><span class="v">'+fx+'<small>論点</small></span><span class="fine">その後の演習で60%以上</span></div><div class="stat"><span class="k">まだ</span><span class="v">'+(R.length-fx)+'<small>論点</small></span><span class="fine">60%未満、または未回答</span></div></div>'
-   +'<p class="fine">前回の模擬試験（模試がまだの科目は、4週より前の演習）で60%未満だった論点と、その後の演習の正答率です（3問以上解いた論点）。科目の論点表を開くと、論点ごとの推移を見られます。</p>'
+   +'<p class="fine">前回の模擬試験（各回の1回目。模試がまだの科目は、4週より前の演習）で60%未満だった論点と、その後の演習の正答率です（3問以上解いた論点）。科目の論点表を開くと、論点ごとの推移を見られます。</p>'
    +R.slice(0,MAX).map(function(r){return '<div class="wk-row"><div class="wk-n"><small>'+esc(SN[r.s].sh)+(r.src==='m'?'・'+rLabel(r.rd)+'の模試':'・以前の演習')+'</small><span>'+esc(r.g.n)+'</span></div>'+wkBar(r)+'<button class="btn small" type="button" data-act="drill-group" data-g="'+r.g.id+'">演習</button></div>';}).join('')
    +(R.length>MAX?'<p class="fine">ほか'+(R.length-MAX)+'論点（弱い順に'+MAX+'まで表示）</p>':'')
-   +'<div class="legend"><span>◆ 模試</span><span>○ 以前の演習</span><span>● その後の演習</span><span>点線＝60%</span></div></section>';
-  return h;
+   +'<div class="legend"><span>◆ 模試</span><span>○ 以前の演習</span><span>● その後の演習</span><span>点線＝60%</span></div>';
+  return h+wkNextHTML(NX)+'</section>';
 }
 function groupAcc(k){
   var m={};(DATA.q[k]||[]).forEach(function(q){var r=ST.srs[q.id];if(!r||!r.att)return;var g=groupOf(q.t);var o=m[g]||(m[g]={a:0,c:0});o.a+=r.att;o.c+=r.cor||0;});
