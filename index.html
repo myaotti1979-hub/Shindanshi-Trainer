@@ -627,7 +627,7 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 .gt-lo{color:var(--bad)}.gt-hi{color:var(--good)}.gt-up{color:var(--good)}.gt-dn{color:var(--bad)}.gt-mu{color:var(--ink-2)}
 .gt-line{fill:none;stroke:var(--mark);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
 .gt-pt{fill:var(--mark)}.gt-pre{fill:var(--sheet);stroke:var(--ink-3);stroke-width:1.4}
-.gt-mk{fill:var(--drop)}.gt-pm{fill:var(--sheet);stroke:var(--drop);stroke-width:1.6}.wk-nx-mk.up{fill:var(--good)}.wk-nx-mk.dn{fill:var(--bad)}.wk-sub{margin:14px 0 2px;font-size:13px;font-weight:700}
+.gt-mk{fill:var(--drop)}.conf-re{display:block;font-size:12px;font-weight:400;color:var(--ink-3)}.gt-pm{fill:var(--sheet);stroke:var(--drop);stroke-width:1.6}.wk-nx-mk.up{fill:var(--good)}.wk-nx-mk.dn{fill:var(--bad)}.wk-sub{margin:14px 0 2px;font-size:13px;font-weight:700}
 .gt-pass{stroke:var(--warn);stroke-width:1;stroke-dasharray:3 3}
 .gt-base{stroke:var(--guide-soft);stroke-width:1}
 .wk-row{display:grid;grid-template-columns:minmax(0,1fr) 128px auto;align-items:center;gap:8px;padding-block:8px;border-bottom:1px dashed var(--guide)}
@@ -670,7 +670,7 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 <script>
 (function(){
 'use strict';
-var APP_VER='v79';   // sw.js の VER と同じ値にする
+var APP_VER='v80';   // sw.js の VER と同じ値にする
 var STORE='shindan1';
 
 /* ---------- 定数 ---------- */
@@ -1574,13 +1574,13 @@ function renderSession(){
   if(isTF(q)){
     h+='<div class="ox" role="group" aria-label="解答">';
     [true,false].forEach(function(v){var on=s.pick===v,ans=rev&&q.a===v;
-      h+='<button class="bub big'+(on?' on':'')+(ans?' ans':'')+'" type="button" data-act="pick" data-v="'+(v?1:0)+'"'+(s.phase!=='answer'?' disabled':'')+' aria-pressed="'+on+'" aria-label="'+(v?'正しい（○）':'誤り（×）')+'">'+(v?ICON_O:ICON_X)+'</button>';});
+      h+='<button class="bub big'+(on?' on':'')+(ans?' ans':'')+'" type="button" data-act="pick" data-v="'+(v?1:0)+'"'+(s.phase!=='answer'&&s.phase!=='conf'?' disabled':'')+' aria-pressed="'+on+'" aria-label="'+(v?'正しい（○）':'誤り（×）')+'">'+(v?ICON_O:ICON_X)+'</button>';});
     h+='</div>';
   } else {
     h+='<div class="choices" role="group" aria-label="選択肢">'+q.ch.map(function(c,i){var on=s.pick===i,ans=rev&&q.a===i;
-      return '<button class="choice'+(on?' on':'')+(ans?' ans':'')+'" type="button" data-act="pick" data-v="'+i+'"'+(s.phase!=='answer'?' disabled':'')+' aria-pressed="'+on+'"><span class="lt">'+LT[i]+'</span><span>'+esc(c)+(rev&&q.ce&&q.ce[i]?'<span class="ce">'+esc(q.ce[i])+'</span>':'')+'</span></button>';}).join('')+'</div>';
+      return '<button class="choice'+(on?' on':'')+(ans?' ans':'')+'" type="button" data-act="pick" data-v="'+i+'"'+(s.phase!=='answer'&&s.phase!=='conf'?' disabled':'')+' aria-pressed="'+on+'"><span class="lt">'+LT[i]+'</span><span>'+esc(c)+(rev&&q.ce&&q.ce[i]?'<span class="ce">'+esc(q.ce[i])+'</span>':'')+'</span></button>';}).join('')+'</div>';
   }
-  if(s.phase==='conf')h+='<div class="confwrap"><p class="conf-q">自信はどのくらい？</p><div class="conf"><button class="btn" type="button" data-act="conf" data-c="sure">確信</button><button class="btn" type="button" data-act="conf" data-c="unsure">迷った</button><button class="btn" type="button" data-act="conf" data-c="guess">勘</button></div></div>';
+  if(s.phase==='conf')h+='<div class="confwrap"><p class="conf-q">自信はどのくらい？<small class="conf-re">選び直すときは、選択肢を押す</small></p><div class="conf"><button class="btn" type="button" data-act="conf" data-c="sure">確信</button><button class="btn" type="button" data-act="conf" data-c="unsure">迷った</button><button class="btn" type="button" data-act="conf" data-c="guess">勘</button></div></div>';
   if(rev){
     var ansTxt=isTF(q)?(q.a?'○':'×'):LT[q.a];
     h+='<div class="res '+(ok?'ok':'ng')+'" aria-live="polite"><div class="res-h">'+(ok?'正解':'不正解')+'<span class="res-a">正しくは '+ansTxt+'</span></div><p>'+esc(q.e)+'</p>'+(q.x?'<div class="res-x">'+renderContent(q.x)+'</div>':'')+(q.ref?'<p class="ref">根拠：'+esc(q.ref)+'</p>':'')
@@ -1606,7 +1606,7 @@ function sessDone(s){
   h+='</div></div><div class="p-foot two gut"><button class="btn ghost" type="button" data-act="s-done">閉じる</button>'+nx+'</div>';
   return h;
 }
-function pick(v){var s=UI.sess;if(!s||s.phase!=='answer')return;s.pick=v;s.phase='conf';renderSession();}
+function pick(v){var s=UI.sess;if(!s||(s.phase!=='answer'&&s.phase!=='conf'))return;s.pick=v;s.phase='conf';renderSession();}   // 自信を選ぶまでは選び直せる
 function answerConf(conf){
   var s=UI.sess;if(!s||s.phase!=='conf')return;
   var id=s.q[s.i],q=DATA.qById[id];if(!q)return;
