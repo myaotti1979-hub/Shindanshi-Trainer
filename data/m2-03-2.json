@@ -1,0 +1,409 @@
+{
+ "id": "m2-03-2",
+ "r": 3,
+ "j": 2,
+ "theme": "地方都市の旅行会社：店頭の相談・旅の会・山あいの集落",
+ "yoken": [
+  "B社は、X県Y市で旅行業を営んでいる。資本金は1,000万円で、従業員は、社長、経理を担う社長の妻、ツアーの企画とホームページ（HP）を担う社長の長女、店頭の担当3名、団体旅行の営業2名、パートタイムの事務1名の計9名である。B社は、国内の旅行を自ら企画して参加者を募ることのできる旅行業の登録を受けている。事業は、企業や地域の団体の旅行の手配（団体旅行）、店頭で受ける個人の旅行の手配（個人旅行）、B社が自ら企画するバスツアーの3つである。2025年度の取扱額（客から受け取る旅行代金の総額）は約3億4,500万円で、事業ごとの推移は図1のとおりである。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 139\" role=\"img\" aria-label=\"図1　事業ごとの取扱額の推移\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"44.9\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">図1　事業ごとの取扱額の推移（百万円）</text><path d=\"M1 22L359 22\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><text x=\"75.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">事業</text><text x=\"185.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2015年度</text><text x=\"255.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2019年度</text><text x=\"325.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2025年度</text><text x=\"6\" y=\"61.5\" font-size=\"11.5\" style=\"fill:currentColor\">団体旅行</text><text x=\"214\" y=\"61.5\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">450</text><text x=\"284\" y=\"61.5\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">400</text><text x=\"354\" y=\"61.5\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">210</text><path d=\"M1 68.8L359 68.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"84.4\" font-size=\"11.5\" style=\"fill:currentColor\">個人旅行（店頭の手配）</text><text x=\"214\" y=\"84.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">190</text><text x=\"284\" y=\"84.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">150</text><text x=\"354\" y=\"84.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">95</text><path d=\"M1 91.7L359 91.7\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"107.3\" font-size=\"11.5\" style=\"fill:currentColor\">自社で企画するツアー</text><text x=\"214\" y=\"107.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">55</text><text x=\"284\" y=\"107.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">62</text><text x=\"354\" y=\"107.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">40</text><path d=\"M1 114.6L359 114.6\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"130.2\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">合計</text><text x=\"214\" y=\"130.2\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">695</text><text x=\"284\" y=\"130.2\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">612</text><text x=\"354\" y=\"130.2\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">345</text><path d=\"M1 45.9L359 45.9\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M150 22L150 136.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M220 22L220 136.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M290 22L290 136.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"136.5\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>",
+  "Y市はX県の北部にある人口約9万人の市で、県庁所在地のZ市（人口約46万人）とは鉄道で40分ほどで結ばれている。B社の本社を兼ねた店舗は、Y駅から歩いて3分の商店街の中にある。市の東部は山あいで、棚田と柿の畑が広がる集落がある。Y市では65歳以上の人の割合が35％を超え、若い世代には、Z市に通勤する人や、Z市に移り住む人が多い。Y駅とZ市の間には、朝夕は1時間に2本ほどの列車が走る。",
+  "B社は、1976年に社長の父が創業した。地元の企業の社員旅行、農協の旅行、学校の修学旅行などを手配して取引を広げ、1990年代には取扱額の7割ほどを団体旅行が占めていた。団体旅行では、地元のバス会社から運転手付きの貸切バスを借り、県の内外の宿や飲食店とも長く取引を続けてきた。団体旅行の営業2名は今も市内の企業や学校を回っているが、修学旅行は、市内の小中学校が統合で減ったこともあり、取り扱う学校の数が少なくなった。",
+  "現社長は、Z市の旅行会社で3年働いた後、1993年にB社に入社し、2009年に社長に就いた。入社した頃から町内会や老人クラブの旅行に自ら添乗し、歩く距離を短くする、1時間半ごとに休憩を入れる、段差の少ない宿を選ぶ、やわらかい食事を宿に頼む、といった行程を組んできた。参加者からは「B社の旅は疲れない」と言われ、同じ団体から毎年のように依頼が続いた。社長と団体旅行の営業2名は、添乗に必要な資格を持っている。添乗しない個人旅行でも、旅行中の客から電話があれば、宿や交通機関に連絡して対応している。",
+  "2010年代に入ると、インターネットの予約サイトで宿や航空券を予約する人が増え、店頭での個人旅行の手配は減っていった。予約サイトは24時間使え、宿の空き具合がすぐに分かり、利用額に応じたポイントも付き、宿の口コミも読める。2020年には感染症の流行で団体旅行がほとんどなくなった。2023年度から団体旅行は戻り始めたものの、企業の社員旅行や町内会の旅行には、再開されないものが多い。2024年の春には、Y駅前にあった大手の旅行会社の店舗が閉店した。",
+  "B社は2010年に、B社の旅行に参加した客が無料で入会できる「旅の会」を始めた。会員には年4回、紙の会報を郵送し、B社が企画する日帰りや1泊のバスツアーを案内している。ツアーには社長か団体旅行の営業が添乗する。バスは地元のバス会社から借りている。行程は、朝7時にY駅前を出発し、名所を4〜5か所巡るものが多く、会を始めた頃からほとんど変えていない。代金は、日帰りのツアーは1万円台、1泊のツアーは3万〜4万円台のものが多い。1泊のツアーは2人1室を基本とし、1人で参加すると1人部屋の追加料金がかかる。会報は会員にだけ届き、店頭には次のツアーの案内を貼り出している。",
+  "会を始めた2010年には、会員の平均年齢は64歳だった。現在の会員は約1,100人で、平均年齢は73歳である。会員からは、会報に載るツアーの写真を楽しみにしているという声が多い。2025年度には約90人が退会した。退会の申し出を受けた際に理由を尋ねると、「長い距離を歩けなくなった」「朝が早いのがつらい」「夫（妻）を亡くし、1人では参加しにくい」という答えが多かった。退会していない会員にも、1泊のツアーには参加せず、日帰りのツアーだけに参加する人が増えている。ツアーの参加者は、2019年度の延べ2,500人から、2025年度は延べ1,600人に減った。",
+  "店頭では、平日の10時から18時まで、3名の担当が予約なしで相談を受けている。担当は、客の話を聞きながら宿や交通機関を調べ、行程の案を示す。相談は1件あたり平均で40分ほどかかる。店頭には、宿や観光地のパンフレットを並べている。相談の件数と、相談を受けた客がB社で旅行を予約した件数は、図2のとおりである。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 178\" role=\"img\" aria-label=\"図2　店頭の相談の件数と予約\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"60.8\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">図2　店頭の相談の件数と予約（件）</text><path d=\"M1 22L359 22\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><text x=\"40.0\" y=\"45.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">客の年代</text><text x=\"115.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">相談</text><text x=\"115.0\" y=\"53.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2023年度</text><text x=\"185.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">相談</text><text x=\"185.0\" y=\"53.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2025年度</text><text x=\"255.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">うち予約</text><text x=\"255.0\" y=\"53.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2025年度</text><text x=\"325.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">予約の割合</text><text x=\"325.0\" y=\"53.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2025年度</text><text x=\"6\" y=\"77.4\" font-size=\"11.5\" style=\"fill:currentColor\">20〜30代</text><text x=\"144\" y=\"77.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">70</text><text x=\"214\" y=\"77.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">80</text><text x=\"284\" y=\"77.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">12</text><text x=\"354\" y=\"77.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">15%</text><path d=\"M1 84.7L359 84.7\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"100.3\" font-size=\"11.5\" style=\"fill:currentColor\">40〜50代</text><text x=\"144\" y=\"100.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">210</text><text x=\"214\" y=\"100.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">240</text><text x=\"284\" y=\"100.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">60</text><text x=\"354\" y=\"100.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">25%</text><path d=\"M1 107.6L359 107.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"123.2\" font-size=\"11.5\" style=\"fill:currentColor\">60代</text><text x=\"144\" y=\"123.2\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">90</text><text x=\"214\" y=\"123.2\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">200</text><text x=\"284\" y=\"123.2\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">120</text><text x=\"354\" y=\"123.2\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">60%</text><path d=\"M1 130.5L359 130.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"146.1\" font-size=\"11.5\" style=\"fill:currentColor\">70代以上</text><text x=\"144\" y=\"146.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">300</text><text x=\"214\" y=\"146.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">280</text><text x=\"284\" y=\"146.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">224</text><text x=\"354\" y=\"146.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">80%</text><path d=\"M1 153.4L359 153.4\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"169.0\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">合計</text><text x=\"144\" y=\"169.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">670</text><text x=\"214\" y=\"169.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">800</text><text x=\"284\" y=\"169.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">416</text><text x=\"354\" y=\"169.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">52%</text><path d=\"M1 61.8L359 61.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M80 22L80 175.3\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M150 22L150 175.3\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M220 22L220 175.3\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M290 22L290 175.3\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"175.3\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>",
+  "40〜50代の客の相談には、親の米寿の祝いや法事を兼ねた旅行など、高齢の親を連れた家族旅行が多い。こうした客は、宿の段差や手すり、大浴場の様子、食事のやわらかさ、駅での乗り換えの距離などを細かく尋ね、担当が調べて答えるのに1時間を超えることもある。説明を聞いた後、宿の名前を書き留めて帰る客もいる。",
+  "20〜30代の客の相談は、友人との旅行や海外旅行が多い。スマートフォンで宿の口コミや写真を見せながら、行き方や現地の様子を尋ねることが多く、その多くは「自分で予約する」と言って帰る。60代の客は夫婦で来店することが多く、定年を迎えて時間ができたという人が多い。街歩きや山歩きなど、自分の足で歩いて回る旅行の相談が目立つ。60代の客には、閉店した大手の店舗を使っていた人も多い。",
+  "長女は、Z市の旅行会社で日帰りのバスツアーの企画を5年担当した後、2021年にB社に入社した。HPを作り直してツアーの申し込みをHPでも受け付けるようにし、SNSではツアーの様子を発信している。SNSの投稿を見ているのはZ市などに住む20〜40代が多い。反応が多いのは、ツアーで訪れた農村の景色や郷土の料理の写真で、「子どもを連れて参加できるツアーはないか」という問い合わせも何件か寄せられた。HPで予約できるのは、B社が企画するツアーだけである。",
+  "市の東部の集落では、5月に田植え、9月に稲刈りが行われ、そのころの棚田は見ごたえがある。11月には柿の収穫と干し柿づくりが行われる。棚田のある斜面からは、市の中心部とその先の山並みが見渡せる。秋には、棚田を撮影するために車で訪れる人も多い。2024年には住民のグループが営業の許可を得て、古民家で週末に昼食を出す店を開いた（予約制で20人まで）。ただ、集落には泊まれる施設がなく、Y駅から集落までの路線バスは1日4本で、集落の中の道は坂が多い。",
+  "集落の農家は、多くが70歳を超えている。後継ぎのいない農家もあり、耕されなくなった田も出てきた。農家からは、「都会の人に田植えや収穫を体験してもらいたいが、受け入れの段取りも、人を集める方法も分からない」という声が聞かれる。市も、集落を訪れる人を増やしたいと考えており、2025年度に集落の案内のパンフレットを作ってY駅の観光案内所に置いたほか、協力する事業者を探している。",
+  "B社の収入は、予約を受けた宿や交通機関から受け取る手数料と、自ら企画するツアーの利益からなる。手数料は、宿泊や交通の代金に一定の割合を掛けた額である。店頭の相談は無料で、相談を受けた客がB社で予約しなければ、B社の収入にはならない。社長と団体旅行の営業は、添乗で訪れた宿の段差や手すり、トイレの場所などを書き留めたノートを作り、店頭の担当とも共有している。",
+  "社長は、「足腰が弱っても、旅をあきらめない人を増やしたい」と考えている。長女は、「Y市の良さを、市の外の人にも知ってもらいたい」と話す。一方で社長は、店頭の相談に多くの時間をかけているのに、それが予約に結びつかないことに悩んでいる。そこでB社は、中小企業診断士に助言を求めた。"
+ ],
+ "gist": [
+  "B社の概要：旅行業、3つの事業と取扱額（図1）",
+  "Y市の概要：Z市との距離、駅前の店、東部の集落",
+  "創業と団体旅行、バス会社・宿との取引",
+  "現社長の添乗：疲れない行程と旅行中の対応",
+  "予約サイトの広がり、感染症、大手の閉店",
+  "旅の会：会報、ツアーの行程、1人部屋の料金",
+  "会員の高齢化、退会の理由、参加者の減少",
+  "店頭の相談の受け方と件数・予約（図2）",
+  "40〜50代の相談の中身と、相談の後の客",
+  "20〜30代と60代の相談の傾向",
+  "長女：HP・SNSと、届いた問い合わせ",
+  "東部の集落：季節の行事、昼食の店、交通",
+  "集落の農家の高齢化と受け入れの悩み、市の動き",
+  "B社の収入の仕組み、無料の相談、宿の記録",
+  "社長と長女の思い、相談をめぐる悩み"
+ ],
+ "lesson": [
+  "SWOTは30字に2要素：団体旅行が7割は1990年代の話、大手の閉店は外部の出来事なので機会。後の設問で使う事実（第4・9・10・14段落）を優先する（第1問）。",
+  "図表は「相談−予約」で読む：予約されなかった件数は40〜50代が180件で最多。その相談の中身（第9段落）と、添乗の経験・宿の記録（第4・14段落）を結ぶ。値下げやポイントは条件の外（第2問）。",
+  "既存と新規は事情が違う：会員には退会の理由（第7段落）に応える行程、新しい客には図2で相談が増えた60代の好み（第10段落）に合うツアーを案内し、参加した後に入会を勧める（入会できるのはB社の旅行に参加した客。第6段落）。同じ行程を両方に勧めると矛盾する（第3問）。",
+  "観点「繰り返し訪れる」：季節の農作業（第12段落）を通しの体験にし、子連れのツアーを尋ねた家族（第11段落）に売る。送迎は地元のバス会社（第3段落）に頼む（第4問）。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 20,
+   "qtext": "B社の現在の状況について、SWOT分析を行いたい。B社の強み、弱み、機会、脅威を、①〜④の解答欄にそれぞれ30字以内で述べよ。",
+   "ask": "B社の今の状況をSWOTで整理する。強み・弱み・機会・脅威を①〜④の欄に各30字以内。配点は第1問で計20点（欄ごとの内訳は示されていない。各5点は目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "①強み（S）",
+     "limit": 30
+    },
+    {
+     "k": "b",
+     "label": "②弱み（W）",
+     "limit": 30
+    },
+    {
+     "k": "c",
+     "label": "③機会（O）",
+     "limit": 30
+    },
+    {
+     "k": "d",
+     "label": "④脅威（T）",
+     "limit": 30
+    }
+   ],
+   "model": {
+    "a": "高齢者が疲れない行程づくりと、地元の宿やバス会社との取引。",
+    "b": "相談が予約に結びつかず、会員の高齢化でツアーの参加者が減少。",
+    "c": "大手の閉店で60代の相談が増え、親を連れた旅行の相談も多い。",
+    "d": "予約サイトの普及と、企業や町内会の旅行の多くが戻らないこと。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "高齢者が疲れない行程づくり",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "地元の宿・バス会社との取引",
+     "w": 2
+    },
+    {
+     "f": "b",
+     "t": "相談が予約にならない",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "会員の高齢化・参加者の減少",
+     "w": 2
+    },
+    {
+     "f": "c",
+     "t": "大手の閉店で60代が来店",
+     "w": 3
+    },
+    {
+     "f": "c",
+     "t": "親を連れた家族旅行の相談",
+     "w": 2
+    },
+    {
+     "f": "d",
+     "t": "予約サイトの普及",
+     "w": 3
+    },
+    {
+     "f": "d",
+     "t": "団体旅行の多くが戻らない",
+     "w": 2
+    }
+   ],
+   "basis": [
+    [
+     4,
+     "社長は老人クラブなどの添乗で、歩く距離・休憩・宿の段差・食事に気を配った行程を組んできた"
+    ],
+    [
+     3,
+     "地元のバス会社の貸切バス、県の内外の宿・飲食店との長い取引"
+    ],
+    [
+     8,
+     "図2：2025年度の相談800件のうち、B社で予約は416件（52%）"
+    ],
+    [
+     7,
+     "会員の平均年齢は73歳。退会は約90人、ツアーの参加者は延べ2,500人→1,600人"
+    ],
+    [
+     5,
+     "予約サイトは24時間・ポイント・口コミ。社員旅行や町内会の旅行は多くが再開されない。2024年に大手が閉店"
+    ],
+    [
+     9,
+     "40〜50代は、高齢の親を連れた家族旅行の相談が多い"
+    ],
+    [
+     10,
+     "60代は夫婦で来店し、歩いて回る旅行を相談する"
+    ],
+    [
+     1,
+     "図1：団体旅行の取扱額は2019年度の400百万円から2025年度は210百万円"
+    ]
+   ],
+   "aim": "B社の現状を、内部の強み・弱みと外部の機会・脅威に分け、与件と図表から後の助言に使う要点を短く整理する力をみる。",
+   "e": "・**題意**：B社の今の状況を、強み・弱み（内部）と機会・脅威（外部）に分け、各30字。1つの欄に要素は2つまでが目安。\n**与件の事実の仕分け**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 321\" role=\"img\" aria-label=\"与件の事実の仕分け\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"100.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"232.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">SWOT</text><text x=\"312.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">使う設問</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">社長が添乗で組んできた疲れない行程</text><text x=\"232.0\" y=\"38.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"312.0\" y=\"38.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2・3問</text><path d=\"M1 45.4L359 45.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">地元のバス会社・宿との長い取引</text><text x=\"232.0\" y=\"60.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"312.0\" y=\"60.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2・4問</text><path d=\"M1 67.6L359 67.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"82.7\" font-size=\"11\" style=\"fill:currentColor\">宿の段差などを記録したノート</text><text x=\"232.0\" y=\"82.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"312.0\" y=\"82.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 89.8L359 89.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"104.9\" font-size=\"11\" style=\"fill:currentColor\">無料の相談が予約にならない（図2）</text><text x=\"232.0\" y=\"104.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><text x=\"312.0\" y=\"104.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 112.0L359 112.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"127.1\" font-size=\"11\" style=\"fill:currentColor\">会員の高齢化・退会、参加者の減少</text><text x=\"232.0\" y=\"127.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><text x=\"312.0\" y=\"127.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><path d=\"M1 134.2L359 134.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"149.3\" font-size=\"11\" style=\"fill:currentColor\">大手の閉店、</text><text x=\"6\" y=\"164.5\" font-size=\"11\" style=\"fill:currentColor\">60代の相談の増加（図2）</text><text x=\"232.0\" y=\"156.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">機会</text><text x=\"312.0\" y=\"156.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><path d=\"M1 171.6L359 171.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"186.7\" font-size=\"11\" style=\"fill:currentColor\">親を連れた家族旅行の相談</text><text x=\"232.0\" y=\"186.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">機会</text><text x=\"312.0\" y=\"186.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 193.8L359 193.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"208.9\" font-size=\"11\" style=\"fill:currentColor\">集落の農家・市、子連れの問い合わせ</text><text x=\"232.0\" y=\"208.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">機会</text><text x=\"312.0\" y=\"208.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第4問</text><path d=\"M1 216.0L359 216.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"231.1\" font-size=\"11\" style=\"fill:currentColor\">予約サイト（24時間・</text><text x=\"6\" y=\"246.3\" font-size=\"11\" style=\"fill:currentColor\">ポイント・口コミ）</text><text x=\"232.0\" y=\"238.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">脅威</text><text x=\"312.0\" y=\"238.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 253.4L359 253.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"268.5\" font-size=\"11\" style=\"fill:currentColor\">団体旅行の落ち込み（図1で48%減）</text><text x=\"232.0\" y=\"268.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">脅威</text><text x=\"312.0\" y=\"268.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">—</text><path d=\"M1 275.6L359 275.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"290.7\" font-size=\"11\" style=\"fill:currentColor\">取扱額の7割が団体旅行</text><text x=\"232.0\" y=\"290.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">過去</text><text x=\"312.0\" y=\"290.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">使わない</text><path d=\"M1 297.8L359 297.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"312.9\" font-size=\"11\" style=\"fill:currentColor\">社長と長女の思い</text><text x=\"232.0\" y=\"312.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">今後</text><text x=\"312.0\" y=\"312.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2〜4問の方向</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M200 0L200 319.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M264 0L264 319.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"319.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】後の設問の根拠になる事実を優先した。1990年代の事実と今後の思いはSWOTに入れない（思いは第2〜4問の方向を決めるのに使う）。\n・**組み立て**：強み＝社長が添乗で身につけた、高齢者が疲れない行程づくり（第4段落）と、バス会社・宿との長い取引（第3段落）。弱み＝無料の相談が予約にならない（第8・14段落、図2）と、会員の高齢化による参加者の減少（第7段落）。機会＝大手の店舗の閉店（第5段落）と図2で増えた60代の相談、親を連れた旅行の相談（第9段落）。脅威＝予約サイト（第5段落）と団体旅行の落ち込み（図1・第5段落）。\n・**別の答え方**：強みに「宿の段差などを記録したノート（第14段落）」「長女の日帰りのバスツアーの企画の経験（第11段落）」。機会に「集落に人を呼びたい市と農家（第13段落）」「子連れのツアーの問い合わせ（第11段落）」。弱みに「旅の会の行程を変えていない（第6段落）」「HPで予約できるのは自社のツアーだけ（第11段落）」。\n【ひっかけ注意】取扱額の7割が団体旅行（第3段落）は1990年代の話。大手の閉店は外部の出来事なので、強みではなく機会。社長と長女の思い（第15段落）は今後の考えで、現状の要素ではない。30字に3つ以上の要素を詰めると、どれも中身が薄くなる。\n【2次】j2.base.anal|現状分析の設問（SWOT・3C）\n【2次】jc.solve.yoken|与件文の読み方\n【1次】kigyo.1.1.3|戦略策定プロセス（SWOT分析とクロスSWOT）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 25,
+   "qtext": "B社の社長は、店頭での相談を予約に結びつけたいと考えている。図2を踏まえ、価格の引き下げ以外の方法で、どの客層に、どのようなサービスを、どのように提供すべきか。中小企業診断士として100字以内で助言せよ。",
+   "ask": "店頭の相談を予約につなげる。図2を使い、価格を下げる方法を除いて、どの客層に・どんなサービスを・どう提供するか。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "40〜50代の、高齢の親を連れた家族旅行の客に、添乗で記録した宿の段差などの情報を生かし、休憩や食事まで親に無理のない行程を組み、宿と交通を一括で手配し、旅行中の電話にも応じて予約に結びつける。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "40〜50代の親を連れた家族旅行",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "添乗で記録した宿の情報を生かす",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "親に無理のない行程（休憩・食事）",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "宿と交通を一括で手配",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "旅行中の電話に応じる",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "予約に結びつく（予約率）",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     8,
+     "図2：40〜50代は相談240件のうち予約60件（25%）。予約されなかった件数が最も多い"
+    ],
+    [
+     9,
+     "親の祝いや法事を兼ねた旅行。宿の段差・手すり・食事を細かく尋ね、説明の後に宿の名前を控えて帰る客も"
+    ],
+    [
+     4,
+     "社長は休憩・段差の少ない宿・やわらかい食事に気を配った行程を組み、旅行中の電話にも対応"
+    ],
+    [
+     14,
+     "相談は無料で、予約がなければ収入にならない。宿の段差やトイレの場所を書き留めたノートを共有"
+    ],
+    [
+     3,
+     "地元のバス会社・県の内外の宿や飲食店との長い取引"
+    ]
+   ],
+   "aim": "図2から予約に結びついていない客層を読み取り、価格を下げる方法によらずに、その客層に提供するサービスと提供の仕方を、B社の資源と結んで助言する力をみる。",
+   "e": "・**題意**：図2を使い、どの客層に・どんなサービスを・どう提供するかを100字。価格を下げる方法は条件の外。\n**図2を「予約されなかった件数」で読む**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"図2の読み方（2025年度）\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"37.4\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"32.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">年代</text><text x=\"87.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">相談</text><text x=\"133.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">予約</text><text x=\"188.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">予約され</text><text x=\"188.0\" y=\"30.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">なかった</text><text x=\"290.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">相談の中身（段落）</text><text x=\"6\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">20〜30代</text><text x=\"104\" y=\"61.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">80</text><text x=\"150\" y=\"61.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">12</text><text x=\"214\" y=\"61.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">68</text><text x=\"226\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">友人・海外。</text><text x=\"226\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">自分で予約（第10）</text><rect x=\"1\" y=\"75.8\" width=\"358\" height=\"37.4\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">40〜50代</text><text x=\"104\" y=\"98.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">240</text><text x=\"150\" y=\"98.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">60</text><text x=\"214\" y=\"98.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">180</text><text x=\"226\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">高齢の親を連れた</text><text x=\"226\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">家族旅行（第9）</text><path d=\"M1 113.2L359 113.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"135.9\" font-size=\"11\" style=\"fill:currentColor\">60代</text><text x=\"104\" y=\"135.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">200</text><text x=\"150\" y=\"135.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">120</text><text x=\"214\" y=\"135.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">80</text><text x=\"226\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">夫婦で歩く旅</text><text x=\"226\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">（第10）→第3問</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">70代以上</text><text x=\"104\" y=\"165.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">280</text><text x=\"150\" y=\"165.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">224</text><text x=\"214\" y=\"165.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">56</text><text x=\"226\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">—</text><path d=\"M1 172.8L359 172.8\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"187.9\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">合計</text><text x=\"104\" y=\"187.9\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">800</text><text x=\"150\" y=\"187.9\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">416</text><text x=\"214\" y=\"187.9\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">384</text><path d=\"M1 38.4L359 38.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M64 0L64 194.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M110 0L110 194.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M156 0L156 194.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M220 0L220 194.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"194.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】予約されなかった件数＝相談−予約。40〜50代が180件で最も多く、その相談の中身にB社の経験が生きる。\n・**組み立て**：誰に＝40〜50代の、高齢の親を連れた家族旅行の客（図2、第9段落）。何を＝添乗で記録した宿の段差や手すりの情報（第14段落）を使い、休憩や食事まで親に無理のない行程（第4段落）。どのように＝宿と交通をまとめて手配し（第3段落の取引）、旅行中の電話にも応じる（第4段落）。客が宿の名前を書き留めて帰る（第9段落）のは、調べた情報を渡すだけで終わっているためとみられる。手配まで任せる価値を示す。\n・**効果**：40〜50代の予約の割合（今は25%）が上がり、無料の相談にかけた時間が手数料の収入になる（第14段落）。\n・**別の答え方**：「親の体の状態に合わせた行程表を作って渡す」「旅行の後に感想を聞き、次の親の祝いの旅行も任せてもらう」。相談料を取り、予約したら旅行代金に充てる案は、価格の引き下げではないが客の負担が増えるので、予約を増やす手としては弱い（取るなら料金を定めて店に掲示する。旅行業法）。\n【ひっかけ注意】予約の割合が最も低いのは20〜30代（15%）だが、件数が少なく、自分で予約する客が多い（第10段落）。件数が最も多い70代以上は、すでに80%が予約している。相談が最も増えた60代は、予約されなかった件数が80件で40〜50代より少なく、歩く旅の相談が中心なので第3問(b)で使う。予約サイトに対抗する値引きやポイントは条件の外。親の病気や障害は要配慮個人情報に当たることがあり、聞き取って手配に使うには、原則としてあらかじめ親本人の同意を得る（個人情報保護法）。\n【2次】j2.mix.target|ターゲット（誰に）\n【2次】j2.mix.product|商品・サービス（何を）\n【1次】kigyo.3.4.2|サービス・マーケティング\n【1次】kigyo.3.7.2|消費者の意思決定"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 30,
+   "qtext": "B社は、自ら企画するバスツアーの参加者を増やすため、「旅の会」の運営を見直したいと考えている。(a)今の会員と、(b)まだ会員になっていない客のそれぞれに対して、どのような取り組みを行うべきか。(b)では対象とする客を明らかにして、それぞれ50字以内で助言せよ。",
+   "ask": "自社企画のバスツアーに参加する人を増やすための、旅の会の見直し。(a)今の会員、(b)まだ会員でない客（どの客かを示す）への取り組みを各50字以内。配点は第3問で計30点（(a)(b)の内訳は示されていない。15点ずつは目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "(a) 今の会員",
+     "limit": 50
+    },
+    {
+     "k": "b",
+     "label": "(b) まだ会員でない客",
+     "limit": 50
+    }
+   ],
+   "model": {
+    "a": "歩く距離と巡る所を減らし出発を遅らせた行程や、1人で参加しやすいツアーを設け、退会を防ぎ参加を促す。",
+    "b": "相談が増えた60代の夫婦に、相談の場で街歩きや山歩きを楽しむツアーを案内し、参加後に入会を勧める。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "歩く距離・巡る所を減らす",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "出発を遅らせる",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "1人で参加しやすいツアー",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "退会を防ぎ参加を続けてもらう",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "相談が増えた60代の夫婦",
+     "w": 5
+    },
+    {
+     "f": "b",
+     "t": "歩いて回る旅のツアー",
+     "w": 5
+    },
+    {
+     "f": "b",
+     "t": "相談の場で案内し、参加後に入会を勧める",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     7,
+     "退会の理由：長く歩けない、朝が早い、配偶者を亡くし1人では参加しにくい。平均年齢は64歳→73歳"
+    ],
+    [
+     6,
+     "朝7時に出発し名所を4〜5か所。行程は会の初めからほぼ同じ。1人部屋は追加料金。会報は会員だけ"
+    ],
+    [
+     4,
+     "社長は老人クラブなどの旅行で、歩く距離を短くし休憩を入れる行程を組んできた"
+    ],
+    [
+     8,
+     "図2：60代の相談は90件→200件で、増えた件数が最も多い"
+    ],
+    [
+     10,
+     "60代は夫婦での来店が多く、定年後で時間がある。歩いて巡る旅の相談が多い。大手の店舗の元の利用者も"
+    ],
+    [
+     5,
+     "2024年の春に駅前の大手の店舗が閉店"
+    ],
+    [
+     15,
+     "社長の思い：足腰が弱った人にも旅を続けてもらいたい"
+    ]
+   ],
+   "aim": "旅の会の今の会員と、まだ会員でない客（対象を示す）を分け、それぞれの事情に合う取り組みで、自社企画のバスツアーの参加者を増やす助言ができるかをみる。",
+   "e": "・**題意**：旅の会の(a)今の会員と(b)まだ会員でない客への取り組みを、各50字。(b)はどの客かを示す。狙いは自社のツアーの参加者を増やすこと。\n・**組み立て(a)**：退会の理由（第7段落）に一つずつ応える。長く歩けない→巡る所と歩く距離を減らす。朝が早い→出発を遅らせる。1人では参加しにくい→1人で参加しやすいツアー（今は1人部屋に追加の料金。第6段落）。行程は会の初めからほぼ同じで（第6段落）、会員の平均年齢は9歳上がった（第7段落）。社長が老人クラブの旅行で組んできた行程（第4段落）を会のツアーに移す。足腰が弱っても旅を続けてほしいという社長の思い（第15段落）にも合う。\n・**組み立て(b)**：図2で相談が最も増えたのは60代（2023年度90件→2025年度200件）。閉店前の大手の店舗を使っていた客も多く（第10段落）、会員でなければ会報は届かない（第6段落）。60代は夫婦で、歩いて回る旅を好む（第10段落）。入会できるのはB社の旅行に参加した客（第6段落）なので、まずツアーに参加してもらい、参加後に入会を勧めて会報で次のツアーにつなぐ。60代は予約の割合も60%と高く、B社で旅行した後に入会を案内しやすい。\n・**(a)と(b)をそろえる**：会員には歩く距離の短い行程、60代には歩くことを楽しむ行程と、体力と好みでツアーを分ける。今の名所巡りの行程や、(a)のゆっくりした行程をそのまま60代に勧めても、好みに合わない。\n・**効果**：(a)退会が減り、参加が続く。(b)新しい会員が加わり、会員の年齢の偏りも和らぐ。どちらもツアーの参加者（延べ1,600人に減った）を増やす。\n・**別の答え方**：(a)「1泊のツアーは移動を短くし、宿で過ごす時間を長くする（日帰りだけに参加する会員が増えている。第7段落）」「1人で参加した会員どうしで食卓を囲めるようにする」「1人部屋の追加の料金を見直す（価格の手。費用の裏付けが要る）」。(b)「店頭に貼り出す案内とHPで、60代向けの歩く旅を知らせる」。\n【ひっかけ注意】(b)を「新しい客」とだけ書くと、対象を示す条件を満たさない。20〜30代は自分で予約する客で（第10段落）、朝早く名所を巡る今の行程とも合わない。40〜50代は第2問の客で、親を連れた家族旅行の相談が中心。(a)に新しい客を集める案（チラシなど）を書くのも、相手の取り違え。\n【2次】j2.rel.crm|顧客との関係づくり\n【2次】j2.mix.target|ターゲット（誰に）\n【1次】kigyo.3.4.1|リレーションシップ・マーケティング（CRM）\n【1次】kigyo.3.2.2|マーケティング・マネジメント（STPと4P）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 25,
+   "qtext": "B社は、Y市の東部の集落の住民や農家と連携して、市外の客に向けた日帰りのツアーを企画したいと考えている。市外の客が繰り返し集落を訪れるようになるという観点から、誰に、どのようなツアーを、どのように販売すべきか。中小企業診断士として100字以内で助言せよ。",
+   "ask": "集落の住民・農家と組む、市外の客向けの日帰りツアー。観点は、市外の客が何度も集落に来るようになること。誰に・どんなツアーを・どう売るか。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "SNSを見るZ市などの子連れの家族に、田植えから稲刈りまで同じ田で農家に教わる体験と古民家の昼食を、駅から貸切バスで送迎して提供し、HPで通しの申し込みを受け、SNSで稲の育ちを伝えて再訪を促す。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "SNSを見るZ市などの客",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "子連れの家族",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "田植えから稲刈りまで通しの体験",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "農家の指導・古民家の昼食",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "駅から貸切バスで送迎",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "HPで通しの申し込み・SNSで稲の育ち",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     11,
+     "SNSを見ているのはZ市などの20〜40代。子連れで参加できるツアーの問い合わせ。HPで予約できるのは自社のツアー"
+    ],
+    [
+     12,
+     "5月に田植え、9月に稲刈り、11月に柿。住民の昼食の店（予約制）。路線バスは1日4本、坂が多い"
+    ],
+    [
+     13,
+     "農家は体験を受け入れたいが、段取りも人の集め方も分からない"
+    ],
+    [
+     3,
+     "団体旅行やツアーで、地元のバス会社の運転手付きの貸切バスを使ってきた"
+    ],
+    [
+     2,
+     "Z市から鉄道で40分ほど"
+    ],
+    [
+     15,
+     "長女の思い：市の外の人にもY市の良さを知ってほしい"
+    ]
+   ],
+   "aim": "市外の客が繰り返し訪れるという観点から、集落の住民や農家と連携した日帰りのツアーの対象・内容・販売の方法を、与件の資源と結んで助言する力をみる。",
+   "e": "・**題意**：集落の住民・農家と組む、市外の客向けの日帰りのツアー。観点は「繰り返し訪れる」。誰に・どんなツアーを・どう売るかを100字。\n**季節をつなぐツアーの流れ**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 148\" role=\"img\" aria-label=\"季節をつなぐ日帰りのツアー\" font-size=\"12\"><rect x=\"2.0\" y=\"2\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.0\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">HP・SNSで</text><text x=\"54.0\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">Z市などの</text><text x=\"54.0\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">家族が知る</text><rect x=\"128.0\" y=\"2\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">Y駅から貸切バス</text><text x=\"180.0\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">（地元の</text><text x=\"180.0\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">バス会社）</text><rect x=\"254.0\" y=\"2\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"306.0\" y=\"28.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">5月 田植え</text><text x=\"306.0\" y=\"43.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">農家に教わる</text><rect x=\"2.0\" y=\"87\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.0\" y=\"105.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">古民家の店で昼食</text><text x=\"54.0\" y=\"120.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">（住民の</text><text x=\"54.0\" y=\"135.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">グループ）</text><rect x=\"128.0\" y=\"87\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"113.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">9月 稲刈り</text><text x=\"180.0\" y=\"128.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">同じ田に戻る</text><rect x=\"254.0\" y=\"87\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"306.0\" y=\"113.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">11月 柿の収穫</text><text x=\"306.0\" y=\"128.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">干し柿づくり</text><path d=\"M108.0 31.5 L126.0 31.5\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M126.0 31.5L120.5 33.9L120.5 29.1Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.0 31.5 L252.0 31.5\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M252.0 31.5L246.5 33.9L246.5 29.1Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M306.0 62 L306.0 74.0 L54.0 74.0 L54.0 85\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M54.0 85L51.6 79.5L56.4 79.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M108.0 116.5 L126.0 116.5\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M126.0 116.5L120.5 118.9L120.5 114.1Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.0 116.5 L252.0 116.5\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M252.0 116.5L246.5 118.9L246.5 114.1Z\" style=\"fill:currentColor;stroke:none\"/></svg>\n【図】田植え（5月）と稲刈り（9月）を同じ田で通して体験すると、次に来る理由ができる。11月の柿の収穫と干し柿づくりにもつなげられる。\n・**組み立て**：誰に＝SNSを見るZ市などの20〜40代のうち、子連れの家族（農村の写真への反応と、子連れで参加できるツアーの問い合わせ。第11段落。Z市から鉄道で40分〔第2段落〕）。何を＝農家に教わる田植え・稲刈り（第12・13段落）と、住民の店の昼食（第12段落）。どのように＝路線バスが少なく坂も多い（第12段落）ので、地元のバス会社の貸切バス（第3段落）で駅から送迎し、HP（第11段落）で田植えから稲刈りまでの通しの申し込みを受け、SNSで稲の育つ様子を伝えて次の来訪につなぐ。昼食の店は20人までなので、1回の人数はその範囲で組む。長女の思い（市の外の人にもY市の良さを。第15段落）にも合う。\n・**役割の分け方**：B社は企画・集客・予約・送迎の手配と当日の案内、農家は体験の指導、住民のグループは昼食。段取りや人集めが分からない農家（第13段落）の手間を減らすと、続けやすい。\n・**効果**：家族が季節ごとに訪れ、集落の店や農家の収入になる。B社には、減っている自社のツアー（図1）に新しい客層が加わる。\n・**別の答え方**：「耕されなくなった田（第13段落）を家族ごとの区画にし、田植えから収穫までの通しで申し込んでもらう」（農家が管理する田で作業を体験してもらう形にする。区画を貸すと、特定農地貸付法などの手続きが要る）「秋に車で棚田を撮りに来る人（第12段落）に、農家の案内での撮影と昼食を付けたツアー」。ただ後者は、車で来られる人には送迎の価値が小さく、繰り返し来る理由も作りにくい。\n【ひっかけ注意】旅の会の会員（平均73歳）は、坂の多い集落での農作業には向きにくい。参加者を社員の車で運ぶ案は、送迎の代金など運送に特定した反対給付があると、道路運送法の許可が要る（国土交通省のガイドライン）。乗せられる人数も少ないので、地元のバス会社に頼む。一度きりの体験で終わる案は、観点（繰り返し訪れる）に応えない。\n【2次】j2.rel.collab|協業と地域の資源\n【2次】j2.rel.digital|デジタルの活用\n【1次】kigyo.3.12.1|その他（地域ブランド）\n【1次】kigyo.1.2.6|戦略的提携"
+  }
+ ]
+}
