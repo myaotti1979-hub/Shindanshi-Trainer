@@ -1,0 +1,441 @@
+{
+ "id": "m2-01-2",
+ "r": 1,
+ "j": 2,
+ "theme": "地方都市の楽器店：顧客台帳・ピアノ教室・大人の講座",
+ "yoken": [
+  "B社は、X県の南部にあるY市で、ピアノを中心とする楽器の販売、ピアノの調律・修理、音楽教室の運営を行っている。資本金は1,000万円で、従業員は、社長、社長の長女、調律師3名、店舗の担当2名、パートタイムの事務1名の計8名である。このほか、教室で教える講師14名と業務委託の契約を結んでいる。2025年度の売上高は約8,000万円で、10年前の8割ほどである。売上高の内訳は、教室の月謝が約40%、ピアノと電子ピアノの販売が約25%、調律・修理が約20%、楽譜や小物の販売が約15%である。",
+  "Y市は、県庁所在地から電車で40分ほどの所にある、人口約18万人の地方都市である。この20年で、市の人口は1割ほど減り、15歳未満の人口は3割近く減った。一方で、65歳以上の人口は4割ほど増えた。B社の店舗は、Y駅から歩いて5分ほどの商店街にある3階建ての自社ビルで、1階が売場、2階が教室、3階が60席の小ホールである。市内を走る路線バスの多くはY駅を発着しており、駅の近くには市の公民館がある。商店街では、近年、空き店舗が目立つようになったが、駅の周りには病院や銀行が集まっており、昼間は高齢の買い物客の姿が多い。",
+  "B社の前身は、ピアノの製造会社の工場で調律の技術を身につけた創業者が、1966年に開いた楽器店である。当時は、子どもにピアノを習わせる家庭が増え始めた頃で、創業者は、販売したピアノの調律に毎年出向き、購入した家庭との付き合いを深めていった。1972年には店の2階に音楽教室を開き、講師が生徒の家庭にピアノの購入を勧めることも多かった。1980年代の半ばには、ピアノの販売台数が年間300台を超えた。",
+  "創業者の長男である現社長は、大都市の楽器の卸売会社で8年間働いた後、1990年にB社に入り、2008年に社長に就いた。2010年には店舗を建て替え、それまで市民会館を借りて開いていた生徒の発表会を、自社の小ホールで開けるようにした。社長は、市内の小中学校や幼稚園のピアノの調律を請け負うなど、地域の取引先との関係も広げてきた。",
+  "B社は、創業以来、ピアノを販売した家庭や調律を依頼された家庭ごとにカード（以下、顧客台帳）を作り、保管してきた。顧客台帳には、住所と電話番号、ピアノの機種と購入の年、調律の日付と作業の内容が書かれており、その数は現在約2,400世帯に上る。調律師は、前回の調律から1年が過ぎた世帯に、調律の時期を知らせるはがきを送り、依頼があれば訪問する。1回の調律には1時間半ほどかかり、作業の合間に、ピアノを弾く家族の様子や暮らしの変化を聞くことも多いが、そうした話は顧客台帳には書いていない。",
+  "顧客台帳のうち、5年以上調律の依頼がない世帯は、全体の半数ほどを占める。長女は、2024年に、こうした世帯に電話をかけ、ピアノの今の様子を尋ねた。回答が得られた312世帯の結果は、図1のとおりである。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 267\" role=\"img\" aria-label=\"図1　5年以上調律の依頼がない世帯のピアノの様子（2024年の電話での聞き取り）\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図1　5年以上調律の依頼がない世帯のピアノの様子</text><text x=\"3\" y=\"36\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">（2024年の電話での聞き取り）</text><text x=\"3\" y=\"58\" font-size=\"11.5\" style=\"fill:currentColor\">誰も弾いていない（手放すことを考えている）</text><rect x=\"3\" y=\"63\" width=\"248.0\" height=\"15\" style=\"fill:currentColor;fill-opacity:0.22;stroke:currentColor\" stroke-width=\"1\"/><text x=\"258.0\" y=\"75\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">118世帯（38%）</text><text x=\"3\" y=\"99\" font-size=\"11.5\" style=\"fill:currentColor\">誰も弾いていない（手放すつもりはない）</text><rect x=\"3\" y=\"104\" width=\"176.5\" height=\"15\" style=\"fill:currentColor;fill-opacity:0.22;stroke:currentColor\" stroke-width=\"1\"/><text x=\"186.5\" y=\"116\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">84世帯（27%）</text><text x=\"3\" y=\"140\" font-size=\"11.5\" style=\"fill:currentColor\">大人がときどき弾く・また弾きたい</text><rect x=\"3\" y=\"145\" width=\"130.3\" height=\"15\" style=\"fill:currentColor;fill-opacity:0.22;stroke:currentColor\" stroke-width=\"1\"/><text x=\"140.3\" y=\"157\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">62世帯（20%）</text><text x=\"3\" y=\"181\" font-size=\"11.5\" style=\"fill:currentColor\">子どもや孫が弾いている</text><rect x=\"3\" y=\"186\" width=\"39.9\" height=\"15\" style=\"fill:currentColor;fill-opacity:0.22;stroke:currentColor\" stroke-width=\"1\"/><text x=\"49.9\" y=\"198\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">19世帯（6%）</text><text x=\"3\" y=\"222\" font-size=\"11.5\" style=\"fill:currentColor\">すでに手放した</text><rect x=\"3\" y=\"227\" width=\"60.9\" height=\"15\" style=\"fill:currentColor;fill-opacity:0.22;stroke:currentColor\" stroke-width=\"1\"/><text x=\"70.9\" y=\"239\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">29世帯（9%）</text><text x=\"3\" y=\"261\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">回答312世帯。割合は四捨五入。</text></svg>",
+  "手放すことを考えている世帯からは、「子どもが家を出てから誰も弾いておらず、場所をとる」という声が多かった。その中には、「娘が大事に弾いてきたピアノを、業者に渡すのは忍びない」と話す人もいた。近年、テレビの広告やチラシで中古のピアノの買い取りを呼びかける業者が増え、すでに手放した世帯の多くは、こうした業者に売っていた。業者が買い取ったピアノの多くは、海外に運ばれるという。また、大人が弾く世帯の中には、「昔習っていたので、時間ができたらまた弾いてみたい」と話す人もいた。",
+  "店舗の裏には、修理のための工房があり、手を入れる前のピアノを数台置いておける広さがある。ベテランの調律師（66歳）は、創業者の下で修業し、古いピアノの弦やハンマーなどの部品を交換して、弾ける状態に戻す技術を持っている。教室で使うピアノの多くも、彼が手を入れたものである。B社は、新品のピアノを販売する際に、客が持っていた古いピアノを下取りすることがあるが、下取りしたピアノは、中古品を扱う業者にまとめて売ってきた。最近は、若手の調律師（28歳）がベテランの作業を手伝い、技術を学んでいる。",
+  "ピアノの販売台数は減り続け、現在は新品と中古を合わせて年間30台ほどである。店頭に並ぶ中古のピアノは、中古品を扱う業者から仕入れている。音量を調節できる電子ピアノを選ぶ家庭が多いが、電子ピアノは家電量販店やインターネットの通信販売で安く買えるため、B社の店頭で買う客は少ない。社長は、2015年に電子ピアノの品ぞろえを増やしたが、売上は伸びなかった。2012年には、車で20分ほどの郊外の大型商業施設に、全国に店舗を持つ楽器店が出店した。この店は電子ピアノを多く並べ、子ども向けのグループレッスンと、会社員を主な対象とする平日の夜と土日の大人向けのコースを開いている。月謝は、B社の教室より2割ほど安い。",
+  "B社の教室では、講師14名のうち12名がピアノを教えている。レッスンは講師と生徒の1対1で、週1回30分、曜日と時間を決めて受ける形であり、月謝は月4回分を前払いで受け取る。2階の6室の教室は、平日の15時から20時ごろと土曜日には、ほぼ埋まっている。一方、平日の午前から15時ごろまでは、ほとんど使われていない。年2回、3階の小ホールで子どもの生徒の発表会を開いており、家族や祖父母も大勢集まる。小ホールは、発表会とその準備のほかには、あまり使われていない。",
+  "2024年に保護者に尋ねたところ、子どもの生徒の約7割は、自宅では電子ピアノで練習していた。講師たちは、「電子ピアノだけで練習していると指の力がつきにくく、高学年になると伸び悩む生徒が多い」と感じている。一方、保護者からは、「本物のピアノがよいとは聞くが、子どもが続けるか分からないうちに数十万円を出すのは迷う」という声が聞かれる。",
+  "子どもの生徒は、小学校の高学年から中学1年にかけて退会することが多い。退会の際に理由を尋ねると、「部活動や塾が始まり、決まった曜日に通えなくなった」という答えが最も多く、「練習する時間がとれない」がこれに続く。教材はクラシックの曲が中心で、高学年の生徒からは、映画やアニメの曲、流行の曲を弾いてみたいという声も出ている。退会した生徒の家庭とは、その後の連絡が途絶えることが多い。",
+  "講師の多くは、近隣に住む音楽大学の卒業生で、平日の昼にも教えられる者が少なくない。20代の講師の中には、流行の曲を弾きやすく編曲するのが得意で、自分の演奏の動画をSNSに載せ、多くの人に見られている者もいる。一方、B社のホームページは、店舗の場所と教室の案内を載せているだけで、数年間更新しておらず、B社としてSNSは使っていない。教室の申し込みや問い合わせは、店頭と電話で受けている。",
+  "B社は、2018年に、大人向けのコースを平日の夜と土曜日に開いた。教室の生徒数の推移は、図2のとおりである。長女が大人の生徒に話を聞くと、60代以上の生徒の多くは子どもの頃にピアノを習った経験があり、自宅に当時のピアノが残っている人もいた。60代以上の生徒からは「夜に車を運転して通うのは目が疲れ、雨の日は休んでしまう」という声が、大人の生徒全体からは「目標がないと練習に張りが出ない」という声が聞かれる。大人の生徒には、発表会のような演奏を披露する場は設けていない。大人のコースを担当する講師は2名で、夜の時間帯には空きが少なくなっている。長女は、2024年に大人のコースの案内を新聞の折り込みチラシで配ったが、問い合わせは数件にとどまった。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 208\" role=\"img\" aria-label=\"図2　教室の生徒数の推移\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"44.9\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">図2　教室の生徒数の推移（各年4月、人）</text><path d=\"M1 22L359 22\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><text x=\"75.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">区分</text><text x=\"185.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2019年</text><text x=\"255.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2022年</text><text x=\"325.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2025年</text><text x=\"6\" y=\"61.5\" font-size=\"11.5\" style=\"fill:currentColor\">幼児（小学校入学前）</text><text x=\"214\" y=\"61.5\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">52</text><text x=\"284\" y=\"61.5\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">41</text><text x=\"354\" y=\"61.5\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">29</text><path d=\"M1 68.8L359 68.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"84.4\" font-size=\"11.5\" style=\"fill:currentColor\">小学生</text><text x=\"214\" y=\"84.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">262</text><text x=\"284\" y=\"84.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">220</text><text x=\"354\" y=\"84.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">171</text><path d=\"M1 91.7L359 91.7\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"107.3\" font-size=\"11.5\" style=\"fill:currentColor\">中学生・高校生</text><text x=\"214\" y=\"107.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">33</text><text x=\"284\" y=\"107.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">25</text><text x=\"354\" y=\"107.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">18</text><path d=\"M1 114.6L359 114.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"130.2\" font-size=\"11.5\" style=\"fill:currentColor\">大人（20〜40代）</text><text x=\"214\" y=\"130.2\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">8</text><text x=\"284\" y=\"130.2\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">11</text><text x=\"354\" y=\"130.2\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">12</text><path d=\"M1 137.5L359 137.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"153.1\" font-size=\"11.5\" style=\"fill:currentColor\">大人（50代）</text><text x=\"214\" y=\"153.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">4</text><text x=\"284\" y=\"153.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">6</text><text x=\"354\" y=\"153.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">8</text><path d=\"M1 160.4L359 160.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"176.0\" font-size=\"11.5\" style=\"fill:currentColor\">大人（60代以上）</text><text x=\"214\" y=\"176.0\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">3</text><text x=\"284\" y=\"176.0\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">15</text><text x=\"354\" y=\"176.0\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">37</text><path d=\"M1 183.3L359 183.3\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"198.9\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">合計</text><text x=\"214\" y=\"198.9\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">362</text><text x=\"284\" y=\"198.9\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">318</text><text x=\"354\" y=\"198.9\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">275</text><path d=\"M1 45.9L359 45.9\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M150 22L150 205.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M220 22L220 205.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M290 22L290 205.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"205.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>",
+  "長女は、音楽大学を卒業した後、大都市の音楽教室の運営会社で10年ほど働き、大人向けのコースの企画と運営を担当した。2023年にB社に入り、現在は教室の責任者を務めている。駅の近くの公民館では、市が開く合唱や楽器などの講座に定員を超える申し込みがあり、参加者の多くは60代以上であるという。社長と長女は、子どもが減る中でも、地域の家庭とピアノに長く関わり続ける店でありたいと考えている。"
+ ],
+ "gist": [
+  "B社の概要：販売・調律・教室、売上の内訳",
+  "Y市：子どもの減少と高齢者の増加、駅前の店",
+  "1966年創業：調律で家庭と付き合い、教室も",
+  "現社長：小ホールを設け、学校の調律も請け負う",
+  "顧客台帳 約2,400世帯：はがきで調律を案内",
+  "5年以上依頼のない世帯への聞き取り（図1）",
+  "手放したい世帯の声と、買い取り業者の増加",
+  "工房：古いピアノを直す技術、下取りは業者へ",
+  "販売の減少と、郊外の大手楽器店の教室",
+  "教室の運営：1対1・週1回、平日の昼は空き",
+  "生徒の約7割は電子ピアノ、保護者の迷い",
+  "高学年〜中1の退会と、その理由",
+  "若手講師の編曲と動画、発信の弱いB社",
+  "大人のコース（図2）、60代以上の生徒の声",
+  "長女の経験、公民館の講座の人気、今後の思い"
+ ],
+ "lesson": [
+  "SWOTの内と外：少子化・業者の買い取り・大手の出店は外（脅威）、高学年での退会や紙の台帳は内（弱み）。後の設問で使う要素を選ぶ（第1問）。",
+  "図表と離れた段落を結ぶ：図1で手放したい世帯（ピアノの出し手）を読み、第11段落の電子ピアノの家庭（受け手）と工房の技術でつなぐ。業者との違い（地域の子が弾き継ぐ）は、第7段落の声と第15段落の思いから。「新品の販売以外」を守る（第2問）。",
+  "設問1と設問2の一貫性：空いている時間（平日の昼）と図2で伸びた60代以上を結び、その客層に既存・新規の両方の知らせ方を書き分ける（第3問）。",
+  "観点の指定：「長期的な関係」の相手は今の生徒。新しい生徒を集める発信は中心にしない（第4問）。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 20,
+   "qtext": "B社の現在の状況を、SWOT分析の枠組みで整理したい。B社の強み、弱み、B社にとっての機会、脅威を、①〜④の解答欄にそれぞれ40字以内で述べよ。",
+   "ask": "B社の今の状況を、強み・弱み・機会・脅威の4つに分けて書く。①〜④の欄に各40字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "①強み（S）",
+     "limit": 40
+    },
+    {
+     "k": "b",
+     "label": "②弱み（W）",
+     "limit": 40
+    },
+    {
+     "k": "c",
+     "label": "③機会（O）",
+     "limit": 40
+    },
+    {
+     "k": "d",
+     "label": "④脅威（T）",
+     "limit": 40
+    }
+   ],
+   "model": {
+    "a": "約2,400世帯の顧客台帳と調律で築いた家庭との関係、古いピアノを再生する技術。",
+    "b": "子ども中心の教室で高学年以降の退会が多く、顧客台帳や情報発信を生かせていない点。",
+    "c": "高齢者の増加と60代以上の生徒の伸び、公民館の講座の人気、また弾きたいという声。",
+    "d": "少子化による子どもの減少、郊外の大手の安い教室、買い取り業者によるピアノの流出。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "顧客台帳と調律による家庭との関係",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "古いピアノを再生する技術",
+     "w": 2
+    },
+    {
+     "f": "b",
+     "t": "子ども中心で高学年以降の退会",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "台帳・発信を生かせていない",
+     "w": 2
+    },
+    {
+     "f": "c",
+     "t": "高齢者と60代以上の生徒の増加",
+     "w": 3
+    },
+    {
+     "f": "c",
+     "t": "公民館の人気・また弾きたい声",
+     "w": 2
+    },
+    {
+     "f": "d",
+     "t": "少子化による子どもの減少",
+     "w": 2
+    },
+    {
+     "f": "d",
+     "t": "郊外の大手の安い教室",
+     "w": 2
+    },
+    {
+     "f": "d",
+     "t": "業者の買い取りでピアノが流出",
+     "w": 1
+    }
+   ],
+   "basis": [
+    [
+     2,
+     "15歳未満が3割近く減り、65歳以上が4割ほど増えた"
+    ],
+    [
+     5,
+     "顧客台帳は約2,400世帯のカード。調律の案内に使い、家族の様子は書いていない"
+    ],
+    [
+     7,
+     "買い取り業者が増え、手放した世帯の多くが売った。また弾きたいという声"
+    ],
+    [
+     8,
+     "古いピアノを弾ける状態に戻すベテランの技術"
+    ],
+    [
+     9,
+     "郊外の大手楽器店：大人の夜・土日のコース、月謝は2割ほど安い"
+    ],
+    [
+     12,
+     "高学年から中学1年にかけての退会が多い"
+    ],
+    [
+     13,
+     "HPは数年更新せず、SNSも使っていない"
+    ],
+    [
+     14,
+     "図2：60代以上の大人の生徒が伸びた"
+    ],
+    [
+     15,
+     "公民館の講座は定員を超え、参加者の多くは60代以上"
+    ]
+   ],
+   "aim": "B社の現状を、内部の強み・弱みと外部の機会・脅威に分け、後の施策につながる要素を与件と図表から整理する力をみる。",
+   "e": "・**題意**：B社の今の状況を、内部（強み・弱み）と外部（機会・脅威）に分けて各40字。\n・**組み立て**：1つの欄に要素は1〜2つ（脅威は短い要素を3つ）。後の設問で使う要素を優先する（強み→第2・3問、弱み→第2〜4問、機会→第3・4問、脅威→第2〜4問）。\n**与件の事実の仕分け**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 331\" role=\"img\" aria-label=\"与件の事実の仕分け\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"109.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"243.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">分類</text><text x=\"314.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">使う設問</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">顧客台帳 約2,400世帯。</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">調律の訪問で家族の様子を聞く</text><text x=\"243.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"314.0\" y=\"45.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2・3問</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">古いピアノを弾ける状態に戻す技術</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">（若手も学ぶ）</text><text x=\"243.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"314.0\" y=\"83.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">子ども中心の教室。</text><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">高学年〜中1の退会が多い</text><text x=\"243.0\" y=\"120.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><text x=\"314.0\" y=\"120.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第4問</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">台帳に家族の様子を書いていない。</text><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">HPは更新なし、SNSなし</text><text x=\"243.0\" y=\"158.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><text x=\"314.0\" y=\"158.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2〜4問</text><path d=\"M1 172.8L359 172.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"187.9\" font-size=\"11\" style=\"fill:currentColor\">65歳以上の増加、60代以上の生徒の伸び</text><text x=\"6\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">（図2）、公民館の講座の人気</text><text x=\"243.0\" y=\"195.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">機会</text><text x=\"314.0\" y=\"195.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><path d=\"M1 210.2L359 210.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"225.3\" font-size=\"11\" style=\"fill:currentColor\">また弾きたい大人（図1）、</text><text x=\"6\" y=\"240.5\" font-size=\"11\" style=\"fill:currentColor\">流行の曲を弾きたい生徒</text><text x=\"243.0\" y=\"232.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">機会</text><text x=\"314.0\" y=\"232.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3・4問</text><path d=\"M1 247.6L359 247.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"262.7\" font-size=\"11\" style=\"fill:currentColor\">15歳未満の減少、郊外の大手の安い教室</text><text x=\"243.0\" y=\"262.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">脅威</text><text x=\"314.0\" y=\"262.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3・4問</text><path d=\"M1 269.8L359 269.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"284.9\" font-size=\"11\" style=\"fill:currentColor\">買い取り業者の増加</text><text x=\"6\" y=\"300.1\" font-size=\"11\" style=\"fill:currentColor\">（多くは海外へ）、安い電子ピアノ</text><text x=\"243.0\" y=\"292.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">脅威</text><text x=\"314.0\" y=\"292.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 307.2L359 307.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"322.3\" font-size=\"11\" style=\"fill:currentColor\">1980年代の年300台を超える販売</text><text x=\"243.0\" y=\"322.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">過去</text><text x=\"314.0\" y=\"322.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">使わない</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M218 0L218 328.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M268 0L268 328.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"328.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】内部か外部か、どの設問で使うかで分けた。\n・**別の答え方**：強みに「駅に近い店舗と60席の小ホール」「大人向けのコースを企画した長女の経験」「学校の調律を請け負う地域の信頼」。弱みに「平日の昼の教室と小ホールが使われていない」。脅威に「量販店や通信販売の安い電子ピアノ」。\n【ひっかけ注意】少子化、業者の買い取り、大手の出店はB社の外の変化なので、弱みではなく脅威。1980年代の販売の多さは過去のことで、今の強みではない（今は年30台ほど）。60代以上の生徒の伸びはB社の数字だが、高齢者の増加という外の変化の表れとして機会に入れる。\n【2次】j2.base.anal|現状分析の設問（SWOT・3C）\n【1次】kigyo.1.1.3|戦略策定プロセス（SWOT分析とクロスSWOT）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 30,
+   "qtext": "B社の顧客台帳には、5年以上調律の依頼がない世帯が多く含まれている。B社は、これらの世帯にあるピアノを生かして、売上の拡大につなげたいと考えている。図1を踏まえ、新品のピアノの販売以外の方法で、誰に、何を、どのように提供すべきか。中小企業診断士として100字以内で助言せよ。",
+   "ask": "長く調律を頼まれていない台帳の世帯のピアノを生かして、売上を伸ばす方法。図1を使い、新品の販売を除いて、誰に・何を・どのように。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "手放す考えの世帯から地域の子に弾き継ぐ形で買い取ったピアノを、熟練の調律師が再生する。電子ピアノで練習する生徒の家庭に月額で貸して購入も選べるようにし、業者への流出を防ぎ、貸出と調律の収入を増やす。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "手放す考えの世帯から買い取る",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "地域の子に弾き継ぐ形（業者と違う）",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "熟練の調律師の技術で再生",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "電子ピアノで練習する生徒の家庭へ",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "月額で貸し、購入も選べる",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "流出を防ぎ貸出と調律の収入増",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     6,
+     "図1：誰も弾かず手放すことを考える世帯が118世帯（38%）で最も多い"
+    ],
+    [
+     7,
+     "業者に渡すのは忍びないという声。業者の買い取りが増え、多くは海外へ"
+    ],
+    [
+     8,
+     "古いピアノを再生する技術。下取りしたピアノは業者にまとめて売ってきた"
+    ],
+    [
+     11,
+     "生徒の約7割は自宅で電子ピアノ。講師は伸び悩みを感じ、保護者は高い買い物に迷う"
+    ],
+    [
+     15,
+     "社長と長女は、地域の家庭とピアノに関わり続けたいと考えている"
+    ]
+   ],
+   "aim": "長く調律の依頼がない世帯のピアノを、新品の販売以外の方法で生かして売上につなげる仕組みを、図1と離れた段落の需要・資源・経営者の思いを結んで提案する力をみる。",
+   "e": "・**題意**：対象は、5年以上調律の依頼がない台帳の世帯のピアノ。新品の販売を除き（再生した中古の貸し出しや販売は条件の内）、誰に・何を・どのようにを100字で。売上の拡大（効果）までつなぐ。\n・**組み立て**：図1で最も多いのは、誰も弾かず手放すことを考えている118世帯（38%）＝ピアノの出し手。離れた第11段落の、電子ピアノで練習する生徒の家庭（約7割）と、高い買い物に迷う保護者＝受け手。両者を、第8段落の工房の技術と、月額の貸し出し（払い方の工夫）でつなぐ。\n**地域の中でピアノを回す**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"地域の中でピアノを回す\" font-size=\"12\"><text x=\"180.0\" y=\"124.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"12\" style=\"fill:var(--drop)\">顧客台帳</text><path d=\"M217.7 59.0 L259.3 91.0\" fill=\"none\" style=\"stroke:var(--drop)\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M259.3 91.0L253.5 89.6L256.4 85.7Z\" style=\"fill:var(--drop);stroke:none\"/><path d=\"M259.3 149.0 L217.7 181.0\" fill=\"none\" style=\"stroke:var(--drop)\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M217.7 181.0L220.6 175.7L223.5 179.6Z\" style=\"fill:var(--drop);stroke:none\"/><path d=\"M142.3 181.0 L100.7 149.0\" fill=\"none\" style=\"stroke:var(--drop)\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M100.7 149.0L106.5 150.4L103.6 154.3Z\" style=\"fill:var(--drop);stroke:none\"/><path d=\"M100.7 91.0 L142.3 59.0\" fill=\"none\" style=\"stroke:var(--drop)\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M142.3 59.0L139.4 64.3L136.5 60.4Z\" style=\"fill:var(--drop);stroke:none\"/><rect x=\"121.0\" y=\"4.0\" width=\"118\" height=\"52\" rx=\"8\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"20.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">手放したい世帯</text><text x=\"180.0\" y=\"34.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（図1の38%）</text><text x=\"180.0\" y=\"48.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">から買い取る</text><rect x=\"238.0\" y=\"94.0\" width=\"118\" height=\"52\" rx=\"8\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"297.0\" y=\"117.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">工房で再生</text><text x=\"297.0\" y=\"131.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（ベテランと若手）</text><rect x=\"121.0\" y=\"184.0\" width=\"118\" height=\"52\" rx=\"8\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"207.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">生徒の家庭に</text><text x=\"180.0\" y=\"221.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">月額で貸す</text><rect x=\"4.0\" y=\"94.0\" width=\"118\" height=\"52\" rx=\"8\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"63.0\" y=\"117.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">続けば購入へ</text><text x=\"63.0\" y=\"131.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">台帳の調律の顧客に</text></svg>\n【図】出し手（図1）と受け手（第11段落）を、工房と月額の貸し出しでつなぐ。\n・**効果**：業者への流出（第7段落）を防ぐ。貸し出しの収入に加え、貸したピアノの調律で台帳の世帯が増え、生徒の上達と継続（月謝）も支える。「業者に渡すのは忍びない」世帯には、地域の子が弾き継ぐことが業者との違いになる。設問文に「地域」の語はないが、第15段落の社長と長女の思い（地域の家庭とピアノに関わり続ける）にも合う。\n・**別の答え方**：「再生したピアノを、業者から仕入れている中古の代わりに店頭で売る（第9段落）」「手放すつもりはない世帯（27%）や、子どもや孫が弾いている世帯（6%）に、点検と調律の再開を勧める」「自宅にピアノがない大人の生徒にも貸す」。「また弾きたい」世帯（20%）への大人の講座は、第3問で使う。\n【ひっかけ注意】新品への買い替えを勧める案は条件の外。電子ピアノの品ぞろえや値引きは、2015年に品ぞろえを増やしても売上が伸びず（第9段落）、量販店・通販と価格で競うことになる。「下取りして業者に売る」は今のやり方で、ピアノが地域の外に出ていき、B社の売上も増えない。\n【2次】j2.mix.price|価格と販路\n【2次】j2.mix.product|商品・サービス（何を）\n【1次】kigyo.3.8.4|価格戦略分類（サブスクリプション）\n【1次】kigyo.3.12.1|リキッド消費とシェアリング"
+  },
+  {
+   "k": "q3a",
+   "h": "第3問（設問1）",
+   "dai": 3,
+   "pts": 10,
+   "qtext": "B社は、教室と小ホールが空いている時間帯を生かして、大人向けの新しい講座を始めたいと考えている。\n（設問1）\n図2と与件の内容を踏まえ、この講座で主なターゲットとすべき客層と、その理由を50字以内で述べよ。",
+   "ask": "第3問の前提：教室と小ホールの空き時間を使う大人向けの新しい講座。設問1は、図2と与件から、主に狙う客層とその理由。50字以内。配点は第3問で計30点（設問ごとの内訳は示されていない。10点は目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "客層と理由",
+     "limit": 50
+    }
+   ],
+   "model": {
+    "a": "平日昼に通える60代以上のピアノ経験者。大人で最も伸び、夜の運転が不安で、公民館の講座も人気なため。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "平日の昼に通える60代以上",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "図2で大人の中で最も伸びた",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "夜の通学（運転）に不安",
+     "w": 2
+    },
+    {
+     "f": "a",
+     "t": "経験者・公民館の人気（需要）",
+     "w": 1
+    }
+   ],
+   "basis": [
+    [
+     10,
+     "平日の午前〜15時ごろは教室がほぼ空き。小ホールも発表会のほかは空き"
+    ],
+    [
+     14,
+     "図2：60代以上が3→15→37人。多くは子どもの頃に習った経験。夜の運転が不安"
+    ],
+    [
+     15,
+     "公民館の講座に定員を超える申し込み。参加者の多くは60代以上"
+    ],
+    [
+     2,
+     "65歳以上の人口が4割ほど増えた"
+    ]
+   ],
+   "aim": "空いている時間帯に開く大人向けの講座の主な客層を、図2の年代別の推移と与件の生徒の声・地域の状況から選び、理由を示す力をみる。",
+   "e": "・**題意**：空いている時間帯（第10段落：平日の午前〜15時ごろ）に開く大人向けの講座の、主なターゲットと理由。図2を必ず使う。\n・**組み立て**：①時間帯：平日の昼に通える人。②図2：大人の中で伸びたのは60代以上（3→15→37人。大人の合計57人のうち37人）。③理由：夜の運転が不安（第14段落）、公民館の講座の人気（第15段落）。④絞り込み：子どもの頃に習った経験者（再開）。\n**客層の候補を比べる**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 137\" role=\"img\" aria-label=\"客層の候補を比べる\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"37.4\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"41.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">客層</text><text x=\"124.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">図2（2019</text><text x=\"124.0\" y=\"30.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">→2025）</text><text x=\"241.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">平日の昼</text><text x=\"338.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">判定</text><text x=\"6\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">20〜40代</text><text x=\"160\" y=\"61.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">8→12人</text><text x=\"172\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">多くは仕事。</text><text x=\"172\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">大手の夜のコースと競う</text><text x=\"338.0\" y=\"61.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">×</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">50代</text><text x=\"160\" y=\"90.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">4→8人</text><text x=\"172\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">多くは仕事。伸びは小さい</text><text x=\"338.0\" y=\"90.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">△</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"120.7\" font-size=\"11\" style=\"fill:currentColor\">60代以上</text><text x=\"160\" y=\"120.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3→37人</text><text x=\"172\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">来やすい人が多い。</text><text x=\"172\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">夜の運転は不安</text><text x=\"338.0\" y=\"120.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">◎</text><path d=\"M1 38.4L359 38.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M82 0L82 134.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M166 0L166 134.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M316 0L316 134.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"134.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】図2の推移と、平日の昼に通えるかで比べた。\n・**別の答え方**：客層を「子どもが独立し、自宅にピアノが残る60代以上」とする。理由に「駅に近く、バスで通える」「65歳以上の人口の増加」。\n【ひっかけ注意】「大人」「シニア」だけでは、図2を読んだことが伝わらない（年代を書く）。50代も伸びたが（4→8人）人数は少なく、平日の昼は働く人が多い。20〜40代は平日の昼に来にくく、郊外の大手の夜のコースと競う。\n【2次】j2.mix.target|ターゲット（誰に）\n【1次】kigyo.3.2.2|マーケティング・マネジメント（STPと4P）"
+  },
+  {
+   "k": "q3b",
+   "h": "第3問（設問2）",
+   "dai": 3,
+   "pts": 20,
+   "qtext": "B社は、教室と小ホールが空いている時間帯を生かして、大人向けの新しい講座を始めたいと考えている。\n（設問2）\n設問1の客層に講座を利用してもらうため、どのような講座を、どのように知らせるべきか。B社の既存の顧客と、B社と接点のない新規の顧客のそれぞれへの知らせ方を含めて、中小企業診断士として100字以内で助言せよ。",
+   "ask": "第3問の前提と配点の扱い（20点は目安）は設問1と同じ。設問1の客層向けの講座の中身と知らせ方。既存の顧客と、接点のない新規の顧客の両方への知らせ方を入れる。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "仲間と学び、小ホールで発表できる少人数の再開講座を平日昼に開く。既存顧客には調律の訪問時や顧客台帳で案内し、新規顧客には公民館に集まる層を体験会に招き、通い続ける生徒を増やして空き教室を生かす。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "経験者向けの再開講座",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "小ホールで発表する目標の場",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "既存：調律の訪問時・台帳で案内",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "新規：公民館に集まる層を体験会へ",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "継続する生徒を増やし空きを生かす",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     5,
+     "調律は1時間半ほど。家族の様子を聞くが、台帳には書いていない"
+    ],
+    [
+     7,
+     "大人が弾く世帯に、時間ができたらまた弾きたいという声（図1は20%）"
+    ],
+    [
+     10,
+     "小ホールは発表会のほかはあまり使われない。平日の昼は教室も空き"
+    ],
+    [
+     14,
+     "大人の生徒に演奏を披露する場がない。目標がないと張りが出ない"
+    ],
+    [
+     15,
+     "長女は大人向けコースの企画・運営の経験。公民館の講座は定員超えで、60代以上が多い"
+    ]
+   ],
+   "aim": "設問1で選んだ客層に向けた講座の中身と、B社の既存の顧客・接点のない新規の顧客それぞれへの知らせ方を、与件の声と資源から助言する力をみる。",
+   "e": "・**題意**：設問1の客層（平日の昼に通える60代以上の経験者）に向けた、講座の中身（何を）と知らせ方（どのように）。知らせ方は既存の顧客と新規の顧客の両方。\n・**組み立て**：中身＝大人の生徒の声（目標がない）と、演奏を披露する場がないこと（第14段落）に、空いている小ホール（第10段落）で応える。昔習った経験を生かす再開の講座とし（第14段落）、少人数で同年代の仲間と学べるようにして続けやすくする（仲間・少人数は公民館の合唱などの講座の人気からの推論なので、観点は「経験者向けの再開講座」に置いた）。既存＝今も調律を頼む世帯には、家族の様子を聞ける調律の訪問（第5段落）で案内し、長く依頼がない「また弾きたい」世帯（図1の20%）には、顧客台帳の住所や電話で案内する。新規＝公民館の講座に集まる60代以上（第15段落）を、体験会に招く。公民館は社会教育法で特定の営利事業を助けることを禁じられ、民間の勧誘の場には使いにくい（市の決まりによる）ので、体験会は自社の小ホールで開く。\n・**効果**：通い続ける大人の生徒を増やし、平日の昼の教室と小ホールを生かす（月謝の収入）。講座の生徒の自宅のピアノの調律にもつながる。\n・**別の答え方**：既存の接点に「子どもの発表会に集まる祖父母（第10段落）」「夜のコースに通う60代以上の生徒」。中身に「長女の大人向けの企画の経験を生かし、曲の目標と段階を決める」「自宅にピアノがない人に、第2問の再生したピアノを貸す」「雨の日に休んでも振り替えられる回数制にする（第10段落の月4回の前払いと、第14段落の声）」。新規に「駅の周りの昼の買い物客に、小ホールの演奏会で知らせる」。\n【ひっかけ注意】知らせ方が片方だけ（既存だけ、新規だけ）だと条件を満たさない。新聞の折り込みチラシは2024年に試して問い合わせが数件（第14段落）。「SNSで発信する」も、SNSを使っていないB社の体制から見て弱い。月謝の値引きは、大手の安い教室と価格で競うことになる。設問1と違う客層（会社員・子ども）向けの中身を書かない。\n【2次】j2.mix.promo|販促とコミュニケーション\n【2次】j2.rel.crm|顧客との関係づくり\n【2次】j2.rel.collab|協業と地域の資源\n【1次】kigyo.3.4.1|リレーションシップ・マーケティング（CRM）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 20,
+   "qtext": "B社の教室では、小学校の高学年から中学生になる時期に退会する生徒が多い。B社は、生徒との長期的な関係を保つという観点から、オンラインを活用した取り組みを行いたいと考えている。誰に、何を、どのように提供すべきか。中小企業診断士として100字以内で助言せよ。",
+   "ask": "高学年から中学生の時期に退会が多い。生徒との関係を長く保つ観点で、オンラインを使った取り組みを、誰に・何を・どのようにの形で助言。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "部活や塾で決まった曜日に通えない高学年と中学生に、日時を選べるオンラインのレッスンを提供する。若手講師が編曲した好きな曲を動画で練習できるようにし、退会を防ぎ、大人になってからの再開にもつなげる。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "部活・塾で通えない高学年・中学生",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "日時を選べるオンラインのレッスン",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "若手講師が編曲した好きな曲",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "動画で自宅でも練習できる",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "退会を防ぎ将来の再開につなげる",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     10,
+     "レッスンは週1回30分で、曜日と時間を決めて受ける"
+    ],
+    [
+     12,
+     "退会の理由：決まった曜日に通えない、練習の時間がとれない。弾きたい曲の声。退会後は連絡が途絶えがち"
+    ],
+    [
+     13,
+     "20代の講師は編曲が得意で、演奏の動画をSNSに載せている。B社は発信していない"
+    ],
+    [
+     14,
+     "60代以上の生徒の多くは、子どもの頃にピアノを習っていた"
+    ]
+   ],
+   "aim": "生徒との長期的な関係を保つ観点から、退会の多い時期の生徒に向けたオンラインの活用策を、誰に・何を・どのようにの形で助言する力をみる。",
+   "e": "・**題意**：観点は「生徒との長期的な関係を保つ」。相手は退会の多い時期（高学年〜中学生）の生徒。手段はオンライン。誰に・何を・どのようにと効果を100字で。\n・**組み立て**：退会の理由（第12段落）を、オンラインで1つずつ解く。決まった曜日に通えない（第10段落の曜日と時間の固定）→日時を選べるオンラインのレッスン。弾きたい曲がある→20代の講師の編曲（第13段落）。練習の時間がとれない→短い練習用の動画。\n・**効果**：退会を減らして関係を保つ（今は退会した家庭との連絡が途絶えがち：第12段落）。60代以上の生徒の多くが子どもの頃に習っていた（第14段落）ように、続けた経験は大人になってからの再開につながる（長期的な関係）。\n・**別の答え方**：「退会した後も、演奏の動画を送り合える場や、発表会・大人の講座の案内で関係を保つ」「保護者に練習の様子を動画で伝える」「月2回など、回数を選べる月謝にする」。\n【ひっかけ注意】観点は今の生徒との関係なので、新しい生徒を集めるSNSの発信やホームページの更新を中心にすると題意から外れる。「オンラインのレッスンを行う」だけでは、誰の、どの退会の理由を解くのかが伝わらない。教材をすべて流行の曲に替えるのではなく、生徒が選べる曲を加える。\n【2次】j2.rel.digital|デジタルの活用\n【2次】j2.rel.crm|顧客との関係づくり\n【1次】kigyo.3.4.1|リレーションシップ・マーケティング（CRM・LTV）\n【1次】kigyo.3.4.3|デジタル・マーケティング"
+  }
+ ]
+}
