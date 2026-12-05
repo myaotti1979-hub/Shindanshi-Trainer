@@ -1,0 +1,393 @@
+{
+ "id": "m2-03-3",
+ "r": 3,
+ "j": 3,
+ "theme": "ワイヤーハーネスメーカー：加工と組立・新型機の量産",
+ "yoken": [
+  "C社は、X県の工業団地にあるワイヤーハーネス（以下、ハーネス）のメーカーである。資本金は3,000万円、従業員は62名（パートを含む）で、総務部3名、営業部5名、製造部54名からなる。2025年度の売上高は約8億円である。ハーネスは、機器の中で電気や信号を伝える部品で、電線を必要な長さに切って両端に端子を付け、何本もの電線を束ねて、端子をコネクタ（機器の側の差込口とつなぐ部品）に差し込んで作る。製品は、すべて取引先の図面に合わせて作る受注生産である。取引先は、工作機械、計測器、業務用の空調機器、農業機械などのメーカー約50社で、売上高の約3割を農業機械メーカーのY社が占める。",
+  "C社は、1976年に現社長の父が創業した。当初は、近くにあった家電メーカーの工場の協力工場として、テレビや音響機器に使うハーネスを作った。同じ品番を毎日数千本作るため、ベルトコンベヤに沿って20名ほどの作業者が並び、各自が受け持ちの数本の電線を差し込んでは次の作業者に送る、流れ作業で組み立てていた。",
+  "1990年代の後半になると、その家電メーカーは生産を海外へ移し、C社への注文は数年で4分の1ほどに減った。先代の社長は、国内の産業機器のメーカーを回って、本数の少ない注文を数多く受ける方針に切り替えた。ベルトコンベヤを撤去して、作業台ごとに布線板（電線を通す道筋に沿ってピンを立てた板）を置き、1人の作業者が1本のハーネスを最初から最後まで組み立てる方式に改めた。2000年には、電線を切って被覆をむき、端子を付ける作業（以下、切断・圧着）を行う自動機を導入した。",
+  "2006年に、Y社との取引が始まった。Y社は機種が多く、機種ごとの生産台数が少ないため、多くの品番のハーネスを少しずつ発注する。C社は、Y社の求めに応じて、組み立てたハーネスのすべてについて、電気が正しく通るかを検査機で確かめる導通検査を始めた。現在、C社が扱う品番は約1,800、毎月の注文は約600件で、1件の本数は多くが10〜200本である。品番の多くは、注文が数か月に1度しかない。取引先からは、設計の変更に伴う図面の改訂や、数本だけの急ぎの注文も多いが、C社はこれまで、そうした注文にも応じてきた。",
+  "現社長は、2014年に先代から社長を引き継いだ。営業部の5名は、取引先ごとに担当を決めて窓口を務め、受けた注文を受注台帳（表計算ソフトのファイル）に入力して製造部に伝える。製造部は、製造部長の下に、生産管理課（2名）、資材課（3名）、加工課（8名）、組立課（32名）、検査課（8名）を置く。資材課は電線や端子、コネクタなどの購買と保管を、加工課は切断・圧着を、組立課は組立を、検査課は導通検査と外観の検査、梱包、出荷を受け持つ。",
+  "C社の工場は2つある。創業時からの第1工場が受注の増加で手狭になったため、2010年に、道路を挟んだ向かいにある元倉庫を借りて第2工場とした。2つの工場の入口は約80m離れている。工場の配置とモノの流れを図1に示す。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 353\" role=\"img\" aria-label=\"図1　工場の配置とモノの流れ\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図1　工場の配置とモノの流れ</text><text x=\"77.0\" y=\"41\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第1工場（創業時から）</text><text x=\"283.0\" y=\"41\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第2工場（2010年から）</text><rect x=\"2\" y=\"49\" width=\"150\" height=\"250\" rx=\"3\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1.6\"/><rect x=\"208\" y=\"49\" width=\"150\" height=\"250\" rx=\"3\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1.6\"/><rect x=\"156\" y=\"49\" width=\"48\" height=\"250\" style=\"fill:var(--ink-3);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"65\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">道路</text><rect x=\"8\" y=\"57\" width=\"138\" height=\"38\" rx=\"4\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1\"/><text x=\"77.0\" y=\"67.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">事務所</text><text x=\"77.0\" y=\"80.0\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">総務部・営業部・</text><text x=\"77.0\" y=\"93.0\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">生産管理課</text><rect x=\"8\" y=\"103\" width=\"138\" height=\"52\" rx=\"4\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1\"/><text x=\"77.0\" y=\"120.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">資材置き場（資材課）</text><text x=\"77.0\" y=\"133.0\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">電線・端子・コネクタ・</text><text x=\"77.0\" y=\"146.0\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">テープ・チューブ</text><rect x=\"8\" y=\"163\" width=\"138\" height=\"44\" rx=\"4\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1\"/><text x=\"77.0\" y=\"182.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">加工課</text><text x=\"77.0\" y=\"195.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">自動機5台・手作業の圧着</text><rect x=\"8\" y=\"215\" width=\"138\" height=\"40\" rx=\"4\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1\"/><text x=\"77.0\" y=\"232.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">外観検査・梱包</text><text x=\"77.0\" y=\"245.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">検査課3名</text><rect x=\"8\" y=\"263\" width=\"138\" height=\"28\" rx=\"4\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1\"/><text x=\"77.0\" y=\"281.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">出荷場</text><rect x=\"214\" y=\"57\" width=\"138\" height=\"150\" rx=\"4\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1\"/><text x=\"283.0\" y=\"123.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">組立課</text><text x=\"283.0\" y=\"136.0\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">作業台30台（布線板）</text><text x=\"283.0\" y=\"149.0\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">班長2名・作業者29名</text><rect x=\"214\" y=\"215\" width=\"138\" height=\"40\" rx=\"4\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1\"/><text x=\"283.0\" y=\"232.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">導通検査</text><text x=\"283.0\" y=\"245.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">検査課4名・検査機3台</text><path d=\"M77.0 156 L77.0 162\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M77.0 162L75.0 157.4L79.0 157.4Z\" style=\"fill:currentColor;stroke:none\"/><text x=\"89.0\" y=\"163.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">①</text><path d=\"M77.0 256 L77.0 262\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M77.0 262L75.0 257.4L79.0 257.4Z\" style=\"fill:currentColor;stroke:none\"/><text x=\"89.0\" y=\"263.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">⑤</text><path d=\"M146 185.0 L214 185.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M214 185.0L208.5 187.4L208.5 182.6Z\" style=\"fill:currentColor;stroke:none\"/><text x=\"180.0\" y=\"179.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">②</text><path d=\"M214 235.0 L146 235.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M146 235.0L151.5 232.6L151.5 237.4Z\" style=\"fill:currentColor;stroke:none\"/><text x=\"180.0\" y=\"229.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">④</text><path d=\"M283.0 208 L283.0 214\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M283.0 214L281.0 209.4L285.0 209.4Z\" style=\"fill:currentColor;stroke:none\"/><text x=\"295.0\" y=\"215.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">③</text><text x=\"3\" y=\"319\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">①電線と端子を加工課へ　②加工した電線（台車。</text><text x=\"3\" y=\"333\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">毎日10時と15時）　③組み立てたハーネス　④導通検査の合格品</text><text x=\"3\" y=\"347\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">（台車）　⑤梱包した製品。2つの工場の入口の間は約80m。</text></svg>",
+  "生産管理課は、課長と担当者の2名である。毎週金曜日に、受注台帳をもとに翌週に加工する品番と本数を決め、加工指示書にして加工課に渡す。生産管理課が作る指示はこれだけで、組立は、組立課の2名の班長が、毎朝、第2工場に届いている電線の中から納期の近い品番を選んで、作業者に割り当てる。品番ごとに組立に何分かかるかは決めておらず、組立課に残っている仕事の量は、班長が作業台と届いた箱を見て判断している。",
+  "加工課は、課長と担当者7名で、自動機5台による切断・圧着と、自動機では付けられない特殊な端子の手作業での圧着を行う。自動機は、電線の太さや色、端子の種類が替わるたびに、部品の付け替えと試し切りが要る。そのため加工課は、加工指示書にある1週間分の品番のうち、電線と端子が同じものをまとめて加工している。加工した電線は、品番ごとに袋に入れて箱に詰め、加工課の担当者が、毎日10時と15時に台車で第2工場へ運ぶ。",
+  "組立課は、課長、班長2名と、作業者29名（うちパート24名）からなる。作業者は、班長から割り当てられた品番の組立図と電線の袋を受け取り、布線板に電線を通して並べ、端子をコネクタに差し込み、テープを巻いて束ねる。第2工場では、届いた箱の置き場が決まっておらず、作業台の間や通路に置かれるため、作業者が割り当てられた品番の袋を探して回ることが多い。1つの品番の電線が別々の日に届き、組立を途中で止めることもある。組立に使うコネクタやテープ、チューブは資材課が資材置き場で保管しており、作業者は、必要になるたびにそこへ取りに行く。",
+  "組立図は、新しい品番の注文や図面の改訂があるたびに、組立課の班長が、取引先の図面に電線を通す順番やテープを巻く位置などを書き込んで作り、品番ごとに紙で保管している。組立図に書かれていない細かな手順や注意点（電線を通す順の工夫や、間違えやすい差し込みの位置など）は、家電の時代から勤める熟練の作業者6名が覚えており、ほかの作業者は熟練者に聞きながら組み立てている。熟練者のうち4名は60歳代の後半で、2〜3年のうちに退職したいと話している。",
+  "新しく入った作業者は、熟練者の隣で組立を覚える。1人で多くの品番を組み立てられるようになるには、半年ほどかかる。導通検査で誤配線（端子をコネクタの違う位置に差し込むなど）が見つかったハーネスは、2025年度に約300本あり、その多くは経験の浅い作業者が組み立てたものであった。手直しは熟練者が行う。誤配線のあった品番と位置は、検査課が手書きの検査票に記入して保管しているが、組立課には伝えていない。",
+  "導通検査に合格したハーネスは、台車で第1工場に運ばれ、検査課が外観を検査し、梱包して出荷する。この運搬は時刻を決めておらず、検査課の担当者が手のあいたときに取りに行く。2025年度には、注文の約1割で納期に遅れた。取引先から納期を問い合わせられると、営業担当は組立課の班長に電話で尋ね、班長は第2工場の箱や作業台を見て回ってから答えている。組立課では、納期が迫った品番を急いで割り込ませるため、作業者が組立の途中で別の品番に替わることもある。2025年度の組立課の残業は、月平均で延べ約500時間であった。",
+  "C社では、受注台帳は営業部の表計算ソフトのファイル、加工指示書と組立図は紙、検査票は手書きで、それぞれ別の場所で保管されている。社長は2025年に、作業台に置けるタブレット端末を3台、試しに購入した。現在は、班長が取引先から届いた図面のデータを見るのに使っている。",
+  "2026年に入り、Y社は、電動の小型農業機械を新たに開発し、2027年の秋から量産すると発表した。Y社はC社に、その機械に使う大型のハーネス3品番の量産を打診した。3品番は1本に電線が60〜90本あり、合わせて月に約1,200本を、週2回に分けて納めることが求められている。C社は2026年8月に試作品を作り、Y社の評価を通った。試作での1本あたりの作業時間は図2のとおりである。Y社は2027年の春に、量産と同じ方法で作る量産試作を行い、C社の工程を確かめたいとしている。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 256\" role=\"img\" aria-label=\"図2　試作での1本あたりの作業時間（分）\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図2　試作での1本あたりの作業時間（分）</text><g transform=\"translate(10,27)\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"100.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">作業</text><text x=\"235.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">熟練者</text><text x=\"305.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">経験1年</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">組立図で、電線を通す順と</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">差し込む位置を確かめる</text><text x=\"264\" y=\"45.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">5</text><text x=\"334\" y=\"45.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">17</text><path d=\"M1 60.6L339 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">電線を布線板に通して並べる</text><text x=\"264\" y=\"75.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">18</text><text x=\"334\" y=\"75.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">27</text><path d=\"M1 82.8L339 82.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"97.9\" font-size=\"11\" style=\"fill:currentColor\">端子をコネクタに差し込む</text><text x=\"264\" y=\"97.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">15</text><text x=\"334\" y=\"97.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">32</text><path d=\"M1 105.0L339 105.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"120.1\" font-size=\"11\" style=\"fill:currentColor\">テープを巻いて束ねる</text><text x=\"264\" y=\"120.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">10</text><text x=\"334\" y=\"120.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">12</text><path d=\"M1 127.2L339 127.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"142.3\" font-size=\"11\" style=\"fill:currentColor\">チューブをかぶせ、札を付ける</text><text x=\"264\" y=\"142.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3</text><text x=\"334\" y=\"142.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">4</text><path d=\"M1 149.4L339 149.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"164.5\" font-size=\"11\" style=\"fill:currentColor\">組み上がりを自分で見直す</text><text x=\"264\" y=\"164.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">1</text><text x=\"334\" y=\"164.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3</text><path d=\"M1 171.6L339 171.6\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"186.7\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">計</text><text x=\"264\" y=\"186.7\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">52</text><text x=\"334\" y=\"186.7\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">95</text><path d=\"M1 23.2L339 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M200 0L200 192.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M270 0L270 192.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"338\" height=\"192.8\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></g><text x=\"3\" y=\"236\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">2026年8月の試作。電線84本・コネクタ8個の品番を、</text><text x=\"3\" y=\"250\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">熟練者2名と、勤めて1年の作業者2名が、3本ずつ作った平均。</text></svg>",
+  "社長は、この量産を引き受け、Y社との取引を広げたいと考えている。一方、組立課長は、今の組立課の人員で、ほかの注文に加えて月に1,200本を作るのは難しいと話している。近年は、パートを募集しても応募が少ない。社長は、Y社の量産を軌道に乗せながら、多くの取引先からの本数の少ない注文にもこれまでどおり応え、納期の遅れをなくしたいと考えている。"
+ ],
+ "gist": [
+  "C社の概要：ハーネス、受注生産、Y社が3割",
+  "創業：家電の協力工場、コンベヤの流れ作業",
+  "注文の減少、少量の注文へ、1人で通す組立",
+  "Y社、全数の導通検査、約1,800品番、急ぎ",
+  "現社長、営業の受注台帳、製造部の5つの課",
+  "2つの工場、入口の間は約80m（図1）",
+  "生産管理課：週の加工指示、組立は班長が選ぶ",
+  "加工課：同じ電線をまとめて加工、1日2回",
+  "組立課：箱を探す、別の日の電線、部材",
+  "紙の組立図、熟練者6名、4名の退職の意向",
+  "習熟に半年、誤配線約300本、手書きの検査票",
+  "合格品の運搬、約1割の遅れ、問い合わせ",
+  "別々の情報、試しに買ったタブレット",
+  "Y社の新型機：3品番・月1,200本（図2）",
+  "社長の考え、組立課長の見方、少ない応募"
+ ],
+ "lesson": [
+  "第1問は「現在の」「生産面の」：1人で通して組み立てる方式と全数の導通検査（第3・4段落）が強み、組立図にない手順を熟練者の記憶に頼ること（第10・11段落）が弱み。家電の時代の流れ作業は過去、取引先ごとの営業の担当は販売面。",
+  "第2問は部門と場所の切り分け：設問1は生産管理課の業務（組立の日程も時間の基準もなく、進み具合は班長の目＝計画と統制）、設問2は図1から読む第2工場の作業（箱の置き場がない、部材は道路の向かいの第1工場）で、対応策は移転や増築以外。問題点と対応策を1対1の対にする。",
+  "第3問は「課題」と「ITの観点」：課題は目指す状態で書き、残す情報（手順・写真や動画・誤配線の記録）と使う所（作業台のタブレット）まで具体的に。量産の3品番の組み立て方は第4問。",
+  "第4問は図2の読み取り：熟練者と経験1年の差43分の約7割が「確かめる」と「差し込む」。量の多い3品番は工程に分けた流れ作業にし、家電の時代の経験者を指導役に、量産試作までに標準作業を決めて訓練する。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 20,
+   "qtext": "C社の現在の生産面の強みと弱みを、それぞれ40字以内で述べよ。",
+   "ask": "今のC社の、生産面での強み（a）と弱み（b）。欄は別々で、各40字以内。配点20点（欄ごとの内訳は示していない。10点ずつは目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "(a) 強み",
+     "limit": 40
+    },
+    {
+     "k": "b",
+     "label": "(b) 弱み",
+     "limit": 40
+    }
+   ],
+   "model": {
+    "a": "1人で通して組む方式で多品種少量や急ぎに応じ、全数の導通検査で不良の流出を防ぐ。",
+    "b": "組立図にない手順を熟練者の記憶に頼り、新人は習熟に半年かかり誤配線も出ること。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "1人で通して組み立てる方式",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "全数の導通検査",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "多品種少量や急ぎに応じる",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "手順を熟練者の記憶に頼る",
+     "w": 4
+    },
+    {
+     "f": "b",
+     "t": "新人の習熟に半年かかる",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "経験の浅い人の誤配線",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     3,
+     "1990年代の後半に、少量の注文を数多く受ける方針へ。コンベヤをやめ、1人で1本を通して組む方式に。2000年に自動機"
+    ],
+    [
+     4,
+     "Y社の求めで全数の導通検査。約1,800品番、月に約600件、1件は多くが10〜200本。改訂や数本の急ぎにも応じてきた"
+    ],
+    [
+     10,
+     "組立図にない手順や注意点は熟練者6名が覚え、ほかの人は聞きながら組む。4名は60歳代後半"
+    ],
+    [
+     11,
+     "1人で組めるまで半年。誤配線は2025年度に約300本で、多くは経験の浅い人の組立"
+    ]
+   ],
+   "aim": "今のC社の生産面の強みと弱みを、過去の事業や販売面、取引の結果と区別し、与件の根拠から書けるかをみる。",
+   "e": "・**題意**：「現在の」「生産面の」強みと弱みを、各40字で（数の指定はない。40字なら要素は1〜2つ）。過去の事業、販売面、取引の結果は入れない。\n・**組み立て**：強みは、1990年代の転機で作った「1人で1本を通して組み立てる方式」（第3段落）と、Y社の求めで始めた全数の導通検査（第4段落）を、約1,800品番・急ぎや改訂の注文に応じてきた事実（第4段落）に結ぶ。弱みは、組立図にない手順を熟練者の記憶に頼ること（第10段落）と、その結果の習熟の遅さ・誤配線（第11段落）。第12段落の納期の遅れは第2問の問題で、改訂や急ぎに応じてきた仕組みそのものは強みに書ける。\n・**表と裏**：同じ「1人で通して組み立てる方式」が、多品種少量への柔軟さ（強み）と、1人が多くの品番の手順を覚えなければならない難しさ（弱み）を生んでいる。第3問と第4問は、この弱みへの手を別々の品番で問う。\n・**別の答え方**：強みに「切断・圧着の自動機」（第3段落）。弱みに「組立の日程も時間の基準もない」（第7段落）、「2つの工場に分かれ、運搬と探す時間が多い」（第6・9段落）。どちらも弱みとして成り立つ（自己採点では弱みの観点の半分ほど）が、第2問で原因として問われる。熟練者の記憶に頼る点は、今の組み立て方（1人で通す方式）の裏側で、第3問・第4問の前提にもなるので、第1問で先に書く。\n【ひっかけ注意】家電の時代の流れ作業（第2段落）は過去の事業で、今の強みではない（第4問で生かす経験）。取引先ごとに営業の担当を決めているのは販売面。Y社が売上高の約3割を占めるのは取引の結果。「誤配線が多い」は与件より強い（約300本とあるだけ）。\n【2次】j3.over.company|与件のC社の姿と生産の形\n【1次】unei.1.2.5|生産方式"
+  },
+  {
+   "k": "q2a",
+   "h": "第2問（設問1）",
+   "dai": 2,
+   "pts": 20,
+   "qtext": "C社では、2025年度に、注文の約1割で納期に遅れた。\n（設問1）\n生産管理課の業務について、納期の遅れにつながっている問題点と、その対応策を、それぞれ60字以内で述べよ。",
+   "ask": "第2問の前提：2025年度は注文のおよそ1割が納期を守れなかった。設問1は、生産管理課の業務にある、納期の遅れにつながる問題点（a）と、それへの対応策（b）。各60字以内。配点は第2問で計40点（設問ごとの内訳は示していない。20点は目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "(a) 問題点",
+     "limit": 60
+    },
+    {
+     "k": "b",
+     "label": "(b) 対応策",
+     "limit": 60
+    }
+   ],
+   "model": {
+    "a": "加工の週の指示しか作らず、組立の順序と日程は班長任せで、時間の基準もなく残りの仕事と進み具合を班長の目に頼る。",
+    "b": "品番ごとに組立の標準時間を定めて負荷を見積もり、納期順の組立の日程を立てて加工もそれに合わせて指示し、進捗を管理する。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "加工の週の指示だけで組立は班長任せ",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "時間の基準なく残りと進捗は班長の目",
+     "w": 4
+    },
+    {
+     "f": "b",
+     "t": "標準時間で組立の負荷を見積もる",
+     "w": 4
+    },
+    {
+     "f": "b",
+     "t": "組立の日程に合わせて加工を指示",
+     "w": 5
+    },
+    {
+     "f": "b",
+     "t": "進捗を把握し共有する",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     7,
+     "生産管理課が決めるのは翌週に加工する品番と本数だけ。組立は班長が毎朝選び、所要の時間も決めていない"
+    ],
+    [
+     8,
+     "加工課は、1週間分の品番から電線と端子の同じものを集めて加工する"
+    ],
+    [
+     9,
+     "1つの品番の電線が別の日に届き、組立が途中で止まる"
+    ],
+    [
+     12,
+     "問い合わせには班長が見て回って答える。急ぎの割り込みで、途中で別の品番に替わる"
+    ]
+   ],
+   "aim": "納期の遅れにつながる生産管理課の業務の問題点を与件から見抜き、その問題点と対になる対応策を書き分けられるかをみる。",
+   "e": "・**題意**：第2問は、同じ「納期の遅れ」の原因を、部門と場所で分けて問う。設問1は「生産管理課の業務」に限り、問題点（今の悪い状態）と対応策（誰が何をするか）を1対1の対にする。\n・**組み立て**：問題点は、作る指示が加工の週の指示だけで、組立の順序と日程は班長が毎朝決めること、品番ごとの組立の時間の基準がなく、残りの仕事も進み具合も班長の目に頼ること（第7段落）。そのため、加工課が電線の同じものをまとめて加工すると（第8段落）、1つの品番の電線が別の日に届き（第9段落）、割り込みで途中の品番が替わり、問い合わせにもすぐ答えられない（第12段落）。\n・**対応策**：計画では、標準時間で組立の負荷を見積もり、納期の順に組立の日程を立て、加工の指示もその日程に合わせる（日程計画）。1週間分をまとめて加工する今より付け替え（第8段落）は増えるので、加工は日ごとに指示し、同じ日の分の中で電線と端子の同じものをまとめ、加工課の手が足りるかも確かめる。統制では、進み具合と残りを受注台帳の品番とつないでつかみ、営業部と共有する（進捗管理）。\n**第2問の切り分け**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 249\" role=\"img\" aria-label=\"第2問の切り分け\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"31.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"136.5\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">設問1</text><text x=\"285.5\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">設問2</text><text x=\"31.0\" y=\"38.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">対象</text><text x=\"68\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">生産管理課の業務</text><text x=\"217\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">第2工場の組立の作業</text><path d=\"M1 45.4L359 45.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"31.0\" y=\"68.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">扱うもの</text><text x=\"68\" y=\"68.1\" font-size=\"11\" style=\"fill:currentColor\">情報（計画と進み具合）</text><text x=\"217\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">モノ（箱・</text><text x=\"217\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">部材）と人の動き</text><path d=\"M1 82.8L359 82.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"31.0\" y=\"113.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">問題点</text><text x=\"68\" y=\"97.9\" font-size=\"11\" style=\"fill:currentColor\">組立の日程も</text><text x=\"68\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">時間の基準もなく、</text><text x=\"68\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">残りは班長の目で判断</text><text x=\"217\" y=\"97.9\" font-size=\"11\" style=\"fill:currentColor\">置き場がなく電線を探す。</text><text x=\"217\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">部材は第1工場まで</text><text x=\"217\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">取りに行く</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"31.0\" y=\"165.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">対応策</text><text x=\"68\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">標準時間→納期順の組立の</text><text x=\"68\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">日程→日ごとの加工。</text><text x=\"68\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">進捗を把握</text><text x=\"217\" y=\"158.1\" font-size=\"11\" style=\"fill:currentColor\">箱の置き場と部材の棚。</text><text x=\"217\" y=\"173.3\" font-size=\"11\" style=\"fill:currentColor\">注文ごとにそろえて届ける</text><path d=\"M1 188.0L359 188.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"31.0\" y=\"203.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">1次の</text><text x=\"31.0\" y=\"218.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">言葉</text><text x=\"68\" y=\"210.7\" font-size=\"11\" style=\"fill:currentColor\">日程計画・進捗管理</text><text x=\"217\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">現品管理・運搬</text><text x=\"217\" y=\"218.3\" font-size=\"11\" style=\"fill:currentColor\">（マテハン）</text><path d=\"M1 225.4L359 225.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"31.0\" y=\"240.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">入れない</text><text x=\"68\" y=\"240.5\" font-size=\"11\" style=\"fill:currentColor\">置き場・部材（設問2）</text><text x=\"217\" y=\"240.5\" font-size=\"11\" style=\"fill:currentColor\">組立の日程（設問1）</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M62 0L62 246.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M211 0L211 246.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"246.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】設問1は情報（計画と進み具合）、設問2はモノ（箱・部材）と人の動き。同じ「納期の遅れ」でも、書く場所が違う。\n・**別の答え方**：付け替えがなお多ければ、加工の指示を組立の日程の1〜2日分ずつにし、その中で電線の同じものをまとめる。急ぎの割り込みは、生産管理課が日程を組み直して決める。約1,800品番すべての時間を一度に測るのは重いので、電線やコネクタの数ごとの目安から始める。\n【ひっかけ注意】「箱の置き場を決める」「部材を第2工場に置く」は第2工場の作業（設問2）。「加工課がまとめて加工する」を問題点にすると、生産管理課の業務から外れる（加工の順を決めていないのが生産管理課の問題）。問題点の欄に「日程を立てる必要がある」と課題の形で書くと、対応策の欄と重なる。\n【2次】j3.prod.plan|生産計画と生産統制\n【1次】unei.1.2.9|スケジューリング（日程計画・PERT・負荷計画）\n【1次】unei.1.2.10|生産統制（現品・余力・進捗管理）"
+  },
+  {
+   "k": "q2b",
+   "h": "第2問（設問2）",
+   "dai": 2,
+   "pts": 20,
+   "qtext": "C社では、2025年度に、注文の約1割で納期に遅れた。\n（設問2）\n図1を踏まえ、第2工場で行われている組立の作業について、納期の遅れにつながっている問題点と、工場の移転や増築以外の対応策を、それぞれ60字以内で述べよ。",
+   "ask": "第2問の前提と配点の扱い（20点は目安）は設問1と同じ。設問2は、図1を使い、第2工場での組立の作業にある、納期の遅れにつながる問題点（a）と、工場を移したり建て増したりしない対応策（b）。各60字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "(a) 問題点",
+     "limit": 60
+    },
+    {
+     "k": "b",
+     "label": "(b) 対応策",
+     "limit": 60
+    }
+   ],
+   "model": {
+    "a": "箱の置き場が決まらず作業者が電線を探して回り、部材も道路向かいの第1工場まで取りに行くため、組立の時間が削られる。",
+    "b": "第2工場に納期順の箱の置き場と部材の棚を設け、注文ごとに電線と部材をそろえて作業台に届け、探す手間と往復をなくす。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "置き場がなく電線を探して回る",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "部材を第1工場まで取りに行く",
+     "w": 5
+    },
+    {
+     "f": "b",
+     "t": "納期順の箱の置き場を決める",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "部材の棚を第2工場に置く",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "注文ごとにそろえて届ける",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     6,
+     "道路の向かいの元倉庫を2010年に第2工場に。入口の間は約80m（図1：資材置き場は第1工場）"
+    ],
+    [
+     9,
+     "箱は通路や作業台の間に置かれ、作業者が袋を探して回る。部材は要るたびに資材置き場へ"
+    ],
+    [
+     8,
+     "加工した電線は1日2回、台車で第2工場へ"
+    ],
+    [
+     5,
+     "電線や部材の購買と保管は資材課"
+    ]
+   ],
+   "aim": "図1の配置と与件の作業の様子を結び、納期の遅れにつながる第2工場の組立の作業の問題点と、移転や増築によらない対応策を書けるかをみる。",
+   "e": "・**題意**：図1を使い、「第2工場での組立の作業」の問題点と対応策。対応策は、工場を移したり建て増したりしない方法に限る。設問1（生産管理課の計画）ではなく、作業の場でモノと人が動く所を書く。\n・**図1の読み方**：コネクタ・テープ・チューブの置き場（資材置き場）は第1工場にあり、組立は道路の向かいの第2工場（入口の間は約80m）。作業者は部材が要るたびに道路を渡って往復する（第9段落と図1）。電線の箱は1日2回届くが（第8段落）、置き場が決まらず、作業者が探して回る（第9段落）。\n・**組み立て**：問題点＝置き場がなく電線を探す＋部材を第1工場まで取りに行く→組立に使える時間が削られる。対応策＝第2工場に納期の順の箱の置き場（番地）と部材の棚を設け、注文ごとに電線と部材をそろえて作業台に届ける（資材課・加工課が届ける手を含む）。設問1の「納期順の組立の日程」があると、そろえて届けやすい。\n・**別の答え方**：よく使うコネクタやテープは第2工場の棚に一定量を置き、資材課が減った分を補う。合格品を第1工場へ運ぶ時刻を決める（第12段落。検査課の作業で、組立の作業の中心ではない）。\n【ひっかけ注意】「組立の日程を立てる」は設問1。電線が別の日に届いて組立が止まる（第9段落）のは第2工場だが、原因は加工の順（設問1）で、設問2で書くなら、そろった品番から作業台に届けることと対にする。「工場を1つにまとめる・建て替える」は、移転や増築にあたり条件で外されている（図1を見ると書きたくなる）。熟練者に聞く時間（第10段落）は技能の問題で、第3問で使う。図1を見ずに「部材を取りに行く」とだけ書くと、往復の重さ（道路を渡る）が伝わらない。\n【2次】j3.prod.flow|ボトルネック・段取りと納期\n【1次】unei.1.5.4|マテリアルハンドリング\n【1次】unei.1.4.4|工場計画（SLP・レイアウト）"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 20,
+   "qtext": "C社社長は、熟練者の退職に備えて、多くの取引先から受けている多品種少量の注文について、組立の技能を引き継ぎたいと考えている。そのための課題と対応策を、ITの活用の観点から120字以内で述べよ。",
+   "ask": "熟練者が辞める前に、多くの取引先の多品種少量の注文の組立の技能を引き継ぐための課題と対応策。ITの活用の観点に限る。120字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "課題と対応策",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "課題は、熟練者が覚える手順と注意点を退職までに品番ごとに残すことである。組立図をデータ化し、熟練者の作業の写真と動画、検査票の誤配線の位置を品番ごとに加えて、作業台のタブレットで見ながら数か月ぶりの品番も組み立てられるようにする。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "課題：手順と注意点を品番ごとに残す",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "組立図をデータ化する",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "熟練者の作業を写真・動画で",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "誤配線の位置を品番に加える",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "作業台のタブレットで見て組む",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     4,
+     "約1,800品番の多くは、数か月に1度しか注文がない"
+    ],
+    [
+     10,
+     "紙の組立図に書かれない手順や注意点を熟練者6名が覚える。4名は2〜3年で辞めたい意向"
+    ],
+    [
+     11,
+     "隣で覚えて半年。誤配線の品番と位置は手書きの検査票に書くが、組立課には伝えない"
+    ],
+    [
+     13,
+     "受注台帳・紙の組立図・手書きの検査票が別々。試しに買ったタブレット3台は、今は班長が図面を見るのに使う"
+    ]
+   ],
+   "aim": "熟練者の退職に備え、多品種少量の注文の組立の技能を引き継ぐための課題を示し、ITを使った対応策を、残す情報と使い方まで具体的に書けるかをみる。",
+   "e": "・**題意**：多品種少量の注文の組立の技能を引き継ぐための「課題」と「対応策」。観点は「ITの活用」。課題は目指す状態（〜を残す）で書き、問題点（〜に頼っている）の形にしない。\n・**組み立て**：①課題：熟練者が覚える手順と注意点（第10段落）を、退職（2〜3年のうち）までに品番ごとに残す。品番は約1,800で、多くは数か月に1度しか注文がない（第4段落）ので、記憶や隣で教わるだけでは引き継げない。②対応策：紙の組立図（第10・13段落）をデータにし、熟練者の作業の写真・動画と、手書きの検査票にある誤配線の品番と位置（第11段落）を品番ごとに加える。③使い方：試しに買ったタブレット（第13段落）を作業台に置き、見ながら組み立てる（今は3台なので、効果を確かめて作業台の数まで増やす）。\n**ITで残す情報と使う所**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 137\" role=\"img\" aria-label=\"ITで残す情報と使う所\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"42.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">残す情報</text><text x=\"124.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今</text><text x=\"212.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">入れる人</text><text x=\"310.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">使う所</text><text x=\"6\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">組立図</text><text x=\"90\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">紙</text><text x=\"90\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">（品番ごと）</text><text x=\"170\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">班長（新しい</text><text x=\"170\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">品番・改訂）</text><text x=\"266\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">作業台の</text><text x=\"266\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">タブレット</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"83.3\" font-size=\"11\" style=\"fill:currentColor\">手順と注意点</text><text x=\"90\" y=\"83.3\" font-size=\"11\" style=\"fill:currentColor\">熟練者の記憶</text><text x=\"170\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">熟練者</text><text x=\"170\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">（写真・動画）</text><text x=\"266\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">数か月ぶりの</text><text x=\"266\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">品番の組立</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">誤配線の</text><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">品番と位置</text><text x=\"90\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">手書きの</text><text x=\"90\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">検査票</text><text x=\"170\" y=\"120.7\" font-size=\"11\" style=\"fill:currentColor\">検査課</text><text x=\"266\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">組立図の注意・</text><text x=\"266\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">新人の教育</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M84 0L84 134.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M164 0L164 134.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M260 0L260 134.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"134.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】何を・誰が入れ・どこで使うか。誤配線の記録は、検査課から組立課へ戻す情報の流れになる。\n・**別の答え方**：誤配線の多い位置を、組立図の注意として目立たせる。受注台帳の品番と組立図のデータをつなぎ、組立を割り当てるときに手順も出す。\n【ひっかけ注意】「熟練者を再雇用する」「OJTで教える」だけでは、ITの観点を外す。「流れ作業にする」は量産の3品番の話（第4問）で、多品種少量の品番の答えではない。「タブレットを増やす」だけでは、何の情報を残すのかが分からない。\n【2次】j3.link.it|ITとデータの活用\n【2次】j3.prod.skill|作業の標準化と技能の継承\n【1次】unei.1.3.1|作業管理（標準作業・標準時間・多能工化）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 20,
+   "qtext": "Y社から打診された新型機のハーネス3品番の量産を引き受けるにあたり、量産の開始に向けて、C社が組立の工程で取り組むべきことを、図2を踏まえ、中小企業診断士として120字以内で助言せよ。",
+   "ask": "Y社が打診した新型機向け3品番の量産を引き受ける場合に、量産が始まるまでに組立の工程で行うこと。図2を使う。中小企業診断士としての助言。120字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "図2で経験の差が大きい確認と差し込みの時間を縮めるため、3品番は工程に分けた流れ作業とし、1人の受け持ちを絞り手順と差す位置を固定する。家電の時代の流れ作業を知る熟練者を指導役に、量産試作までに標準作業と時間を定めて作業者を訓練する。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "工程に分けた流れ作業で受け持ちを絞る",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "図2の差（確認・差し込み）を減らす",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "流れ作業を知る熟練者を指導役に",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "量産試作までに標準作業を定め訓練",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     14,
+     "新型機の3品番は1本に電線60〜90本、月に約1,200本を週2回納入。2027年春に量産試作（図2：熟練者52分、経験1年95分）"
+    ],
+    [
+     2,
+     "家電の時代は、20名ほどが並ぶコンベヤの流れ作業で、同じ品番を大量に組み立てた"
+    ],
+    [
+     10,
+     "熟練者6名は家電の時代から勤め、うち4名が2〜3年で辞めたい意向"
+    ],
+    [
+     15,
+     "組立課長は今の人員では難しいとみる。パートの応募は少ない"
+    ]
+   ],
+   "aim": "図2の作業時間の差と量産の条件を読み、新型機の3品番の量産の開始に向けて組立の工程で取り組むことを、離れた段落の経緯や人員と結んで助言できるかをみる。",
+   "e": "・**題意**：Y社の新型機の3品番の量産の開始に向けて、「組立の工程で」取り組むこと。図2を使う。加工・部材の調達・検査や、販売の条件は入れない。\n・**図2の読み方**：1本あたり熟練者52分、経験1年95分。差43分のうち、「確かめる」12分と「差し込む」17分で29分（約7割）。テープやチューブの差は小さい。経験の差は、どの順に通し、どこに差すかを確かめる所に出る。\n**図2の差（経験1年－熟練者）**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"図2の差（経験1年－熟練者、分）\" font-size=\"12\"><path d=\"M40 168L350 168\" style=\"stroke:currentColor\" stroke-width=\"1.3\" fill=\"none\"/><path d=\"M40 168L40 8\" style=\"stroke:currentColor\" stroke-width=\"1.3\" fill=\"none\"/><text x=\"44\" y=\"12\" font-size=\"10\" style=\"fill:currentColor\">分</text><rect x=\"48.3\" y=\"70.9\" width=\"35.1\" height=\"97.1\" style=\"fill:var(--drop);fill-opacity:0.3;stroke:var(--drop)\" stroke-width=\"1\"/><text x=\"65.8\" y=\"66.9\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">12</text><text x=\"65.8\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">確かめる</text><rect x=\"99.9\" y=\"95.2\" width=\"35.1\" height=\"72.8\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"117.5\" y=\"91.2\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">9</text><text x=\"117.5\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">通す</text><rect x=\"151.6\" y=\"30.5\" width=\"35.1\" height=\"137.5\" style=\"fill:var(--drop);fill-opacity:0.3;stroke:var(--drop)\" stroke-width=\"1\"/><text x=\"169.2\" y=\"26.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">17</text><text x=\"169.2\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">差し込む</text><rect x=\"203.3\" y=\"151.8\" width=\"35.1\" height=\"16.2\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"220.8\" y=\"147.8\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">2</text><text x=\"220.8\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">テープ</text><rect x=\"254.9\" y=\"159.9\" width=\"35.1\" height=\"8.1\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"272.5\" y=\"155.9\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">1</text><text x=\"272.5\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">チューブ</text><rect x=\"306.6\" y=\"151.8\" width=\"35.1\" height=\"16.2\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"324.2\" y=\"147.8\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">2</text><text x=\"324.2\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">見直す</text></svg>\n【図】3品番とも試作の品番（電線84本。3品番は60〜90本）と同じ時間がかかるとみた目安で、月1,200本では、熟練者並みでも月に約1,040時間、経験1年並みでは約1,900時間の組立になる（組立課の2025年度の残業は、月に延べ約500時間）。熟練者6名だけで組むと1人あたり月に約173時間（週40時間で働く1か月分ほど）で、ほかの注文に回れない（第15段落の組立課長の見方とも合う）。\n・**組み立て**：①方式：量が多く毎月続く3品番は、1人で通して組み立てる方式（第3段落）ではなく、工程に分けた流れ作業にし、1人の受け持ちを絞って手順と差す位置を固定する（確かめる時間が減り、経験の浅い人でも早く覚えられる）。②人：熟練者は6名で、うち4名は2〜3年のうちに退職したい意向（第10段落）、パートの応募も少ない（第15段落）。家電の時代に流れ作業を経験した熟練者（第2・10段落）を、立ち上げの指導役にする。③時期：Y社は2027年春の量産試作（第14段落）で、量産と同じ方法の工程を確かめる。それまでに流れ作業の受け持ちと標準作業・標準時間を決めて作業者を訓練し、量産試作で時間を確かめて秋の量産に備える（第2問の標準時間は日程を立てるため、ここでは受け持ちをそろえて教えるため）。\n・**別の答え方**：品番ごとに専用の布線板を作り、差す位置に印を付ける。週2回の納入（第14段落）に合わせ、毎日同じ量を作る。工程ごとの作業時間をそろえる（ライン編成）。1人で通して組む方式のまま、専用の布線板や印、手順書で確かめる時間を縮める答えも成り立ち、2つめと4つめの観点に当たる。ただ、1人が電線60〜90本のすべてを覚えるまで確かめる時間が残り、人手の足りなさ（第15段落）と家電の時代の経験（第2段落）も生かしていないので、1つめの観点は入らない（熟練者が教えるなら3つめは半分ほど）。\n【ひっかけ注意】「熟練者が1人で組み立てる」は人数が足りない。「パートを採用する」だけでは、半年の習熟（第11段落）と応募の少なさ（第15段落）に答えていない。自動の組立機の導入は与件に根拠がない。加工や部材の調達、検査の体制は「組立の工程で」の外。多品種少量の品番まで流れ作業にすると、第1問の強みを失う。\n【2次】j3.prod.skill|作業の標準化と技能の継承\n【1次】unei.1.2.6|ライン編成（ラインバランシング・編成効率）\n【1次】unei.1.2.5|生産方式"
+  }
+ ]
+}
