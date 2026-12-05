@@ -1,0 +1,350 @@
+{
+ "id": "k2-r02-1",
+ "y": 2,
+ "j": 1,
+ "theme": "温泉地の老舗蔵元の買収と再生、グループの人事制度",
+ "gist": [
+  "温泉地の老舗蔵元、店内は土産物、酒蔵は中庭に",
+  "売上は酒造2億・飲食と土産3億、従業員40名",
+  "江戸時代からの酒蔵、2000年代に売上が半分近くに",
+  "後継者なく廃業を迷い、地元の有力者に協力を仰ぐ",
+  "祖父は飲食・旅館の実業家、A社の友好的買収を決断",
+  "前経営者と顧問契約、ベテラン10名を従来の条件で",
+  "訪日客の兆しと地域活性化の確信、孫に立て直しを託す",
+  "A社長が帰郷し、3年近い修行で酒造りを学ぶ",
+  "敷地を改装し土産物店とレストラン、のちに日本酒バー",
+  "3事業を統括する体制、事務と取引はベテラン事務員",
+  "責任者は経験者を正規、現場は地元の非正規で採用",
+  "飲食・土産はグループの支援と訪日客で伸びる",
+  "血縁のない若い執行役員、直販で酒造の売上を伸ばす",
+  "若い女性社員が事務を引き継ぎ情報化、総務の責任者",
+  "家族主義の経営と年功の賃金、グループの人事が課題"
+ ],
+ "lesson": [
+  "第1問の主語は買収する側（祖父）、時点は買収の段階。「ビジョン」（目指す姿）と「理由」（条件を示した意図）を書き分け、1つの事実を2つの設問に重ねない。",
+  "手順を問われたら、与件の出来事（引き継ぎ→整理→システム化）を順に並べ、段階ごとの中身と目的を添える（第2問）。",
+  "前と後を比べて答える：ルートセールスと直販の違いから、新しく要る能力を導く（第3問）。設問文の「加えて」（やめたのではない）を落とさない。",
+  "人事制度の留意点は、与件の現状（家族主義・勘・年功）と、グループ全体の視点（事業の違いと公平）の両方に答える（第4問）。"
+ ],
+ "qs": [
+  {
+   "k": "q1a",
+   "h": "第1問（設問1）",
+   "dai": 1,
+   "pts": 20,
+   "ask": "第1問の前提：老舗蔵元のA社を買収する段階の、A社長の祖父（買収する側）についての設問。設問1は、A社の経営権を得るときに祖父が描いていたと考えられる経営ビジョン。100字以内。配点は第1問で計40点（設問ごとの内訳は示されていない。20点は目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "経営ビジョン",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "訪日客の増加を見込み、江戸時代から続く老舗蔵元のブランドを、日本の伝統を求める来訪者を引きつける観光資源として再生し、旅館や飲食などグループの事業と相乗効果を発揮して、地域の活性化に貢献すること。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "訪日客の増加を見込む",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "老舗のブランドを観光資源として再生",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "グループの旅館・飲食と相乗効果",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "地域の活性化に貢献",
+     "w": 6
+    }
+   ],
+   "basis": [
+    [
+     1,
+     "A社は国内でも名の知れた観光地の温泉地にある（観光客が訪れる立地）"
+    ],
+    [
+     3,
+     "江戸時代から続く造り酒屋。2000年代に日本酒の国内の消費が大きく減り、売上は半分近くに"
+    ],
+    [
+     4,
+     "旧家は後継者がなく廃業を考えたが、屋号と10名の雇用を思って決められず、地元の有力者に協力を求めた"
+    ],
+    [
+     5,
+     "祖父は飲食業から事業を広げた実業家。約30年前に買った地元の旅館を、娘を女将にして全国に知られる高級旅館に育てた"
+    ],
+    [
+     7,
+     "訪日客が増え始めた頃で、老舗のブランドは日本の伝統を好む来訪者を引きつけ、地域を元気にするとみたことが、買収を後押しした"
+    ],
+    [
+     12,
+     "（その後）飲食と土産物は、旅館などグループの営業支援と訪日客の増加で売上を伸ばした"
+    ]
+   ],
+   "shushi": "老舗の蔵元を買う段階で、買う側の企業グループのトップが、どんなビジョンを持っていたかを読み解く力をみる。",
+   "e": "・**題意**：第1問は、老舗蔵元を買収する段階の祖父（買収する側のトップ）についての設問。設問1は、経営権を得るときに描いていた経営ビジョン（目指す将来の姿）。出題の趣旨も、買収する企業グループのトップが買収の時点で描いたビジョン。配点は第1問で40点（設問ごとは示されていない。20点ずつは目安）。\n・**組み立て**：外部環境（訪日客が増える兆し、日本の伝統にひかれる来訪者）×資源（江戸時代からの老舗のブランド、祖父のグループの旅館・飲食）→ 目指す姿（老舗蔵元を観光の資源として再生し、グループと相乗効果）→ 目的（地域の活性化）。与件が買収を後押ししたと書く2点（老舗のブランドの魅力、地域の活性化）を必ず入れる。\n**ビジョンを組み立てる材料**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 227\" role=\"img\" aria-label=\"ビジョンを組み立てる材料\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"35.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">材料</text><text x=\"159.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の中身（要約）</text><text x=\"304.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">ビジョンの要素</text><text x=\"6\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">外部環境</text><text x=\"76\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">訪日客が増え始める兆し。</text><text x=\"76\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">日本の伝統にひかれる来訪者</text><text x=\"254\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">訪日客を呼び込む</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">A社の資源</text><text x=\"76\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">江戸時代からの屋号と酒蔵</text><text x=\"76\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">（老舗のブランド）。</text><text x=\"76\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">売上は半分近くに</text><text x=\"254\" y=\"83.3\" font-size=\"11\" style=\"fill:currentColor\">老舗を観光の</text><text x=\"254\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">資源として再生</text><path d=\"M1 113.2L359 113.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"135.9\" font-size=\"11\" style=\"fill:currentColor\">祖父の資源</text><text x=\"76\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">飲食から広げた事業。</text><text x=\"76\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">買った旅館を高級旅館に育てた</text><text x=\"254\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">グループとの</text><text x=\"254\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">相乗効果</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"173.3\" font-size=\"11\" style=\"fill:currentColor\">地域</text><text x=\"76\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">旧家は屋号と10名の雇用を</text><text x=\"76\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">案じた。地域の活性化への確信</text><text x=\"254\" y=\"173.3\" font-size=\"11\" style=\"fill:currentColor\">地域の活性化に貢献</text><path d=\"M1 188.0L359 188.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"203.1\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">その後</text><text x=\"6\" y=\"218.3\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">（参考）</text><text x=\"76\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">土産物店・レストラン・</text><text x=\"76\" y=\"218.3\" font-size=\"11\" style=\"fill:currentColor\">日本酒バー。旅館などの営業支援</text><text x=\"254\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">ビジョンが</text><text x=\"254\" y=\"218.3\" font-size=\"11\" style=\"fill:currentColor\">形になった例</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M70 0L70 224.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M248 0L248 224.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"224.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】最後の行は買収の後の取り組みで、ビジョンが形になった例（根拠の中心にはしない）。\n・グループとの相乗効果は、与件がビジョンとして直接書くものではない。祖父が飲食から旅館へ事業を広げてきたことと、のちに旅館などの営業支援で飲食・土産物が伸びたことから読む要素なので、配分を軽くした。\n・**別の答え方**：「屋号と従業員の雇用を守り、伝統の酒造りを次の代につなぐ」（設問2の理由①と同じ事実なので、書くならどちらか一方に）「孫を呼び戻して老舗の立て直しを任せ、跡継ぎとして育てる」（与件では、孫は幼い頃から祖父の跡を継ぐと決まっていた）。\n【ひっかけ注意】ビジョンは「目指す姿」。買収に至った事情（旧家の売上の減少、後継者の不在）だけを書くと問いからずれる。設問2の条件（顧問の契約、従業員の引き継ぎ）の理由を混ぜない。\n【2次】j1.ans.reason|過去の判断を問う設問の答え方\n【2次】j1.strat.growth|成長と事業の領域\n【1次】kigyo.1.1.3|戦略策定プロセス（経営理念・ビジョン）\n【1次】kigyo.1.7.3|ファミリービジネスと地域"
+  },
+  {
+   "k": "q1b",
+   "h": "第1問（設問2）",
+   "dai": 1,
+   "pts": 20,
+   "ask": "第1問の前提と配点の扱い（20点は目安）は設問1と同じ。設問2は、買収に当たって祖父が、前の経営者と経営顧問の契約を結んだことと、ベテランの従業員を引き受けたことの理由（人数の10名と、雇用の条件を変えなかったことは与件にある）。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "理由",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "理由は、①屋号と雇用を案じる旧家や従業員の不安を除き友好的に買収し、②前経営者の信用や取引先との関係、ベテランの酒造りの技能と事務の知識を引き継いで事業を続け、③酒造りが未経験の孫に学ばせるため。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "旧家や従業員の不安を除き友好的に買収",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "前経営者の信用と取引先との関係",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "ベテランの技能と事務の知識を継承",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "未経験の孫に酒造りを学ばせる",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     4,
+     "旧家は屋号が絶えることと、長く勤めた10名の雇用への責任から廃業をためらった。金融機関などに相談し、地元の有力者の協力を求めた"
+    ],
+    [
+     5,
+     "有力者（祖父）が友好的な買収を決めた。祖父は飲食業から事業を始めた実業家"
+    ],
+    [
+     6,
+     "経営権を得るとき、前の経営者と経営顧問の契約を結び、ベテランの従業員10名を従来の条件のまま引き継いだ"
+    ],
+    [
+     8,
+     "孫（A社長）は修行の中で、酒造りを経営顧問・杜氏・ベテランの蔵人から学んだ"
+    ],
+    [
+     10,
+     "酒造りは杜氏とベテランの蔵人が中心。複雑な事務と取引先との商売は、ベテランの女性事務員がだれよりも把握していた"
+    ]
+   ],
+   "shushi": "買う側が、買われる側に条件を出した意図をくみ取り、分析する力をみる。",
+   "e": "・**題意**：理由（条件を示した意図）。設問が挙げるのは2つ（前の経営者と経営顧問の契約を結んだこと、ベテランの従業員を引き受けたこと。与件では10名を、雇用の条件を変えずに引き継いだ）。出題の趣旨は、これを買う側が買われる側に示した条件とみて、その意図を問う。配点の扱いは設問1と同じ（20点は目安）。\n・**組み立て**：だれに向けた条件かで分ける。①旧家と従業員（屋号と雇用への懸念を除く→友好的な買収）、②事業（老舗の信用と取引先との関係、酒造りの技能、事務と取引の知識を引き継ぐ→事業を途切れさせない）、③後継者（酒造りの経験がない孫が、顧問・杜氏・蔵人から学べる）。\n**示した条件と意図**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 182\" role=\"img\" aria-label=\"示した条件と意図\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"37.4\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"48.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">示した条件</text><text x=\"178.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">引き継いだもの</text><text x=\"178.0\" y=\"30.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">（与件から読む）</text><text x=\"310.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">意図</text><text x=\"6\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">前経営者と</text><text x=\"6\" y=\"76.3\" font-size=\"11\" style=\"fill:currentColor\">経営顧問の契約</text><text x=\"102\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">老舗の信用と人脈。</text><text x=\"102\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">酒造りの知識</text><text x=\"102\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">（孫は顧問からも学んだ）</text><text x=\"266\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">事業を続ける</text><text x=\"266\" y=\"76.3\" font-size=\"11\" style=\"fill:currentColor\">後継者を育てる</text><path d=\"M1 91.0L359 91.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">ベテラン10名を</text><text x=\"6\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">従来の条件で</text><text x=\"102\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">蔵人の酒造りの技能。</text><text x=\"102\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">ベテラン事務員の</text><text x=\"102\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">事務と取引の知識</text><text x=\"266\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">技能と取引を</text><text x=\"266\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">引き継ぐ</text><path d=\"M1 143.6L359 143.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">2つに共通</text><text x=\"102\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">屋号と雇用を案じた旧家と、</text><text x=\"102\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">従業員の不安を除く</text><text x=\"266\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">友好的な買収</text><text x=\"266\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">士気を保つ</text><path d=\"M1 38.4L359 38.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M96 0L96 180.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M260 0L260 180.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"180.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】中の列は、与件のその後の記述（孫は顧問・杜氏・ベテランの蔵人から酒造りを学んだ。事務と取引先との商売はベテランの女性事務員がだれよりも把握していた）から読んだもの。引き継いだ10名の内訳は与件に書かれていない。\n・「前経営者の信用と取引先との関係」は、旧家が金融機関・取引先・組合に相談できた関係と、老舗の屋号から読む要素で、与件に直接の記述はないので配分を軽くした。\n・**別の答え方**：「条件を下げずに引き継ぎ、従業員の士気の低下と離職を防ぐ」「地域での評判を守り、金融機関や組合との関係を保つ」「酒造りを知らない買収する側の経営を、顧問の助言で補う」。\n【ひっかけ注意】設問1のビジョン（訪日客、地域の活性化）を繰り返さない。「人件費を抑える」は、従来どおりの条件で引き継いだ事実と逆。\n【2次】j1.ans.reason|過去の判断を問う設問の答え方\n【2次】j1.strat.succession|事業承継と後継者の育成\n【1次】kigyo.1.2.5|M&A（買収後の統合）\n【1次】kigyo.1.7.2|事業承継（知的資産の承継）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 20,
+   "ask": "若い女性社員が、ベテランの事務員から仕事を受け継ぎながら進めた情報システム化の手順（考えられるもの）。この社員は、その働きを評価されて責任者になった。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "手順",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "まずベテラン事務員と約2年共に働き、事務と取引の知識や経験を引き継ぐ。次にそれを整理し、手順と取引先の情報を標準化・文書化して無駄を省く。最後にシステムに載せて社内で共有し、属人化を解消する。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "ベテランと共に働き知識と経験を継承",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "手順と取引先の情報を整理・標準化",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "システムに載せて社内で共有",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "無駄を省き属人化を解消",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     10,
+     "複雑な事務と取引先との商売は、ベテランの女性事務員がだれよりも把握していた"
+    ],
+    [
+     14,
+     "総務の責任者は若い女性社員。前任のベテランと約2年いっしょに働いて知識と経験を受け継ぎ、整理したうえで情報システムに移し、評価されて抜擢された"
+    ],
+    [
+     15,
+     "A社長は、この10年で経営の合理化を進めたと自負している"
+    ]
+   ],
+   "shushi": "買収の後、買収より前から続いてきた事務を、どんな順序で情報システムに移したかを理解し、説明する力をみる。",
+   "e": "・**題意**：手順（どの順で何をしたか）。主語は、ベテランの事務員の仕事を引き継ぎ、情報システム化を進めて責任者になった若い女性社員。出題の趣旨は、買収より前から続く事務を情報システムに移す手順。\n・**組み立て**：与件の流れ（約2年ともに働いて知識と経験を受け継ぐ→「整理」→情報システム化）を骨にし、各段階の中身（何を整理したか）と目的（属人化の解消）を足す。「まず・次に・最後に」で順を示す。\n**情報システム化の手順**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" role=\"img\" aria-label=\"情報システム化の手順\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"37.4\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"39.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">順序</text><text x=\"168.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">すること（解答例）</text><text x=\"309.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">1次の知識</text><text x=\"309.0\" y=\"30.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">（SECI）</text><text x=\"6\" y=\"68.7\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">①引き継ぐ</text><text x=\"84\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">ベテラン事務員と約2年ともに</text><text x=\"84\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">働き、事務と取引の</text><text x=\"84\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">知識と経験を受け継ぐ</text><text x=\"264\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">共同化</text><text x=\"264\" y=\"76.3\" font-size=\"11\" style=\"fill:currentColor\">暗黙知→暗黙知</text><path d=\"M1 91.0L359 91.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.7\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">②整理する</text><text x=\"84\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">手順と取引先の情報を洗い出し、</text><text x=\"84\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">標準化・文書化する。無駄を省く</text><text x=\"264\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">表出化</text><text x=\"264\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">暗黙知→形式知</text><path d=\"M1 128.4L359 128.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"151.1\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">③システム化</text><text x=\"84\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">整理した手順と情報を</text><text x=\"84\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">情報システムに載せる</text><text x=\"264\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">連結化</text><text x=\"264\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">形式知を体系に</text><path d=\"M1 165.8L359 165.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"188.5\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">④共有する</text><text x=\"84\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">社内のだれもが使える。</text><text x=\"84\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">属人化の解消と合理化</text><text x=\"264\" y=\"188.5\" font-size=\"11\" style=\"fill:currentColor\">（効果）</text><path d=\"M1 38.4L359 38.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M78 0L78 202.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M258 0L258 202.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"202.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】右の列は1次の知識創造（SECIモデル）に当てはめたもの。ベテランの頭の中の知識（暗黙知）を、手順書やデータ（形式知）にしてからシステムに載せる。\n・「無駄を省く」は、A社長が自負する「経営の合理化」から読む要素で、与件が手順として書くものではないので、配分を軽くした。\n・**別の答え方**：「取引先ごとの条件や取引の履歴をデータにまとめる」「手順書をつくり、ほかの社員も同じように処理できるようにする」「レストランや土産物店の事務の流れもそろえる」（与件に直接の記述はない）。\n【ひっかけ注意】整理の前にシステムを入れる順は、属人的な事務をそのまま移すことになる。システムの機能や機器の名前を並べても手順にはならない。\n【2次】j1.org.culture|組織文化と組織の変革\n【1次】kigyo.1.4.4|知識経営（暗黙知と形式知）\n【1次】joho.2.1.2|経営革新と情報システム（BPR）"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 20,
+   "ask": "従来のルートセールスは続けたまま直販の方式を取り入れたとき、執行役員が配下の営業担当に、どんな能力を伸ばすよう求めたか。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "能力",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "①消費者など最終の顧客のニーズを直接つかむ力、②老舗の酒の品質や造りのこだわりを伝え提案する力、③受け身でなく新しい顧客を自ら開拓する力、④顧客の声を杜氏や蔵人、店舗と共有し商品に生かす連携の力。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "最終の顧客のニーズを直接つかむ力",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "酒の品質やこだわりを伝え提案する力",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "新しい顧客を自ら開拓する力",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "顧客の声を酒造りや店と共有する力",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     7,
+     "日本の伝統にひかれる来訪者に、老舗のブランドは魅力がある（買収を後押しした見方）"
+    ],
+    [
+     9,
+     "敷地を改装し、土産物店と地元の高級食材のレストラン（1階は個人、2階は団体）。数年後に酒蔵の横に日本酒バー"
+    ],
+    [
+     12,
+     "飲食と土産物は、グループの営業支援と訪日客の増加で売上を伸ばした"
+    ],
+    [
+     13,
+     "酒の営業の責任者だった若い執行役員が、ルートセールスが中心の古い営業を根本から見直し、直販を取り入れて酒造の売上を伸ばした。杜氏や蔵人と新規事業をつなぐ役も担う"
+    ]
+   ],
+   "shushi": "おもな売り方がルートセールスから直販に変わる場面で、営業の担当者に要る能力がどう変わるかを分析する力をみる。",
+   "e": "・**題意**：直販の方式を取り入れたとき（設問文は、ルートセールスをやめずに直販を加えたと書く）、執行役員が部下の営業担当に伸ばすよう求めた能力。出題の趣旨は、主な販売の方法がルートセールスから直販に変わるとき、営業担当に要る能力がどう変わるか。\n・**組み立て**：前と後を比べ、直販で新しく要る力を挙げる。ルートセールス＝決まった取引先を回り注文を受ける（与件は「古い」営業とする）。直販＝最終の顧客に直接売る → ①ニーズを直接つかむ、②老舗の酒の価値を伝え提案する、③新しい顧客を自ら開く、④顧客の声を酒造りと店に戻す（執行役員自身が、杜氏や蔵人と新規事業の橋渡し役）。\n**ルートセールスと直販**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 159\" role=\"img\" aria-label=\"ルートセールスと直販\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"31.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"132.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">ルートセールス（従来）</text><text x=\"281.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">直販（加えた方式）</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">相手</text><text x=\"68\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">決まった取引先</text><text x=\"208\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">消費者など最終の顧客</text><path d=\"M1 45.4L359 45.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"68.1\" font-size=\"11\" style=\"fill:currentColor\">売り方</text><text x=\"68\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">定期的に回り、</text><text x=\"68\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">注文を受ける</text><text x=\"208\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">自ら顧客を探し、</text><text x=\"208\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">価値を伝えて売る</text><path d=\"M1 82.8L359 82.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"105.5\" font-size=\"11\" style=\"fill:currentColor\">顧客の声</text><text x=\"68\" y=\"97.9\" font-size=\"11\" style=\"fill:currentColor\">取引先を通して</text><text x=\"68\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">間接に届く</text><text x=\"208\" y=\"97.9\" font-size=\"11\" style=\"fill:currentColor\">直接聞ける。</text><text x=\"208\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">酒造りや店に生かせる</text><path d=\"M1 120.2L359 120.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"142.9\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">求める力</text><text x=\"68\" y=\"142.9\" font-size=\"11\" style=\"fill:currentColor\">関係の維持、正確な受注</text><text x=\"208\" y=\"135.3\" font-size=\"11\" style=\"fill:currentColor\">ニーズの把握、提案、</text><text x=\"208\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">新規の開拓、社内との連携</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M62 0L62 156.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M202 0L202 156.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"156.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件は、ルートセールスの相手や直販の売り先を書いていない。表は一般的な形で、直販の相手は「最終の顧客」とした。\n・①〜③は、直販という売り方から導く要素。④は、執行役員自身の橋渡しの役割から読む要素で、部下の営業担当の仕事との結びつきが一段弱いので、配分を軽くした。\n・**別の答え方**：「顧客の情報を管理し、繰り返し買ってもらう関係を築く力」「レストランや日本酒バー、土産物店と組んだ売り方を企画する力」「訪日客に日本酒の楽しみ方を伝える力」（訪日客への酒の販売は与件に直接の記述がない）。\n【ひっかけ注意】ルートセールスをやめたのではない（加えた）。施策（ネット販売を始めるなど）ではなく、営業担当の能力で答える。執行役員自身の能力ではなく、部下に求めた能力。\n【2次】j1.hr.reward|評価・報酬・能力開発と士気\n【1次】kigyo.3.10.2|人的販売（提案型営業とルート営業）\n【1次】kigyo.3.11.1|流通チャネルの機能と種類（直接販売）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 20,
+   "ask": "A社長は将来、祖父がつくった企業グループの総帥になる。グループ全体で人事制度を確立するときに留意すべき点を、中小企業診断士として助言。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "留意点",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "留意点は、①勘と年功による家族主義的な人事を改め、能力と成果を測る公正な基準を示し血縁を問わず登用する、②酒造・飲食・旅館の違いに配慮しつつグループ共通の基準で公平を保つ、③古参に配慮し段階的に移す。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "勘と年功から能力・成果の公正な基準へ",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "血縁を問わず登用する",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "事業の違いとグループ共通の公平",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "古参に配慮し段階的に移行",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     2,
+     "役員4名は全員が親族で、事業に関わるのはA社長だけ。従業員は正規20名・非正規20名"
+    ],
+    [
+     5,
+     "祖父の企業グループは、飲食から始まり旅館も持つ"
+    ],
+    [
+     6,
+     "ベテラン10名は、買収の前からの条件のまま引き継いだ"
+    ],
+    [
+     11,
+     "酒造以外の責任者は30代〜40代半ばの経験者を正規で、現場は地元の学生や主婦を非正規で採用。A社長は現場で社員の能力を見きわめた"
+    ],
+    [
+     12,
+     "レストランでは外国人の数名が働く"
+    ],
+    [
+     13,
+     "血縁のない若手を、A社長の参謀として執行役員に抜擢"
+    ],
+    [
+     14,
+     "情報システム化の働きが評価され、若い女性社員を総務の責任者に抜擢"
+    ],
+    [
+     15,
+     "人事管理は、昔ながらの家族主義の経営と、祖父の経験と勘を土台にした「前近代的」なもの。賃金は同業よりやや高いが、年功序列が基本。A社長は、近く自らが総帥となるグループ全体の釣り合いを考えた人事制度が欠かせないと考える"
+    ]
+   ],
+   "shushi": "グループを率いる経営者として、グループ全体に通じる人事の仕組みをどう整えるかを助言する力をみる。",
+   "e": "・**題意**：助言（留意点）。将来、祖父の企業グループの総帥となるA社長が、グループ全体の人事制度を確立するとき。出題の趣旨は、グループを率いる経営者として、グループ全体に通じる人事の仕組みをどう整えるか。与件の最後の段落（家族主義的、祖父の経験と勘、年功序列が基本、グループ全体のバランス）が直接の根拠。\n・**組み立て**：今の問題（勘と家族主義、年功）→ 制度の中身（能力と成果を測る公正な基準、血縁を問わない登用）→ グループの視点（事業の違いに配慮しつつ共通の基準で公平に）→ 進め方（古参に配慮し段階的に）。A社が血縁のない執行役員や若い女性社員を働きで抜擢してきたことを、制度にする向き。\n**いまの人事と目指す制度**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 242\" role=\"img\" aria-label=\"いまの人事と目指す制度\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"25.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"130.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">いま（与件）</text><text x=\"285.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">目指す制度（解答例）</text><text x=\"6\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">評価</text><text x=\"56\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">祖父の経験と勘。</text><text x=\"56\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">家族主義の経営が土台</text><text x=\"216\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">能力と成果を</text><text x=\"216\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">測る公正な基準</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"83.3\" font-size=\"11\" style=\"fill:currentColor\">賃金</text><text x=\"56\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">年功序列が基本。</text><text x=\"56\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">水準は同業よりやや高め</text><text x=\"216\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">能力と成果を反映。</text><text x=\"216\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">急には変えない</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">登用</text><text x=\"56\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">役員は親族。一方、</text><text x=\"56\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">血縁のない執行役員や</text><text x=\"56\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">若い女性社員の抜擢もある</text><text x=\"216\" y=\"120.7\" font-size=\"11\" style=\"fill:currentColor\">血縁を問わない</text><text x=\"216\" y=\"135.9\" font-size=\"11\" style=\"fill:currentColor\">登用を制度に</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"173.3\" font-size=\"11\" style=\"fill:currentColor\">範囲</text><text x=\"56\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">A社（酒造・飲食・土産物）</text><text x=\"56\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">と、旅館などのグループ</text><text x=\"216\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">共通の基準で公平に。</text><text x=\"216\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">事業の違いにも配慮</text><path d=\"M1 188.0L359 188.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"218.3\" font-size=\"11\" style=\"fill:currentColor\">人</text><text x=\"56\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">正規20名・非正規20名、</text><text x=\"56\" y=\"218.3\" font-size=\"11\" style=\"fill:currentColor\">外国人。従来の条件で</text><text x=\"56\" y=\"233.5\" font-size=\"11\" style=\"fill:currentColor\">引き継いだベテラン</text><text x=\"216\" y=\"210.7\" font-size=\"11\" style=\"fill:currentColor\">古参に配慮し、</text><text x=\"216\" y=\"225.9\" font-size=\"11\" style=\"fill:currentColor\">段階的に移す</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M50 0L50 239.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M210 0L210 239.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"239.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】左の列が与件の現状、右の列が解答例の要素。\n・**別の答え方**：「非正規社員や外国人にも評価と登用の道を開く」「グループの中の異動と交流で、幹部の候補を育てる」「評価する人を訓練し、結果と理由を本人に伝えて納得感を高める」「同業よりやや高い賃金の水準を、能力と成果に結びつける」。\n【ひっかけ注意】A社だけの制度にしない（問いはグループ全体）。成果主義へ一気に切り替える案は、年功で処遇されてきた社員（従来の条件で引き継いだベテランを含む）の士気を下げるおそれがある。賃金の水準を下げる案は、与件が問題として書いていないので根拠が弱い。\n【2次】j1.hr.reward|評価・報酬・能力開発と士気\n【2次】j1.ans.elements|助言の設問の解答の要素\n【1次】kigyo.2.8.3|評価・処遇（人事評価・昇進・賃金体系）\n【1次】kigyo.2.8.6|戦略的人的資源管理\n【1次】kigyo.1.7.3|ファミリービジネスと地域"
+  }
+ ]
+}
