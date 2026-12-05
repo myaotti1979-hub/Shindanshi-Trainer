@@ -1,0 +1,358 @@
+{
+ "id": "m2-02-3",
+ "r": 2,
+ "j": 3,
+ "theme": "工業用ゴム部品メーカー：成形・練り・品質・協力会社",
+ "yoken": [
+  "C社は、X県の工業団地にある工業用ゴム部品のメーカーである。資本金は2,000万円、従業員は40名（パートを含む）で、総務部3名、営業部5名、製造部32名からなる。2025年度の売上高は約6億円である。製品は、機器の中で水や湯、油、空気が漏れるのを防ぐパッキンや、振動を抑える防振ゴムなどで、すべて取引先の図面に合わせて作る受注生産である。取引先は、住宅設備や空調機器、農業機械などの機器メーカー約30社で、売上高の約4割を、給湯器や水栓を製造するY社が占める。",
+  "C社は、1972年に現社長の父が創業した。当初は、近くにある大手ゴムメーカーの工場の協力工場として、その工場で成形したゴム製品のバリ（金型の合わせ目からはみ出した薄いゴム）を取る作業と検査を請け負い、1985年からは、プレスを入れて、支給された生地による成形も請け負った。1990年代に入ると、その工場は生産を海外へ移し始め、C社への発注は大きく減った。先代の社長は、機器メーカーと直接に取引することを決め、1994年に、ゴムの配合を学んだ技術者を採用して、原料のゴムと薬品を混ぜ合わせて成形に使う生地を作る工程（練り）を始めた。1998年には金型課を設け、外部に頼んでいた金型の設計と製作、修理を社内で行うようにした。",
+  "2005年、Y社は新しい給湯器の開発にあたり、熱い湯に長く触れても硬くなりにくいパッキンを探して、C社に相談した。C社は、配合を変えた生地と社内で作った金型で試作を3回繰り返し、約2か月で採用された。それ以来、Y社をはじめ多くの取引先が、新しい機器の開発の段階から、C社に部品の相談をしてくるようになった。現在、配合は約30種類、金型は約600型ある。C社は、10年以上注文のない品番の金型も保管しており、古い機器の修理に使う部品の注文にも応じている。",
+  "現社長は、2010年に先代から社長を引き継いだ。営業部の5名は、取引先ごとに担当を決めて窓口を務め、受けた注文を受注台帳に入力して製造部に伝える。製造部には、製造部長の下に、材料課、成形課、金型課、仕上げ課、検査課の5つの課がある（図1）。材料課は練りを、成形課はプレスによる成形を、仕上げ課はバリ取りを、検査課は検査と梱包、出荷を受け持つ。金型課は、金型の設計と製作、修理を行う。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 213\" role=\"img\" aria-label=\"図1　受注から出荷までの流れと担当\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図1　受注から出荷までの流れと担当</text><rect x=\"2.0\" y=\"29\" width=\"105.3\" height=\"54\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.7\" y=\"46.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">受注</text><text x=\"54.7\" y=\"60.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">営業部5名</text><text x=\"54.7\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（受注台帳）</text><rect x=\"127.3\" y=\"29\" width=\"105.3\" height=\"54\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"46.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">練り</text><text x=\"180.0\" y=\"60.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">材料課4名</text><text x=\"180.0\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（配合 約30種）</text><rect x=\"252.7\" y=\"29\" width=\"105.3\" height=\"54\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"305.3\" y=\"46.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">成形</text><text x=\"305.3\" y=\"60.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">成形課14名</text><text x=\"305.3\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（プレス12台）</text><rect x=\"2.0\" y=\"107\" width=\"105.3\" height=\"54\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.7\" y=\"124.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">バリ取り</text><text x=\"54.7\" y=\"138.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">仕上げ課4名</text><text x=\"54.7\" y=\"152.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">協力会社2社</text><rect x=\"127.3\" y=\"107\" width=\"105.3\" height=\"54\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"131.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">検査・出荷</text><text x=\"180.0\" y=\"145.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">検査課6名</text><path d=\"M109.3 56.0 L125.3 56.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M125.3 56.0L119.9 58.4L119.9 53.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.7 56.0 L250.7 56.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M250.7 56.0L245.2 58.4L245.2 53.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M305.3 84 L305.3 95.0 L54.7 95.0 L54.7 105\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M54.7 105L52.2 99.5L57.1 99.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M109.3 134.0 L125.3 134.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M125.3 134.0L119.9 136.4L119.9 131.6Z\" style=\"fill:currentColor;stroke:none\"/><text x=\"3\" y=\"179\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">金型課（3名）は、金型の設計・製作・修理を行う。</text><text x=\"3\" y=\"193\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">製造部の5つの課は製造部長が統括する。成形課は課長、</text><text x=\"3\" y=\"207\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">作業者12名、嘱託1名。仕上げ課はパート。</text></svg>",
+  "金型課は、課長と2名で構成される。近年は、取引先の開発に合わせた試作の依頼が増え、金型課は試作に使う金型の製作に追われている。試作では、金型課が、2015年に購入した予熱器で金型を成形できる温度まで温めてから、プレスに取り付けている。量産に使う金型の手入れは、その金型で不良が出た時に行っている。",
+  "成形課は、課長と作業者12名、設備の修理を受け持つ嘱託1名からなる。プレスは12台で、そのうち7台は導入から25年以上たっている。作業者は、それぞれ1台のプレスを受け持つ。成形では、プレスに取り付けた金型に生地を入れ、熱と圧力を加えて形を作る。1回の成形は品番により8〜12分で、作業者の手がかかるのは、生地を入れる作業と製品を取り出す作業の約2分である。残りの時間、作業者はプレスのそばで待っている。生地は作業者が手で切り分けて入れ、入れる量は作業者の目安による。取り出した製品は、品番を書いた札を付けた箱に入れる。製品をどう確かめるかは、作業者に任されている。",
+  "成形の日程は、成形課長が受注台帳の納期を見て、毎日夕方に翌日の分を決め、ホワイトボードに書く。金型を替える時は、作業者がプレスを止めてから、金型の棚で次の金型を探して運び、ボルトや工具を取りに行って付け替える。棚には番号が付いているが、使い終えた金型は空いている所に戻されることが多い。付け替えの手順は、作業者ごとに少しずつ違う。取り付けた金型は、プレスの熱板で成形できる温度になるまで温める。",
+  "プレスは、ヒーターの断線や油圧の油漏れ、温度を調節する機器の不調で止まることが増えている。修理は、プレスが止まってから、成形課長と嘱託が行う。プレスの点検の決まりはなく、故障の内容も記録していない。交換する部品は止まってから注文するため、届くまで数日かかることがあり、その間は、そのプレスで作る予定の製品を別のプレスに回している。",
+  "Y社は、2024年度から部品の在庫を減らす方針をとり、月に1回まとめていた発注を、毎週の発注に改めた。1回に発注される数量は小さくなり、発注から納期までは原則として5日になった。Y社は、毎週金曜日に翌週分の確定の注文を送り、あわせて、その先3週間の見込みの数量を知らせてくる。営業担当は、確定の注文を受注台帳に入力し、見込みの数量は取引の参考として受け取っている。",
+  "社長は、成形の時間が足りなくなっていると感じ、2026年4月に、総務部に、成形課の日報からプレス1台の1日の時間の使い方を集計させた（図2）。2025年度の成形課の残業は、1人1か月平均約25時間で、2023年度の約2倍である。Y社向けの納期を守るために、ほかの取引先向けの成形を後に回すことがあり、2025年度には、Y社以外の取引先への納期の遅れが14件あった。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 276\" role=\"img\" aria-label=\"図2　プレス1台の1日の時間の使い方（年度の平均、分）\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図2　プレス1台の1日の時間の使い方（年度の平均、分）</text><g transform=\"translate(10,27)\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"23.6\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"88.0\" y=\"16.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">項目</text><text x=\"217.0\" y=\"16.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">2023年度</text><text x=\"299.0\" y=\"16.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">2025年度</text><text x=\"6\" y=\"40.7\" font-size=\"12\" style=\"fill:currentColor\">成形</text><text x=\"252\" y=\"40.7\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">350</text><text x=\"334\" y=\"40.7\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">250</text><path d=\"M1 48.2L339 48.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"64.3\" font-size=\"12\" style=\"fill:currentColor\">金型の付け替え</text><text x=\"252\" y=\"64.3\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">40</text><text x=\"334\" y=\"64.3\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">70</text><path d=\"M1 71.8L339 71.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"87.9\" font-size=\"12\" style=\"fill:currentColor\">金型を温める</text><text x=\"252\" y=\"87.9\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">32</text><text x=\"334\" y=\"87.9\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">56</text><path d=\"M1 95.4L339 95.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"111.5\" font-size=\"12\" style=\"fill:currentColor\">生地を待つ</text><text x=\"252\" y=\"111.5\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">18</text><text x=\"334\" y=\"111.5\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">40</text><path d=\"M1 119.0L339 119.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"135.1\" font-size=\"12\" style=\"fill:currentColor\">故障・不調で止まる</text><text x=\"252\" y=\"135.1\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">20</text><text x=\"334\" y=\"135.1\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">44</text><path d=\"M1 142.6L339 142.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"158.7\" font-size=\"12\" style=\"fill:currentColor\">清掃・その他</text><text x=\"252\" y=\"158.7\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">20</text><text x=\"334\" y=\"158.7\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">20</text><path d=\"M1 166.2L339 166.2\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"182.3\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">計</text><text x=\"252\" y=\"182.3\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">480</text><text x=\"334\" y=\"182.3\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">480</text><path d=\"M1 189.8L339 189.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"205.9\" font-size=\"12\" style=\"fill:currentColor\">金型の交換の回数（回）</text><text x=\"252\" y=\"205.9\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">1.6</text><text x=\"334\" y=\"205.9\" text-anchor=\"end\" font-size=\"12\" style=\"fill:currentColor\">2.8</text><path d=\"M1 24.6L339 24.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M176 0L176 212.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M258 0L258 212.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"338\" height=\"212.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></g><text x=\"3\" y=\"256\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">成形課の日報から集計。1日の所定の時間は480分。「金型を温める」</text><text x=\"3\" y=\"270\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">は、取り付けた金型がプレスの熱板で成形できる温度になるまでの時間。</text></svg>",
+  "材料課は、課長と3名で、約30種類の配合の生地を練っている。原料のゴムと薬品を量り、ニーダーで混ぜ、ロールでシート状にして冷蔵庫で保管する。1回に練れる量は最大40kgである。配合を替える時は、ニーダーとロールの清掃に30分ほどかかり、黒い生地の後に明るい色の生地を練る時は1時間ほどかかる。生地は、練ってから14日を過ぎると硬くなり、成形に使えなくなる。",
+  "成形課長は、翌日の日程を決めると、要る生地の配合と量を材料課長に口頭で伝える。材料課は翌朝から練るが、成形の始まりに間に合わないことがある。材料課は、清掃の回数を減らすため、要る量が少なくても1回40kgで練り、残りを冷蔵庫に置いている。冷蔵庫の生地には練った日を書いた紙を貼っているが、はがれて分からなくなった物もある。冷蔵庫に同じ配合の生地があることに気づかずに、新たに練ることもある。使えなくなった生地は廃棄しており、2025年度の廃棄は約9トンで、2023年度の約2.5倍だった。",
+  "金型の合わせ面が擦り減った古い金型ほど、バリが厚くなり、取るのに手間がかかる。バリ取りは、仕上げ課のパート4名が急ぎの品と試作品を受け持ち、それ以外は近隣の協力会社2社に委託している。協力会社は週に2回製品を引き取りに来て、3〜5日後にバリを取った製品を届ける。検査課は、課長とパート5名で、バリを取った製品を全数、目で見て検査し、品番ごとに抜き取りで寸法を測る。見つけた不良品は廃棄し、日報には品番ごとの不良の数を書いている。",
+  "2025年6月、Y社の給湯器で湯が漏れる故障が続き、C社のパッキンの一部に、ゴムが行き渡らずに欠けた所（欠肉）があったことが分かった。Y社から、いつ、どのプレスで、どの生地を使って作ったものかを尋ねられたが、C社は答えられず、Y社の手元にあった同じ品番のパッキン約8,000個を、費用を負担して作り直した。検査課長によると、欠肉や気泡の不良は、ある日のある品番にまとまって見つかることが多い。Y社は、今後の取引にあたり、不良品を納めないことと、不良が見つかった時に、その製品をいつ、どの設備で、どの生地から作ったかをすぐに示せるようにすることを、C社に求めている。",
+  "2026年に入り、バリ取りの委託量の約6割を受け持つ協力会社の経営者から、高齢のため2年後をめどに事業をやめたいとの申し出があった。もう1社も作業者が高齢で、受ける量を増やすことは難しいという。社長は、協力会社2社のバリ取りの作業を合わせて1日に延べ約24時間と見積もり、バリ取りを社内で行うことを考えている。また社長は、Y社との取引を続けながら、ほかの取引先への納期の遅れをなくし、開発の段階からの相談をさらに増やしたいと考えている。"
+ ],
+ "gist": [
+  "C社の概要：工業用ゴム部品、Y社が約4割",
+  "協力工場から直接の取引へ、練りと金型課",
+  "Y社の給湯器の試作、開発段階の相談、600型",
+  "営業の受注台帳、製造部の5つの課（図1）",
+  "金型課：試作に追われる、予熱器、手入れ",
+  "成形課：プレス12台、1回の成形、箱の札",
+  "翌日の日程、金型の付け替えと温め",
+  "プレスの故障と止まってからの修理",
+  "Y社の毎週の発注と3週間の見込み",
+  "時間の使い方の集計（図2）、残業と遅れ",
+  "練りの工程：40kg、配合替えの清掃、14日",
+  "口頭の指示、余った生地、廃棄の増加",
+  "バリの厚さ、協力会社、全数の目視検査",
+  "欠肉の不良、答えられない記録、Y社の求め",
+  "協力会社の廃業の申し出、社長の考え"
+ ],
+ "lesson": [
+  "第1問の「生産面から」：配合を自社で変えられること、金型の内製で試作が早いこと、約600型の保管を、転機（1990年代）からの事実で組む。品質の高さは2025年の欠肉と食い違い、営業の窓口は販売面。",
+  "第2問は図2の読み取り：交換1回あたりの付け替え（25分）と温め（20分）は変わらず、回数が増えた。離れた段落の予熱器（試作で使用）・成形中の待ち・棚と手順・止まってからの修理と結ぶ。生地待ちは第4問。",
+  "第3問は「問題点」、第4問は「課題」：問題点は今の悪い状態、課題は目指す状態、対応策は誰が何をするか。第4問は生産計画と在庫管理の2つの観点で、廃棄と生地待ちが同時に増える理由から組む。",
+  "第5問は条件「人の採用以外」：成形中の待ち時間（第6段落）とバリが厚くなる原因（第5・6・13段落）を結ぶ。第2問・第3問と同じ待ち時間を使うので、時間が足りるかを確かめる（設問どうしの一貫性）。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 20,
+   "qtext": "C社が、約30社の機器メーカーと直接に取引を続けてこられた理由を、生産面から80字以内で述べよ。",
+   "ask": "機器メーカー約30社との直接の取引が今まで続いている理由。生産面に限る。1欄で80字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "理由",
+     "limit": 80
+    }
+   ],
+   "model": {
+    "a": "取引先の使い方に合わせ生地の配合を自社で変えられ、金型も社内で設計・製作するため試作を早く繰り返せ、約600型を保管し多品種や古い機器の部品にも応じられるから。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "使い方に合わせ配合を自社で変える",
+     "w": 7
+    },
+    {
+     "f": "a",
+     "t": "金型の内製で試作を早く繰り返せる",
+     "w": 7
+    },
+    {
+     "f": "a",
+     "t": "600型を保管し多品種・古い部品に対応",
+     "w": 6
+    }
+   ],
+   "basis": [
+    [
+     2,
+     "1990年代の発注の減少を機に、配合を学んだ技術者を採って練りを始め、1998年に金型の設計・製作・修理を内製に"
+    ],
+    [
+     3,
+     "Y社の求めに、配合を変えた生地と自社の金型で3回試作し約2か月で採用。今は配合約30種、金型約600型、古い品番の金型も保管"
+    ],
+    [
+     5,
+     "開発に合わせた試作を頼まれることが増え、金型課は追われている"
+    ],
+    [
+     1,
+     "取引先の図面どおりに作る受注生産、機器メーカー約30社"
+    ]
+   ],
+   "aim": "C社が機器メーカーと直接の取引を続けてこられた理由を、事業の変遷から生産面に限って整理し、販売面や今の弱みと区別できるかをみる。",
+   "e": "・**題意**：機器メーカー約30社との直接の取引が続いている理由を「生産面から」。作る力と仕組みに限り、1990年代の転機から今までの事実を使う。\n・**組み立て**：転機に身につけた2つの力と、そこから生まれた対応の幅を並べ、「〜から。」で締める。①配合：取引先の使い方（熱い湯・油など）に合わせて生地の配合を自社で変えられる（第2・3段落）。②金型：設計・製作・修理を社内で行うので、試作を早く繰り返せる（第2・3段落。Y社の試作は3回・約2か月。第5段落の試作の依頼の増加）。③多品種：約600型を保管し、少量や古い機器の修理用の部品にも応じる（第3段落）。\n**与件の事実の仕分け**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" role=\"img\" aria-label=\"与件の事実の仕分け\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"102.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"237.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">分類</text><text x=\"315.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">使う所</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">使い方に合わせ配合を変えられる</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">（約30種）</text><text x=\"237.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">生産面</text><text x=\"315.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">理由</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">金型の設計・製作・</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">修理を社内で（試作）</text><text x=\"237.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">生産面</text><text x=\"315.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">理由</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">約600型を保管、古い機器の部品にも</text><text x=\"237.0\" y=\"113.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">生産面</text><text x=\"315.0\" y=\"113.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">理由</text><path d=\"M1 120.2L359 120.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"135.3\" font-size=\"11\" style=\"fill:currentColor\">営業が取引先ごとの窓口になる</text><text x=\"237.0\" y=\"135.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">販売面</text><text x=\"315.0\" y=\"135.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">入れない</text><path d=\"M1 142.4L359 142.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"157.5\" font-size=\"11\" style=\"fill:currentColor\">Y社が売上高の約4割</text><text x=\"237.0\" y=\"157.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">結果</text><text x=\"315.0\" y=\"157.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">入れない</text><path d=\"M1 164.6L359 164.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"179.7\" font-size=\"11\" style=\"fill:currentColor\">2025年の欠肉、作った記録がない</text><text x=\"237.0\" y=\"179.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">今の弱み</text><text x=\"315.0\" y=\"179.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><path d=\"M1 186.8L359 186.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"201.9\" font-size=\"11\" style=\"fill:currentColor\">バリ取りの多くを協力会社に委託</text><text x=\"237.0\" y=\"201.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">今の体制</text><text x=\"315.0\" y=\"201.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第5問</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M204 0L204 208.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M270 0L270 208.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"208.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】生産面の理由と、それ以外（販売面・結果・今の弱み・今の体制）に分けた。\n・**別の答え方**：「練りから成形・検査までを社内で行える」（図1から読めるが、バリ取りの多くは協力会社に委託しており、一貫とは言い切れない）。「協力工場の時代からのバリ取りと検査の経験」（今の理由としては弱い）。\n【ひっかけ注意】「品質が高い」「検査が丁寧」は、2025年の欠肉の不良とY社の求め（第14段落）と食い違う。営業が取引先ごとの窓口を務めるのは販売面。Y社が売上高の約4割を占めるのは取引の結果で、理由ではない。毎週の発注への対応（第9段落）は今の課題で、理由に入れない。\n【2次】j3.over.company|与件のC社の姿と生産の形\n【1次】unei.1.2.4|製品開発・製品設計（VA/VE・コンカレントエンジニアリング）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 20,
+   "qtext": "C社では、2025年度に成形課の残業が増え、Y社以外の取引先への納期の遅れも生じた。図2を踏まえ、プレスが成形に使える時間を増やすために成形課が取り組むべき対応策を、プレスの増設以外で、中小企業診断士として120字以内で助言せよ。",
+   "ask": "設問文の前提：2025年度は成形課の残業が増え、Y社以外への納期の遅れも出た。図2を使い、プレスで成形できる時間を増やす成形課の対応策（プレスを増やす以外）の助言。120字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "対応策",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "次の金型を予熱器で前もって温め、金型と工具を成形中の待ち時間にそろえる外段取りにし、棚の置き場と付け替えの手順を標準化して交換の時間を縮める。作業者の日常点検と故障の記録で古いプレスの部品を計画的に替え、停止を減らす。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "予熱器で次の金型を前もって温める",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "金型・工具を成形中にそろえる",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "置き場と付け替えの手順の標準化",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "日常点検と記録で部品を計画的に交換",
+     "w": 6
+    }
+   ],
+   "basis": [
+    [
+     5,
+     "試作の時だけ、予熱器で金型を温めてからプレスに付けている"
+    ],
+    [
+     6,
+     "1回8〜12分の成形のうち手を使うのは約2分で、残りは待つ。7台は導入から25年以上"
+    ],
+    [
+     7,
+     "止めてから金型を探して運ぶ、ボルトや工具を取りに行く、手順は人ごと、取り付けた後に熱板で温める"
+    ],
+    [
+     8,
+     "止まってから修理、点検の決まりも故障の記録もなく、部品は止まってから注文"
+    ],
+    [
+     10,
+     "図2：成形350→250分、付け替え40→70分、温める32→56分、故障20→44分、交換1.6→2.8回"
+    ]
+   ],
+   "aim": "図2からプレスの成形の時間を減らしている要因を読み取り、プレスを増やさずに成形課が打てる手を示せるかをみる。",
+   "e": "・**題意**：対象は成形課、目的はプレスで成形できる時間を増やすこと。図2を使い、プレスの増設以外で。\n・**図2の読み方**：成形の時間は350分→250分（100分減）。増えたのは、付け替え（+30分）・温める（+24分）・故障（+24分）・生地待ち（+22分）。交換1回あたりは付け替え25分・温める20分で変わらず、回数が1.6回→2.8回に増えた（第9段落の毎週の発注）。\n**プレス1台の1日（図2と、対策後の目安）**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 211\" role=\"img\" aria-label=\"プレス1台の1日（480分）の使い方\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">プレス1台の1日（480分）の使い方</text><rect x=\"3\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:var(--good);fill-opacity:0.55;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"19\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">成形</text><rect x=\"50.0\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:var(--warn);fill-opacity:0.75;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"66.0\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">付け替え</text><rect x=\"118.0\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:var(--warn);fill-opacity:0.35;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"134.0\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">温める</text><rect x=\"175.5\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:var(--ink-3);fill-opacity:0.45;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"191.5\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">生地待ち</text><rect x=\"243.5\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:var(--drop);fill-opacity:0.5;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"259.5\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">故障・不調</text><rect x=\"3\" y=\"43\" width=\"12\" height=\"10\" style=\"fill:var(--ink-3);fill-opacity:0.15;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"19\" y=\"52.5\" font-size=\"10.5\" style=\"fill:currentColor\">清掃など</text><text x=\"78\" y=\"82\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">2023年度</text><rect x=\"84\" y=\"67\" width=\"196.9\" height=\"22\" style=\"fill:var(--good);fill-opacity:0.55;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"182.4\" y=\"82\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">350</text><rect x=\"280.9\" y=\"67\" width=\"22.5\" height=\"22\" style=\"fill:var(--warn);fill-opacity:0.75;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"292.1\" y=\"82\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">40</text><rect x=\"303.4\" y=\"67\" width=\"18.0\" height=\"22\" style=\"fill:var(--warn);fill-opacity:0.35;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"321.4\" y=\"67\" width=\"10.1\" height=\"22\" style=\"fill:var(--ink-3);fill-opacity:0.45;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"331.5\" y=\"67\" width=\"11.2\" height=\"22\" style=\"fill:var(--drop);fill-opacity:0.5;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"342.8\" y=\"67\" width=\"11.2\" height=\"22\" style=\"fill:var(--ink-3);fill-opacity:0.15;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"78\" y=\"114\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">2025年度</text><rect x=\"84\" y=\"99\" width=\"140.6\" height=\"22\" style=\"fill:var(--good);fill-opacity:0.55;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"154.3\" y=\"114\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">250</text><rect x=\"224.6\" y=\"99\" width=\"39.4\" height=\"22\" style=\"fill:var(--warn);fill-opacity:0.75;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"244.3\" y=\"114\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">70</text><rect x=\"264.0\" y=\"99\" width=\"31.5\" height=\"22\" style=\"fill:var(--warn);fill-opacity:0.35;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"279.8\" y=\"114\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">56</text><rect x=\"295.5\" y=\"99\" width=\"22.5\" height=\"22\" style=\"fill:var(--ink-3);fill-opacity:0.45;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"306.8\" y=\"114\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">40</text><rect x=\"318.0\" y=\"99\" width=\"24.8\" height=\"22\" style=\"fill:var(--drop);fill-opacity:0.5;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"330.4\" y=\"114\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">44</text><rect x=\"342.8\" y=\"99\" width=\"11.2\" height=\"22\" style=\"fill:var(--ink-3);fill-opacity:0.15;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"78\" y=\"146\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">対策後の目安</text><rect x=\"84\" y=\"131\" width=\"185.6\" height=\"22\" style=\"fill:var(--good);fill-opacity:0.55;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"176.8\" y=\"146\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">330</text><rect x=\"269.6\" y=\"131\" width=\"23.6\" height=\"22\" style=\"fill:var(--warn);fill-opacity:0.75;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"281.4\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">42</text><rect x=\"293.2\" y=\"131\" width=\"15.8\" height=\"22\" style=\"fill:var(--warn);fill-opacity:0.35;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"309.0\" y=\"131\" width=\"22.5\" height=\"22\" style=\"fill:var(--ink-3);fill-opacity:0.45;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"320.2\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">40</text><rect x=\"331.5\" y=\"131\" width=\"11.2\" height=\"22\" style=\"fill:var(--drop);fill-opacity:0.5;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"342.8\" y=\"131\" width=\"11.2\" height=\"22\" style=\"fill:var(--ink-3);fill-opacity:0.15;stroke:currentColor\" stroke-width=\"0.8\"/><text x=\"3\" y=\"177\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">数字は分。対策後は目安：付け替えを1回15分に、</text><text x=\"3\" y=\"191\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">温める時間を半分に、故障・不調を2023年度並みに。</text><text x=\"3\" y=\"205\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">生地待ち（40分）は第4問で扱うので残した。</text></svg>\n【図】段取りと故障を減らすと、成形の時間は250分→330分（+80分）の目安。予熱器は金型課が試作に使っており、台数も与件にないので、前もって温められるのは交換の半分とみた（買い足すのはプレスの増設ではない）。\n・**組み立て**：①段取り：プレスを止めて行う作業（内段取り）を、前の成形の間にできる作業（外段取り）に移す。試作で使う予熱器（第5段落）で次の金型を温めておき、金型・ボルト・工具は成形中の待ち時間（第6段落）にそろえ、棚の置き場と手順を決める（第7段落）。②保全：止まってから直す（事後保全）を改め、作業者の日常点検（自主保全）と、故障の記録にもとづく部品の計画的な交換（予防保全）に（第8段落）。\n・**別の答え方**：同じ金型を使う注文を週の中でまとめ、交換の回数を減らす（Y社の納期5日の範囲で）。よく壊れる部品の予備を持つ。\n【ひっかけ注意】生地待ちの主な原因は練りの計画と生地の在庫で、第4問で問われる。成形課の手として「日程を早く決めて材料課に伝える」とも書けるが、第2問では段取りと故障に字数を使う。残業や休日出勤は時間を足すだけ。生地を量って入れる・古い金型の補修はバリの手間を減らす手（第5問）。\n【2次】j3.prod.flow|ボトルネック・段取りと納期\n【1次】unei.1.2.1|JITシステム（平準化・かんばん方式）\n【1次】unei.1.4.2|保全（保全方法・故障）"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 20,
+   "qtext": "2025年に起きたY社の製品の不具合を受けて、Y社はC社に2つのことを求めている。これに応えるために、C社の品質管理上の問題点と、その対応策を120字以内で述べよ。",
+   "ask": "設問文の前提：2025年のY社の製品の不具合のあと、Y社はC社に2つの要求をしている。それに応えるための品質管理の問題点と対応策（両方）。120字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "問題点と対応策",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "問題点は、製品の確かめ方が作業者任せで不良が数日後の検査まで分からず、生地・設備・日時の記録もなく原因と範囲をたどれない点。対応策は、成形課が金型交換後の初品と一定間隔で製品を確かめ、生地のロット・プレス・日時を記録した番号を箱に付ける。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "問題点：確認が作業者任せで発見が遅い",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "問題点：生地・設備・日時の記録なし",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "交換後の初品と一定間隔の工程内検査",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "生地・プレス・日時を記録し箱に番号",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     6,
+     "製品の確かめ方は作業者任せ、箱には品番の札だけ"
+    ],
+    [
+     12,
+     "練った日の紙がはがれ、いつ練ったか分からない生地がある"
+    ],
+    [
+     13,
+     "協力会社は週2回引き取り、3〜5日後に戻す。検査は全数の目視と抜き取りの寸法、日報は不良の数だけ"
+    ],
+    [
+     14,
+     "いつ・どのプレス・どの生地か答えられず約8,000個を作り直し。不良はある日のある品番にまとまる。Y社の2つの求め"
+    ]
+   ],
+   "aim": "Y社の2つの求めに応えるための品質管理上の問題点を与件から捉え、問題点と対応策を対にして示せるかをみる。",
+   "e": "・**題意**：Y社の2つの求め（不良品を納めない／いつ・どの設備・どの生地で作ったかをすぐ示す）に応えるための、品質管理上の「問題点」と「対応策」の両方。\n・**組み立て**：求めごとに今の問題点を拾い、対になる対応策を書く。①納めない：不良は、協力会社が週2回引き取って3〜5日後に戻した後の目視検査で見つかり（第13段落）、成形の場の確かめ方は作業者任せ（第6段落）。不良はある日のある品番にまとまる（第14段落）ので、成形の場で早く見つければ、同じ不良を作り続けずに済む→金型の交換後の初品と一定の間隔で成形課が確かめる（工程内の検査）。②すぐ示す：箱は品番の札だけ（第6段落）、生地の練った日も分からなくなる（第12段落）→生地のロット・プレス・日時を記録し、箱の番号でたどれるようにする（トレーサビリティ）。\n**問題点・課題・対応策の書き分け（第3問・第4問）**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 166\" role=\"img\" aria-label=\"問題点・課題・対応策の書き分け\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"32.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"138.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><text x=\"286.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第4問</text><text x=\"32.0\" y=\"38.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">書く形</text><text x=\"70\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">問題点（今の悪い状態）</text><text x=\"218\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">課題（目指す状態）</text><path d=\"M1 45.4L359 45.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"32.0\" y=\"68.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">例</text><text x=\"70\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">発見が数日後、</text><text x=\"70\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">作った記録がない</text><text x=\"218\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">計画に合わせた練り、</text><text x=\"218\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">在庫の把握</text><path d=\"M1 82.8L359 82.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"32.0\" y=\"105.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">対応策</text><text x=\"70\" y=\"97.9\" font-size=\"11\" style=\"fill:currentColor\">初品と一定間隔の確認、</text><text x=\"70\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">記録と箱の番号</text><text x=\"218\" y=\"97.9\" font-size=\"11\" style=\"fill:currentColor\">週の成形計画→配合ごとの</text><text x=\"218\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">量と日、表示と古い順</text><path d=\"M1 120.2L359 120.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"32.0\" y=\"135.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">主な部門</text><text x=\"70\" y=\"135.3\" font-size=\"11\" style=\"fill:currentColor\">成形課・検査課</text><text x=\"218\" y=\"135.3\" font-size=\"11\" style=\"fill:currentColor\">営業・成形課長・材料課</text><path d=\"M1 142.4L359 142.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"32.0\" y=\"157.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">入れない</text><text x=\"70\" y=\"157.5\" font-size=\"11\" style=\"fill:currentColor\">予熱・点検（第2問）</text><text x=\"218\" y=\"157.5\" font-size=\"11\" style=\"fill:currentColor\">金型の付け替え（第2問）</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M64 0L64 163.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M212 0L212 163.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"163.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】第3問は「問題点」（今の悪い状態）、第4問は「課題」（目指す状態）。対応策は、どちらも手段（誰が・何を・どうする）。\n・**別の答え方**：不良を種類と発生した工程ごとに記録し、パレート図で多い原因から手を打つ（検査課の日報は数だけ。第13段落）。合否の判断をそろえる限度見本。生地の量を品番ごとに決めて量って入れ、練った日の表示を確かにして使える日数を過ぎた生地を使わない（欠肉を作らない手。生地の量や古さと欠肉のつながりは与件に直接は書かれていないので、観点には入れていない）。\n【ひっかけ注意】検査員を増やす・検査を厳しくするだけでは、見つかるのが遅いまま。予熱器や日常点検は第2問の手（不良を減らす効果もあるが、第3問では、成形の場で確かめて不良を流さない手と、たどれる記録を先に書く）。「〜の徹底が課題」のように、問題点を課題の形で書かない。\n【2次】j3.prod.quality|品質（不良の原因と作り込み）\n【1次】unei.1.5.5|品質管理（QC七つ道具・新QC七つ道具・TQM・ISO9000）\n【1次】unei.1.2.10|生産統制（現品・余力・進捗管理）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 20,
+   "qtext": "C社では、練った生地の廃棄が増える一方で、成形工程で生地を待つ時間も増えている。生産計画と在庫管理の観点から、C社が取り組むべき課題と、その対応策を120字以内で述べよ。",
+   "ask": "設問文の前提：練った生地を捨てる量が増え、同時に成形で生地を待つ時間も増えた。生産計画と在庫管理の2つの観点から、課題と対応策（両方）。120字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "課題と対応策",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "課題は、成形に合わせた練りの計画化と生地の在庫の把握。対応策は、確定の注文とY社の見込みから週単位の成形計画を作り、配合ごとの必要量から練る日と量を決める。生地に配合と練った日を表示して在庫を記録し、古い順に使い、廃棄と待ちを減らす。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "課題：計画に合わせた練りの計画化",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "課題：生地の在庫の把握",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "確定と見込みから週の成形計画",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "配合ごとの必要量で練る日と量",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "配合と練った日を表示し古い順に",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     7,
+     "日程は成形課長が毎日夕方に翌日の分だけ決める"
+    ],
+    [
+     9,
+     "Y社は翌週の確定の注文と、その先3週間の見込みを送る。見込みは営業が参考に受け取るだけ"
+    ],
+    [
+     10,
+     "図2：生地を待つ時間は1台18分→40分"
+    ],
+    [
+     11,
+     "1回最大40kg、配合替えの清掃は30分〜1時間、14日を過ぎると使えない"
+    ],
+    [
+     12,
+     "翌日分を口頭で伝え間に合わないことも。少なくても40kgで練る、同じ生地を重ねて練る、廃棄約9トン"
+    ]
+   ],
+   "aim": "生地の廃棄と生地待ちが同時に増えている原因を、生産計画と在庫管理の観点から捉え、課題と対応策を書き分けられるかをみる。",
+   "e": "・**題意**：生地の廃棄と生地待ちが同時に増えている。「生産計画」と「在庫管理」の2つの観点から、課題（目指す状態）と対応策の両方。\n・**組み立て**：作りすぎ（廃棄）と不足（待ち）が同時に起きるのは、練る日と量を成形の計画から決めておらず、生地の在庫も分からないから。①計画：今は翌日分を口頭で伝えるだけ（第7・12段落）。翌週の確定の注文とY社の見込みの数量（第9段落）から週単位の成形計画を作り、配合ごとの必要量（14日で使えなくなる）から練る日と量を決める。同じ配合を週の中でまとめれば、清掃（第11段落）の回数を増やさずに量を合わせられる。②在庫：配合と練った日を表示して在庫を記録し、古い順に使う（先入れ先出し）。\n・**数の確かめ**：生地待ちは1台18分→40分で、12台では1日に延べ約8時間、プレスが止まる。廃棄は約9トン（2023年度は約3.6トン、2.5倍）。\n・**別の答え方**：よく使う配合は在庫の基準（発注点）を決めて練る。練る順番を明るい色から黒へ並べて清掃を短くする。生地の在庫と成形の計画を表計算などで共有する。\n【ひっかけ注意】課題の欄に「口頭で伝えている」「記録していない」のような今の状態（問題点）を書かない。冷蔵庫を増やす・材料課を増員するは、観点（計画と在庫）から外れる。1回40kgで練るのをやめるだけでは、清掃が増えて生地待ちが増えうる（計画とあわせて）。Y社の見込みは練る量の見積もりに使い、成形は確定の注文で行う。\n【2次】j3.link.material|資材・在庫・外注と原価\n【2次】j3.prod.plan|生産計画と生産統制\n【1次】unei.1.2.8|需給計画（MRP・MPS・BOM）\n【1次】unei.1.5.3|在庫管理（ABC分析・発注方式・EOQ）"
+  },
+  {
+   "k": "q5",
+   "h": "第5問",
+   "dai": 5,
+   "pts": 20,
+   "qtext": "C社社長は、協力会社に委託しているバリ取りを、社内で行うことを考えている。新たに人を採用すること以外で、社内で行うために生産面で取り組むべきことを、中小企業診断士として100字以内で助言せよ。",
+   "ask": "設問文の前提：社長は、協力会社に任せているバリ取りを社内に移したい。新しく人を雇う以外で、社内で行うための生産面の取り組みの助言。100字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "成形の作業者が成形中の待ち時間にバリ取りを行い、手順と限度見本で出来をそろえる。古い金型の合わせ面を金型課が計画的に補修し、成形で生地を量って入れてバリを薄くし、手間を減らして委託先の廃業に備える。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "成形中の待ち時間に作業者が行う",
+     "w": 7
+    },
+    {
+     "f": "a",
+     "t": "手順と限度見本で出来をそろえる",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "古い金型の合わせ面を計画的に補修",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "生地を量って入れバリを薄くする",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     5,
+     "量産の金型の手入れは、不良が出た時だけ"
+    ],
+    [
+     6,
+     "成形の間、手を使うのは約2分で残りは待つ。生地の量は作業者の目安"
+    ],
+    [
+     13,
+     "合わせ面の擦り減った古い金型ほどバリが厚い。仕上げ課は急ぎと試作、ほかは協力会社2社"
+    ],
+    [
+     15,
+     "6割を受け持つ1社が2年後に廃業の意向、もう1社も増やせない。作業は1日に延べ約24時間"
+    ]
+   ],
+   "aim": "バリ取りを社内で行うために、新たな採用以外の方法で取り組むべき生産面のことを、与件の事実から組み立てられるかをみる。",
+   "e": "・**題意**：バリ取りを社内で行うための、生産面の取り組み。条件は「新たに人を採用すること以外」。協力会社2社の作業は1日に延べ約24時間（第15段落）。\n・**組み立て**：①人と時間：成形の作業者は、1回8〜12分の成形のうち約2分しか手を使わず、残りはプレスのそばで待つ（第6段落）。この待ち時間にバリ取りを組み込む。②作業の量：バリは合わせ面の擦り減った古い金型ほど厚い（第13段落）のに、量産の金型の手入れは不良が出た時だけ（第5段落）→計画的に補修する（金型課は試作に追われているので、バリの手間が大きい金型から順に）。生地の量が目安（第6段落）→量を決めて入れる（入れすぎるとバリが厚くなるのは成形の一般的な知識で、与件に直接は書かれていないので、配分を軽くした）。③出来をそろえる：手順と限度見本。\n**待ち時間で賄えるか（目安）**\n・成形の時間250分（図2の2025年度）のうち待ちは75〜83%で、1人1日約188〜208分。12人で延べ約38〜42時間。第2問の段取りの準備（交換1回10分）と第3問の確認（同5分）に使っても約29〜33時間残り、24時間を賄える計算（加硫の間だけ、安全に作業できる場所で行うことが前提）。\n・**別の答え方**：作業者の手がかかる時間は短い（第6段落）ので、1人で2台のプレスを受け持ち、空いた作業者がバリ取りに回る（多台持ち）。仕上げ課と検査課のパートを多能工化し、忙しさに合わせてバリ取りに回す。新しい金型の設計で、バリの出にくい構造にする（金型課）。残る1社への委託は続け、社内へ段階的に移す。\n【ひっかけ注意】パートの採用は条件の外。新しい協力会社を探すのは、社内で行う前提と違う。第3問の記録や初品の確認は外に出さない・たどるための手で、バリ取りを社内で行う手ではない（社内で行えば、引き取りを待つ日と協力会社での3〜5日がなくなり、不良を早く見つけられ、Y社の短い納期にも合わせやすい）。\n【2次】j3.prod.skill|作業の標準化と技能の継承\n【1次】unei.1.3.1|作業管理（標準作業・標準時間・多能工化）\n【1次】unei.1.5.2|調達（外注管理・製造委託）"
+  }
+ ]
+}
