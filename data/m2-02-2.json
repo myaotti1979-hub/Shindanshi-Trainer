@@ -1,0 +1,357 @@
+{
+ "id": "m2-02-2",
+ "r": 2,
+ "j": 2,
+ "theme": "地方都市の寝具店：打ち直し・オーダー枕・温泉旅館",
+ "yoken": [
+  "B社は、X県の北部にあるY市で、寝具の製造と販売を営んでいる。資本金は1,000万円で、従業員は、社長、社長の長男、綿の打ち直しや縫製を担う職人3名、店舗の担当2名、配送の担当2名、パートタイムの事務1名の計10名である。事業は、家庭向けの寝具の販売、家庭向けの布団の打ち直しと羽毛布団のリフォーム、オーダー枕の製作と販売、市内のZ温泉の旅館に向けた寝具の納入と打ち直しの4つである。2025年度の売上高は約9,500万円で、内訳の推移は図1のとおりである。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 194\" role=\"img\" aria-label=\"図1　売上高の内訳の推移\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"44.9\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">図1　売上高の内訳の推移（百万円）</text><path d=\"M1 22L359 22\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><text x=\"82.5\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">区分</text><text x=\"197.5\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2015年度</text><text x=\"262.5\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2019年度</text><text x=\"327.5\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2025年度</text><text x=\"6\" y=\"61.5\" font-size=\"11.5\" style=\"fill:currentColor\">旅館向け（寝具の納入・</text><text x=\"6\" y=\"77.4\" font-size=\"11.5\" style=\"fill:currentColor\">打ち直し）</text><text x=\"224\" y=\"69.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">66</text><text x=\"289\" y=\"69.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">60</text><text x=\"354\" y=\"69.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">46</text><path d=\"M1 84.7L359 84.7\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"100.3\" font-size=\"11.5\" style=\"fill:currentColor\">家庭向けの寝具の販売</text><text x=\"224\" y=\"100.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">38</text><text x=\"289\" y=\"100.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">32</text><text x=\"354\" y=\"100.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">26</text><path d=\"M1 107.6L359 107.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"123.2\" font-size=\"11.5\" style=\"fill:currentColor\">家庭向けの打ち直し・</text><text x=\"6\" y=\"139.1\" font-size=\"11.5\" style=\"fill:currentColor\">リフォーム</text><text x=\"224\" y=\"131.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">17</text><text x=\"289\" y=\"131.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">18</text><text x=\"354\" y=\"131.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">20</text><path d=\"M1 146.4L359 146.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"162.0\" font-size=\"11.5\" style=\"fill:currentColor\">オーダー枕（2022年度から）</text><text x=\"224\" y=\"162.0\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">—</text><text x=\"289\" y=\"162.0\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">—</text><text x=\"354\" y=\"162.0\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">3</text><path d=\"M1 169.3L359 169.3\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"184.9\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">合計</text><text x=\"224\" y=\"184.9\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">121</text><text x=\"289\" y=\"184.9\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">110</text><text x=\"354\" y=\"184.9\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">95</text><path d=\"M1 45.9L359 45.9\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M165 22L165 191.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M230 22L230 191.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M295 22L295 191.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"191.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>",
+  "Y市は、人口約8万人の地方都市である。この20年で人口は15%ほど減り、65歳以上の人の割合は約36%になった。市の西の山あいにあるZ温泉は、県内では名の知られた温泉地で、現在は旅館とホテルが合わせて26軒ある。かつては企業の慰安旅行などの団体客が中心であったが、今は家族や夫婦、友人どうしなどの個人客が中心となり、外国人の客も増えている。旅館の多くは、車で30分ほどの所にあるY駅との間を、送迎のバスで結んでいる。Y駅に止まる特急は1時間に1本ほどで、県庁所在地まで約50分、大都市まで約2時間かかる。昼前のY駅の待合室では、送迎のバスを降りて特急を待つ宿泊客の姿が多く見られる。",
+  "B社は、1952年に、現社長の祖父が綿布団の製造と販売を始めたことに始まる。当時は、嫁入り道具として布団一式をあつらえる家庭が多く、職人が一枚ずつ綿を入れて仕立てるB社の布団は、丈夫で長持ちすると評判になった。1980年代までは婚礼の布団の注文が売上の大きな部分を占め、職人は10名を超えていた。古くなった布団の綿をほぐし、ふっくらとした布団に仕立て直す打ち直しの仕事も、創業の頃から続けている。",
+  "現社長の父である2代目の社長は、1978年から、Z温泉の旅館に布団や枕を納めるようになった。団体旅行が盛んだった1990年代には、Z温泉の旅館とホテルは40軒を超え、B社はそのうち30軒ほどと取引し、旅館向けの売上は全体の6割を占めた。旅館の布団は使われる回数が多く、傷みやすい。そこでB社は、客の少ない1月から2月にかけて旅館の布団をまとめて引き取り、工場で打ち直しや修繕をしてから戻している。この進め方は今も変わらない。",
+  "現社長は、県外の寝具の卸売会社で5年間働いた後、1992年にB社に入り、2008年に社長に就いた。この間に、婚礼の布団の注文はほとんどなくなり、ベッドで寝る家庭が増えた。2010年には、郊外の幹線道路沿いに大型の家具・インテリアのチェーン店が出店した。ネット通販でも安い布団や枕を手軽に買えるようになり、家庭向けの寝具の販売は減り続けている。B社の店舗は、Y駅から歩いて3分ほどの商店街にあり、売場には、布団や枕のほか、メーカーから仕入れたベッドやマットレス、パジャマなどを並べている。来店する客の7割ほどは60代以上である。",
+  "打ち直しと羽毛布団のリフォームは、市内にある自社の工場で行っている。綿布団の打ち直しは、古い綿をほぐしてほこりを除き、足りない分の綿を足して仕立て直すもので、料金は同じ厚さの新品のおよそ半額である。2011年に始めた羽毛布団のリフォームは、羽毛の洗浄を県外の専門の工場に任せ、戻ってきた羽毛をB社の職人が新しい生地に詰め直すものである。依頼する客の多くは、何十年も前からの家庭向けの客で、配送の担当が自宅まで布団を引き取りに行き、仕上がると届けている。この工場では、枕の中材を入れ替えたり足したりすることもできる。",
+  "B社の宣伝は、年に2回の新聞の折り込みチラシと、店の場所や営業時間を載せたホームページだけで、SNSは使っていない。打ち直しを頼んだ客からは、「新しい布団のようにふっくらした」という声が多く寄せられる。一方、店頭では、若い客から「布団を打ち直せるとは知らなかった」と言われることが少なくない。",
+  "社長の長男は、大都市の百貨店の寝具売場で8年間働いた後、2021年にB社に入った。長男は、2022年に、一人ひとりの体に合わせて作るオーダー枕を始めた。測定は無料で、店の奥の測定の場所で首から肩にかけての形を測り、客に横になってもらいながら中材の量を決めるため、40分ほどかかる。枕は工場で仕上げ、3日後に店で受け取ってもらう。価格は中材の種類によって1本2万円から2万5千円で、大型の家具・インテリアのチェーン店で売られている枕の数倍である。購入した客に渡す保証書には、1年間は何度でも無料で高さを調整すると書いている。調整は、客に来店してもらい、横になってもらいながら中材を足したり抜いたりして行う。測定を受けに来る客の半数ほどは30〜50代で、店のふだんの客より若い。",
+  "2025年に測定を受けた客は260人で、そのうち枕を購入したのは104人であった。長男は、購入を見送った客に、帰り際にアンケートへの記入を頼んでいる。その結果は図2のとおりである。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"図2　オーダー枕の購入を見送った理由（2025年）\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図2　オーダー枕の購入を見送った理由（2025年）</text><text x=\"3\" y=\"41\" font-size=\"11.5\" style=\"fill:currentColor\">価格が思っていたより高い</text><rect x=\"3\" y=\"46\" width=\"248.0\" height=\"15\" style=\"fill:currentColor;fill-opacity:0.22;stroke:currentColor\" stroke-width=\"1\"/><text x=\"258.0\" y=\"58\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">48人（32%）</text><text x=\"3\" y=\"82\" font-size=\"11.5\" style=\"fill:currentColor\">自宅で使ってみないと、合うかどうか分からない</text><rect x=\"3\" y=\"87\" width=\"232.5\" height=\"15\" style=\"fill:currentColor;fill-opacity:0.22;stroke:currentColor\" stroke-width=\"1\"/><text x=\"242.5\" y=\"99\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">45人（30%）</text><text x=\"3\" y=\"123\" font-size=\"11.5\" style=\"fill:currentColor\">家族と相談してから決めたい</text><rect x=\"3\" y=\"128\" width=\"155.0\" height=\"15\" style=\"fill:currentColor;fill-opacity:0.22;stroke:currentColor\" stroke-width=\"1\"/><text x=\"165.0\" y=\"140\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">30人（20%）</text><text x=\"3\" y=\"164\" font-size=\"11.5\" style=\"fill:currentColor\">今の枕がまだ使える</text><rect x=\"3\" y=\"169\" width=\"77.5\" height=\"15\" style=\"fill:currentColor;fill-opacity:0.22;stroke:currentColor\" stroke-width=\"1\"/><text x=\"87.5\" y=\"181\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">15人（10%）</text><text x=\"3\" y=\"205\" font-size=\"11.5\" style=\"fill:currentColor\">その他</text><rect x=\"3\" y=\"210\" width=\"62.0\" height=\"15\" style=\"fill:currentColor;fill-opacity:0.22;stroke:currentColor\" stroke-width=\"1\"/><text x=\"72.0\" y=\"222\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">12人（8%）</text><text x=\"3\" y=\"247\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">2025年に測定を受けた客は260人、うち購入は104人。購入を見送った</text><text x=\"3\" y=\"262\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">156人のうち150人が答えた（一つだけ選ぶ）。割合は四捨五入。</text></svg>",
+  "測定の後の説明は、中材の種類ごとの寝心地と価格が中心である。保証書の内容は、購入を決めた客に、枕を渡すときに伝えている。測定の結果は用紙に記録しており、用紙には氏名と連絡先の欄があり、店からの案内に使うことがあると書いている。ただし、購入を見送った客に店から連絡したことはない。また、枕を購入した客の3割ほどは、後日、家族を連れて来店し、家族の分の枕も注文している。",
+  "Z温泉の旅館やホテルが減るにつれて、B社の取引先も減り、2015年に19軒あった取引先は、2025年には12軒になった。B社は、取引先に布団・枕・毛布などを納め、配送の担当が週に2回、取引先を回って、傷んだ寝具の交換や足りない寝具の補充に応じている。急ぎの依頼にも翌日までに応じられることを、取引先は喜んでいる。ここ数年、個人客や外国人の客からベッドの部屋を望む声が増え、取引先のうち3軒が、一部の和室にベッドを入れた。そのベッドは、いずれも県外の家具の業者から買い入れたものである。",
+  "2023年には、県外の大手のリネンサプライ業者が、Z温泉の旅館への営業を始めた。この業者は、シーツや浴衣、タオルの洗濯と、布団などの寝具の貸し出しを、宿泊客1人1泊あたりの料金でまとめて請け負う。貸し出す寝具は、全国の宿泊施設に貸し出しているものと同じ品である。B社の取引先のうち2軒がこの業者に切り替え、寝具を買って洗濯を別に頼むより費用が抑えられると話している。B社はシーツや浴衣の洗濯を扱っておらず、取引先の旅館は、地元の洗濯業者に洗濯を頼んでいる。最近は、ほかの取引先からも値下げを求められることが増えた。",
+  "社長は、取引先の旅館の経営者と話す機会が多い。旅館からは、客室を担当する仲居の求人を出しても応募が少ないと聞く。重い布団の上げ下ろしで腰を痛めて辞めた人もいるという。客室の改装については、ベッドの部屋を増やしたいが、和室の落ち着いた雰囲気は残したいという。また、旅行の予約サイトの口コミでは、料理や温泉が高く評価される一方、「布団が薄い」「枕が合わない」と書かれることがあるという。",
+  "2024年、長男の勧めで、取引先の旅館の1軒が、高さや中材の違うB社の枕を5種類ロビーに並べ、宿泊客が好きな枕を選んで部屋に持って行けるようにした。この旅館には、宿泊客から、枕をどこで買えるかという問い合わせが寄せられるようになった。旅館はB社の電話番号を伝えており、B社には、2025年に、こうした宿泊客からの電話が40件ほどあった。電話をかけてくる客の多くは県外に住んでいる。B社は、測定ができないため来店を勧めているが、実際に来店した客は数人にとどまる。",
+  "長男は、ネットで枕を売ることを考えている。これに対して社長は、測らずに売ると体に合わない枕を届けることになり、B社の信用を損なうと心配している。社長は、寝具を手入れしながら長く使ってもらう店でありたいと考えている。長男は、B社を知らない人にも体に合う寝具で眠るよさを知ってもらい、売上を伸ばしたいと考えている。"
+ ],
+ "gist": [
+  "B社の概要：寝具の製造小売と旅館への納入",
+  "Y市とZ温泉：個人客の増加、送迎と特急",
+  "1952年創業：婚礼の布団と打ち直し",
+  "2代目：旅館への納入、冬にまとめて修繕",
+  "現社長：家庭向けの減少、駅前の店と客層",
+  "自社の工場：打ち直し・羽毛のリフォーム",
+  "宣伝はチラシとHPだけ。打ち直しの客の声",
+  "長男のオーダー枕：測定・価格・保証書",
+  "2025年の測定と購入、見送った理由（図2）",
+  "測定の後の説明、用紙の記録、家族の分",
+  "旅館の取引先の減少、巡回、ベッドの部屋",
+  "大手のリネンサプライ業者の進出",
+  "旅館の経営者から聞く話：仲居・改装・口コミ",
+  "枕を選べる旅館と、宿泊客からの電話",
+  "ネット販売をめぐる考えと、今後の思い"
+ ],
+ "lesson": [
+  "3Cは2つの事業の両方で：顧客に旅館、競合に大手のリネンサプライ業者を落とさない。婚礼の布団・旅館向け6割は過去、ネット販売は今後の考え（第1問）。",
+  "図表の理由ごとに打ち手を当てる：最も多い「価格」は値引きでなく価値を伝えて応え、「合うか分からない」には、今は購入を決めた客に伝えている保証を、測定の場で伝える（第2問）。",
+  "観点の指定：「旅館が抱える課題の解決」は、経営者から聞く話と口コミ（第13段落）から課題（人手・改装・口コミ）を読み取り、B社の資源を当てる。値下げで大手と競わない（第3問）。",
+  "離れた段落を結ぶ：問い合わせ（第14段落）、駅で特急を待つ宿泊客（第2段落）、駅から歩いて3分の店（第5段落）、測定40分（第8段落）。効果はB社と旅館の両方に書く（第4問）。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 30,
+   "qtext": "B社の現状を、3C（顧客・競合・自社）の観点から分析し、150字以内で述べよ。",
+   "ask": "B社の今の姿を、顧客・競合・自社の3つに分けて書く。150字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "3C",
+     "limit": 150
+    }
+   ],
+   "model": {
+    "a": "顧客は、家庭では60代以上が中心で測定に30〜50代も来る。旅館は減り、人手不足や客室の改装、寝心地の口コミに悩む。競合は家具チェーンやネットの安い寝具と、洗濯と寝具を一括で請け負う大手。自社は打ち直しの技術とオーダー枕、旅館への即応が強みだが、測定客の6割が購入を見送り、市外へ売る仕組みがない。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "顧客：家庭は60代以上中心、測定に若い層",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "顧客：旅館は減少、人手・改装・口コミ",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "競合：家具チェーンとネットの安い寝具",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "競合：洗濯と寝具を一括で請け負う大手",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "強み：打ち直し・オーダー枕・即応",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "弱み：購入の見送り、市外に売れない",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     5,
+     "来店客の7割ほどが60代以上。郊外の家具チェーンとネット通販で安い寝具が買える"
+    ],
+    [
+     6,
+     "自社の工場で綿布団を打ち直し、羽毛布団も詰め直す。料金は新品の半額ほど"
+    ],
+    [
+     8,
+     "測定して作るオーダー枕。測定の客は半数ほどが30〜50代"
+    ],
+    [
+     9,
+     "図2：2025年の測定260人のうち、購入は104人（40%）"
+    ],
+    [
+     11,
+     "取引先は19軒から12軒に。翌日までの対応が喜ばれる。ベッドを入れた旅館も"
+    ],
+    [
+     12,
+     "大手が洗濯と寝具の貸し出しを1人1泊の料金で一括して請け負い、2軒が移った"
+    ],
+    [
+     13,
+     "旅館の悩み：人手の不足、ベッドへの改装、口コミの寝心地の評価"
+    ],
+    [
+     14,
+     "県外の宿泊客からの電話には、来店を勧めるだけ"
+    ]
+   ],
+   "aim": "B社の現状を、顧客・競合・自社の3つの観点に分けて、与件と図表から整理する力をみる。",
+   "e": "・**題意**：B社の今の姿を、顧客・競合・自社の3つで150字。B社には家庭向けと旅館向けの2つの事業があるので、顧客と競合はその両方から選ぶ。\n**3Cの要素と使う設問**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 309\" role=\"img\" aria-label=\"与件の事実の仕分け\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"98.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"237.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">3C</text><text x=\"319.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">使う設問</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">家庭：来店客の7割ほどが60代以上。</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">測定には30〜50代も来る</text><text x=\"237.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">顧客</text><text x=\"319.0\" y=\"45.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">旅館：取引先は19軒→12軒。</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">人手・改装・口コミの悩み</text><text x=\"237.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">顧客</text><text x=\"319.0\" y=\"83.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3・4問</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">家具・インテリアのチェーン店、</text><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">ネット通販の安い寝具</text><text x=\"237.0\" y=\"120.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">競合</text><text x=\"319.0\" y=\"120.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">大手のリネンサプライ：</text><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">洗濯と寝具を1人1泊の料金で一括</text><text x=\"237.0\" y=\"158.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">競合</text><text x=\"319.0\" y=\"158.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><path d=\"M1 172.8L359 172.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"187.9\" font-size=\"11\" style=\"fill:currentColor\">職人の打ち直し、</text><text x=\"6\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">旅館への翌日までの対応</text><text x=\"237.0\" y=\"195.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">自社（強み）</text><text x=\"319.0\" y=\"195.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><path d=\"M1 210.2L359 210.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"225.3\" font-size=\"11\" style=\"fill:currentColor\">測定して作るオーダー枕（長男）</text><text x=\"237.0\" y=\"225.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">自社（強み）</text><text x=\"319.0\" y=\"225.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2・4問</text><path d=\"M1 232.4L359 232.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"247.5\" font-size=\"11\" style=\"fill:currentColor\">測定客の60%が購入を見送る。</text><text x=\"6\" y=\"262.7\" font-size=\"11\" style=\"fill:currentColor\">市外の客は来店を勧めるだけ</text><text x=\"237.0\" y=\"255.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">自社（弱み）</text><text x=\"319.0\" y=\"255.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2・4問</text><path d=\"M1 269.8L359 269.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"284.9\" font-size=\"11\" style=\"fill:currentColor\">婚礼の布団、</text><text x=\"6\" y=\"300.1\" font-size=\"11\" style=\"fill:currentColor\">1990年代の旅館向け6割</text><text x=\"237.0\" y=\"292.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">過去</text><text x=\"319.0\" y=\"292.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">使わない</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M196 0L196 306.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M278 0L278 306.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"306.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】後の設問の根拠になる要素を優先した。自社は強みと弱みの両方を書く。\n・**組み立て**：顧客＝家庭（60代以上が7割〔第5段落〕、測定には30〜50代〔第8段落〕）と旅館（取引先の減少〔第11段落〕、3つの悩み〔第13段落〕）。競合＝家庭向けは家具チェーンとネット通販（第5段落）、旅館向けは大手のリネンサプライ業者（第12段落）。自社＝強み（打ち直し〔第6段落〕、オーダー枕〔第8段落〕、即応〔第11段落〕）と弱み（図2の見送り、市外の客〔第14段落〕）。\n・**別の答え方**：自社に「売上の約48%を旅館向けに頼り、旅館向けは2015年度から約30%減った（図1）」「宣伝はチラシとHPだけで、打ち直しが若い層に知られていない（第7段落）」「洗濯は扱っていない（第12段落）」。顧客に「温泉の客は個人客が中心になり、外国人も増えた（第2段落）」。\n【ひっかけ注意】婚礼の布団（第3段落）と、旅館向けが売上の6割（第4段落）は過去の事実。長男のネット販売（第15段落）は今後の考えで、現状ではない。地元の洗濯業者は旅館の取引先で、B社の競合ではない。旅館を顧客から落とすと、第3・4問の根拠が抜ける。\n【2次】j2.base.anal|現状分析の設問（SWOT・3C）\n【2次】jc.solve.yoken|与件文の読み方\n【1次】kigyo.3.2.1|企業の競争市場戦略（3C分析とKFS）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 20,
+   "qtext": "B社は、オーダー枕の測定を受けた客の購入を増やしたいと考えている。図2を踏まえ、値引き以外の方法で、誰に、どのような働きかけを行うべきか。中小企業診断士として100字以内で助言せよ。",
+   "ask": "測定まで受けたのに枕を買わずに帰る客を減らす。図2を使い、値引きを除いて、誰に・どんな働きかけか。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "測定を受ける客に、1年間無料の高さ調整と中材の入れ替えで長く使えることを測定の場で伝え、合うかの不安と割高感を和らげる。見送った客には記録をもとに家族と来店する日を案内し、家族も測り購入を増やす。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "測定の場で無料の調整の保証を伝える",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "中材の入れ替えで長く使える価値",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "見送った客に記録で連絡し家族と来店",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "家族の分も測る",
+     "w": 2
+    },
+    {
+     "f": "a",
+     "t": "購入率と家族の分の購入が増える",
+     "w": 2
+    }
+   ],
+   "basis": [
+    [
+     9,
+     "図2：見送った理由は、価格32%、合うか分からない30%、家族と相談20%"
+    ],
+    [
+     8,
+     "保証書に1年間の無料の高さ調整。価格はチェーン店の枕の数倍"
+    ],
+    [
+     10,
+     "保証は購入を決めた後に伝える。用紙に連絡先。購入客の3割ほどは家族の分も"
+    ],
+    [
+     6,
+     "工場で枕の中材の入れ替えや補充ができる"
+    ],
+    [
+     15,
+     "社長の思い：手入れをしながら寝具を長く使ってもらう"
+    ]
+   ],
+   "aim": "オーダー枕を測った客がより多く購入するよう、図2の見送りの理由を読み、値引き以外の方法での働きかけ（誰に・どのような）を、B社の資源と結んで助言する力をみる。",
+   "e": "・**題意**：対象はオーダー枕の測定を受けた客。図2（見送った理由）を使い、値引き以外の方法で、誰に・どのような働きかけかを100字で。\n**見送った理由と打ち手**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" role=\"img\" aria-label=\"見送った理由と打ち手\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"37.4\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"52.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">見送った理由</text><text x=\"52.0\" y=\"30.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">（図2）</text><text x=\"169.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">B社の資源（段落）</text><text x=\"297.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">働きかけ</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">価格が高い 32%</text><text x=\"110\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">中材の入れ替え</text><text x=\"110\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">（第6）、</text><text x=\"110\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">1年間の調整（第8）</text><text x=\"240\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">値引きせず、長く</text><text x=\"240\" y=\"76.3\" font-size=\"11\" style=\"fill:currentColor\">使える価値を伝える</text><path d=\"M1 91.0L359 91.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">合うか分からない</text><text x=\"6\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">30%</text><text x=\"110\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">保証書の無料の調整。</text><text x=\"110\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">今は購入を決めた後に</text><text x=\"110\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">伝える（第8・10）</text><text x=\"240\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">測定の場で調整の</text><text x=\"240\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">保証を伝える</text><path d=\"M1 143.6L359 143.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">家族と相談したい</text><text x=\"6\" y=\"181.5\" font-size=\"11\" style=\"fill:currentColor\">20%</text><text x=\"110\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">用紙の連絡先、</text><text x=\"110\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">購入客の3割は</text><text x=\"110\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">家族の分も（第10）</text><text x=\"240\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">家族と来店する日を</text><text x=\"240\" y=\"181.5\" font-size=\"11\" style=\"fill:currentColor\">案内し、家族も測る</text><path d=\"M1 196.2L359 196.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">今の枕がまだ</text><text x=\"6\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">使える 10%</text><text x=\"110\" y=\"218.9\" font-size=\"11\" style=\"fill:currentColor\">—</text><text x=\"240\" y=\"218.9\" font-size=\"11\" style=\"fill:currentColor\">優先しない</text><path d=\"M1 38.4L359 38.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M104 0L104 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M234 0L234 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"232.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】上位3つ（計82%）に、離れた段落のB社の資源で応える。\n・**組み立て**：「合うか分からない」（30%）→保証の無料の調整は、今は買うと決めた客に枕を渡すときに伝えている（第10段落）。測定の後の説明は寝心地と価格が中心なので、測る場で伝える。「価格が高い」（32%）→値引きはしない。調整と中材の入れ替え（第6段落）で長く使えることを伝え（手入れして長く使ってもらう店という社長の思い〔第15段落〕にも合う）、チェーン店の枕（第8段落）との差を価値で示す。「家族と相談」（20%）→用紙の連絡先（案内に使うと書いてある）で、家族と来る日を案内する。購入客の3割ほどは家族の分も買う（第10段落）。\n・**効果**：測定から購入への割合（今は40%）が上がり、家族の分の注文も増える。\n・**別の答え方**：「中材ごとの見本の枕を測定の場で寝比べてもらう」「長く使った場合の1年あたりの費用を示す（値引きではない価格の見せ方）」「購入した客の声を測定の場で紹介する」。\n【ひっかけ注意】最も多い理由は価格だが、値引き・割引のキャンペーン・ポイントは条件の外。測定の客を増やすチラシは、図2の見送りに応えない。「肩こりが治る」など病気の治療や予防の効き目をうたうと、医療機器でない枕は薬機法に触れるおそれがある。伝えるのは体に合う高さと寝心地、長く使えること。\n【2次】j2.mix.price|価格と販路\n【2次】j2.mix.promo|販促とコミュニケーション\n【1次】kigyo.3.7.2|消費者の意思決定（知覚リスク）\n【1次】kigyo.3.8.1|価格の要素（参照価格）"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 20,
+   "qtext": "B社は、取引先の旅館との関係を強め、旅館向けの売上を回復させたいと考えている。旅館が抱える課題の解決という観点から、B社は旅館に何を、どのように提案すべきか。中小企業診断士として100字以内で助言せよ。",
+   "ask": "観点は旅館が抱える課題の解決。旅館とのつながりを強め、旅館向けの売上を戻すための提案（何を・どのように）。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "人手不足や口コミの評価に悩む旅館に、和室の雰囲気に合うベッドとマットレスを勧め、布団の上げ下ろしの負担を減らす。巡回で薄い布団を見つけて打ち直し、枕を選べる場も設け、宿泊客の評価を上げて取引を広げる。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "人手不足・口コミに悩む旅館へ",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "和室に合うベッドで上げ下ろしを減らす",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "枕を選べる場を広げる",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "巡回で見つけ、打ち直しで厚みを戻す",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "宿泊客の評価を上げ取引を広げる",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     13,
+     "悩み：仲居の不足と上げ下ろしの負担、和室の雰囲気を残したベッド、口コミの寝心地"
+    ],
+    [
+     11,
+     "3軒が和室にベッドを入れたが、県外の家具の業者から買った。週2回の巡回"
+    ],
+    [
+     5,
+     "店の売場で、仕入れたベッドやマットレスも扱う"
+    ],
+    [
+     14,
+     "取引先の1軒で、5種類の枕を宿泊客が選べるようにした"
+    ],
+    [
+     4,
+     "1〜2月に旅館の布団を一度に預かり、自社の工場で打ち直す"
+    ]
+   ],
+   "aim": "取引先の旅館との関係を強めるため、旅館の抱える課題を解決する観点から、B社の資源を生かした提案（何を・どのように）を助言する力をみる。",
+   "e": "・**題意**：観点は「旅館が抱える課題の解決」。B社の売上を増やす話ではなく、旅館の悩みに応える提案（何を・どのように）を100字で。効果は、旅館の課題の解決からB社の取引へつなぐ。\n・**組み立て**：第13段落の経営者の話から3つの課題（人手・改装・口コミ）を読み取り、B社の資源を当てる。①人手（重い布団の上げ下ろし）と②改装（ベッドを増やしたいが和室の雰囲気は残す）→店で扱うベッドとマットレス（第5段落）。ベッドを入れた3軒は県外の業者から買った（第11段落）。B社が逃してきた機会である。③口コミ→「布団が薄い」は打ち直し（第4・6段落）、「枕が合わない」は枕を選べる場（第14段落。今は1軒）で応える。\n・**効果**：宿泊客の満足と口コミの評価が上がれば、旅館はB社との取引を続けやすい。全国と同じ品を貸す大手（第12段落）との違いにもなる。\n・**別の答え方**：「地元の洗濯業者と組み、洗濯と寝具の手入れをまとめて引き受け、旅館の発注の手間を減らす」「打ち直しで長く使い、寝具の買い替えの費用を抑える（値下げではない費用の提案）」「外国人の客に、ベッドと布団を選べる部屋」「ベッドを入れない部屋は、上げ下ろしの楽な軽い布団に替える」。\n【ひっかけ注意】値下げで大手に対抗する案は、旅館の3つの悩みに応えず、1人1泊の料金の大手と価格で競うことになる。オーダー枕を宿泊客に売る話は第4問（効果はB社と旅館の両方）。B社が自社の宣伝をする話は、観点の外。\n【2次】j2.mix.product|商品・サービス（何を）\n【2次】j2.rel.collab|協業と地域の資源\n【1次】kigyo.3.4.5|生産財マーケティング\n【1次】kigyo.3.4.2|サービス・マーケティング"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 30,
+   "qtext": "B社は、Y市の外に住む人を新たな顧客として獲得し、売上を伸ばしたいと考えている。誰に、何を、どのように提供すべきか。B社と取引先の旅館の双方にとっての効果を含めて、中小企業診断士として150字以内で助言せよ。",
+   "ask": "市外に住む人を新しい客にして、売上を伸ばす。誰に・何を・どのように。効果はB社と旅館の両方について。150字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 150
+    }
+   ],
+   "model": {
+    "a": "枕を選べる旅館で枕を試した市外の宿泊客に、体に合うオーダー枕を提供する。旅館が帰り際に店の地図を渡して測定の予約を取り次ぎ、特急を待つ時間に駅近くの店で測る。枕は自宅へ送り、調整は郵送か次の宿泊時に旅館で受け渡す。B社は市外の新規客と売上を増やし、旅館は宿泊客の満足と口コミの評価、再訪を高める。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "誰に：枕を試した市外の宿泊客",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "何を：体に合うオーダー枕",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "旅館が店の地図と測定の予約を取り次ぐ",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "特急を待つ時間に駅近くの店で測定",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "枕は自宅へ送り、調整は郵送・旅館で",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "B社：市外の新規客と売上の増加",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "旅館：満足・口コミの評価・再訪",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     14,
+     "枕を選べる旅館に購入先の問い合わせ。電話40件ほど、多くは県外。来店は数人"
+    ],
+    [
+     2,
+     "旅館とY駅を送迎のバスで結ぶ。特急は1時間に1本ほど。昼前は駅で宿泊客が待つ"
+    ],
+    [
+     5,
+     "店舗は駅前の商店街にあり、Y駅から徒歩3分ほど"
+    ],
+    [
+     8,
+     "測定は40分ほど。3日後に店で受け取り。調整は来店して行う"
+    ],
+    [
+     11,
+     "配送の担当が週に2回、取引先の旅館を回る"
+    ],
+    [
+     15,
+     "社長の心配：測らずに売れば、体に合わない枕を届けてしまう"
+    ]
+   ],
+   "aim": "市外に住む人を新しい顧客にする施策を、誰に・何を・どのようにの形で、B社と取引先の旅館の両方への効果まで含めて助言する力をみる。",
+   "e": "・**題意**：市外に住む人を新しい客にして売上を伸ばす施策を、誰に・何を・どのようにで150字。効果は、B社と取引先の旅館の両方について書く（旅館が関わる施策になる）。\n**宿泊客が枕を買うまで**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 178\" role=\"img\" aria-label=\"宿泊客が枕を買うまで\" font-size=\"12\"><rect x=\"2.0\" y=\"2\" width=\"104.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.0\" y=\"28.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">旅館で枕を試す</text><text x=\"54.0\" y=\"43.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">（枕を</text><text x=\"54.0\" y=\"58.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">選べる旅館）</text><rect x=\"128.0\" y=\"2\" width=\"104.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">旅館が店の</text><text x=\"180.0\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">地図を渡し</text><text x=\"180.0\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">測定の予約を</text><text x=\"180.0\" y=\"65.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">取り次ぐ</text><rect x=\"254.0\" y=\"2\" width=\"104.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"306.0\" y=\"35.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">特急を待つ間に</text><text x=\"306.0\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">店で測定（40分）</text><rect x=\"2.0\" y=\"102\" width=\"104.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.0\" y=\"135.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">仕上げた枕を</text><text x=\"54.0\" y=\"150.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">自宅へ送る</text><rect x=\"128.0\" y=\"102\" width=\"104.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"128.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">調整は郵送か</text><text x=\"180.0\" y=\"143.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">次の宿泊時に</text><text x=\"180.0\" y=\"158.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">旅館で</text><path d=\"M108.0 39.0 L126.0 39.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M126.0 39.0L120.5 41.4L120.5 36.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.0 39.0 L252.0 39.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M252.0 39.0L246.5 41.4L246.5 36.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M306.0 77 L306.0 89.0 L54.0 89.0 L54.0 100\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M54.0 100L51.6 94.5L56.4 94.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M108.0 139.0 L126.0 139.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M126.0 139.0L120.5 141.4L120.5 136.6Z\" style=\"fill:currentColor;stroke:none\"/></svg>\n【図】第14段落（問い合わせ）、第2段落（駅で特急を待つ宿泊客）、第5段落（駅から歩いて3分の店）、第8段落（測定40分、受け取りと調整は来店）、第11段落（週2回の巡回）を結んだ。\n・**組み立て**：誰に＝枕を選べる旅館で枕を試し、買える所を尋ねる宿泊客（多くは県外）。何を＝体に合わせて作るオーダー枕（測ってから売るので、社長の心配〔第15段落〕にも応える）。どのように＝旅館が店の地図を渡して測定の予約を取り次ぎ、帰りに特急を待つ時間（1時間に1本ほど）に店で測る。枕は自宅へ送り、来店できない客の調整は郵送か、次に泊まるときに旅館で受け渡す（巡回の便を使う）。\n・**効果**：B社＝市外の新しい客とオーダー枕の売上、宿泊客の口コミ。旅館＝宿泊客の満足、口コミの評価（第13段落）、次の宿泊（再訪）。\n・**法令**：予約を取り次ぐときに、旅館が宿泊客の氏名や連絡先をB社に伝えるのは、客が望み、同意したときだけにする（個人データを第三者に渡すには、原則として本人の同意が要る。個人情報保護法）。\n・**別の答え方**：「コーナーの5種類の枕を旅館の売店で売り、旅館も売上を得る」（ただ、測って作るB社の強みは生きにくい）「宿泊中に選んだ枕の種類を書いたカードを渡し、測定の時間を短くする」「一度測った客から、ネットで中材の追加や家族の分の注文を受ける」。郵送の調整は横になって確かめられないので、測定の記録と電話の聞き取りで補う。\n【ひっかけ注意】誰にを「Z温泉の宿泊客」と広く書くより、枕を試して買える所を尋ねる客（第14段落）に絞ると根拠が伝わる。測らずにネットで枕を売る案は、社長の心配（体に合わない枕を届けて信用を損なう）に応えていない。流れだけを書き、何を（体に合うオーダー枕）を書かないと、設問の「何を」を落とす。効果をB社の売上だけで終えると、設問の「双方」を落とす。「店に来てもらう」だけでは、来店が数人にとどまる今と変わらない（来られる時間と、帰った後の受け取り・調整まで書く）。\n【2次】j2.rel.collab|協業と地域の資源\n【2次】j2.mix.target|ターゲット（誰に）\n【1次】kigyo.3.4.2|サービス・マーケティング\n【1次】kigyo.3.4.1|リレーションシップ・マーケティング（CRM）"
+  }
+ ]
+}
