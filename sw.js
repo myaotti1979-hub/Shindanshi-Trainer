@@ -3,7 +3,7 @@
 // ・data/*.json: キャッシュを即返し、裏で最新版を取得して差し替え（次回起動で反映）
 // ・Google Fonts: キャッシュ優先
 // index.html の APP_VER と、この VER は必ず同じ値にする
-var VER = 'v86';
+var VER = 'v87';
 var CACHE = 'shindan1-' + VER;
 var SHELL = [
   './', 'index.html', 'manifest.json',
@@ -15,7 +15,7 @@ var SHELL = [
   'data/tx_anchor.json',
   'data/j4_drill.json',
   'data/j_common.json', 'data/j1.json', 'data/j2.json', 'data/j3.json', 'data/j4_text.json',
-  'data/j_exercise.json', 'data/k2.json'
+  'data/j_exercise.json', 'data/k2.json', 'data/m2.json'
 ];
 
 self.addEventListener('install', function (e) {

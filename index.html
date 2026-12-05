@@ -526,13 +526,13 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 .k2-yr h3{margin:0;font-size:14px;font-weight:700}
 .k2-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 @media (min-width:600px){.k2-cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.k2-card{appearance:none;display:flex;flex-direction:column;gap:3px;min-width:0;text-align:left;background:var(--sheet);border:1.5px solid var(--guide);border-radius:var(--r);padding:10px 12px;font:inherit;color:var(--ink);cursor:pointer}
-.k2-card b{font-size:14px}
+.k2-card,.m2-card{appearance:none;display:flex;flex-direction:column;gap:3px;min-width:0;text-align:left;background:var(--sheet);border:1.5px solid var(--guide);border-radius:var(--r);padding:10px 12px;font:inherit;color:var(--ink);cursor:pointer}
+.k2-card b,.m2-card b{font-size:14px}
 .k2-th{font-size:12px;color:var(--ink-2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .k2-st{font-size:12px;font-weight:700;color:var(--ink-2);font-variant-numeric:tabular-nums}
 .k2-st.run{color:var(--warn)}
 .k2-st.done{color:var(--good)}
-.k2-card.off{opacity:.5;cursor:default}
+.k2-card.off,.m2-card.off{opacity:.5;cursor:default}
 .k2-head{gap:10px}
 .k2-links{display:flex;flex-wrap:wrap;gap:8px}
 .k2-wide-hint{display:none}
@@ -578,6 +578,78 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 .k2-sbar{flex:none;display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 16px;border-top:1px solid var(--guide)}
 .k2-sbar .fine{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .k2-empty{margin:auto;max-width:440px;padding:24px;display:flex;flex-direction:column;gap:12px}
+/* 2次の模試：与件と設問（解く画面・見直し・広い画面の左の欄）、印刷の操作 */
+.k2-prt{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.k2-prt .fine{flex-basis:100%}
+.m2-det{background:var(--sheet);border:1.5px solid var(--guide);border-radius:var(--r)}
+.m2-det>summary{cursor:pointer;padding:12px 16px;font-size:14px;font-weight:700;color:var(--drop);min-height:44px}
+.m2-det[open]>summary{border-bottom:1px dashed var(--guide)}
+.m2-pb{padding:12px 14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.m2-h{margin:4px 0 0;font-size:13px;font-weight:700;color:var(--drop);letter-spacing:.08em}
+.m2-yk{display:flex;flex-direction:column;gap:8px;min-width:0}
+.m2-pa{position:relative;margin:0;padding-left:22px;font-size:15px;line-height:1.85;text-indent:1em;overflow-wrap:anywhere}
+.m2-pn{position:absolute;left:0;top:.4em;width:16px;text-indent:0;text-align:right;font-size:11px;line-height:1.3;font-weight:700;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.m2-fig{margin:4px 0;min-width:0;overflow-x:auto}
+.m2-fig svg{display:block;max-width:100%;height:auto;margin:0 auto}
+.m2-q{display:flex;flex-direction:column;gap:4px;padding-top:6px}
+.m2-q h4{margin:0;font-size:14.5px;font-weight:700}
+.m2-q p,.m2-qt p{margin:0;font-size:15px;line-height:1.8;overflow-wrap:anywhere}
+.m2-qt{display:flex;flex-direction:column;gap:2px}
+.m2-sq{font-weight:700}
+.m2-side{flex:1;min-height:0;overflow-y:auto;padding:20px 28px 48px;display:flex;flex-direction:column;gap:10px}
+.m2-side-h{margin:0;font-size:12px;font-weight:700;color:var(--drop);letter-spacing:.1em}
+@media (min-width:1100px){body.k2w .m2-prob{display:none}}
+.n2-mk-t{font-weight:700;color:var(--drop);white-space:nowrap}
+
+/* 印刷（A4 縦）：#prt の中だけを刷る。画面の飾り（見出し・タブ・ボタン・左の欄）は出さない。明るい色で刷る */
+#prt{display:none}
+.pr-doc{color:#111;background:#fff;font-family:var(--font);font-size:10.5pt;line-height:1.8;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pr-k{margin:0;font-size:9pt;font-weight:700;letter-spacing:.1em;color:#444}
+.pr-doc h1{margin:1mm 0 0;font-size:17pt;font-weight:900;letter-spacing:.04em;line-height:1.3}
+.pr-doc h1 span{margin-left:4mm;font-size:11pt;font-weight:700;letter-spacing:0}
+.pr-s{margin:1.5mm 0 0;font-size:8.5pt;line-height:1.6;color:#444}
+.pr-hd{padding-bottom:3mm;margin-bottom:5mm;border-bottom:.6mm solid #111}
+.pr-yk .m2-yk{gap:1.5mm}
+.pr-doc .m2-pa{padding-left:7mm;font-size:10.5pt;line-height:1.85;text-align:justify}
+.pr-doc .m2-pn{width:5mm;top:.5em;font-size:7pt;font-weight:400;color:#777}
+.pr-doc .m2-fig{margin:2mm 0;overflow:visible;break-inside:avoid;page-break-inside:avoid}
+.pr-qs{break-before:page;page-break-before:always}
+.pr-qs h2{margin:0 0 4mm;font-size:12pt;font-weight:900;letter-spacing:.4em;text-align:center}
+.pr-doc .m2-q{padding:0 0 5mm;gap:1mm;break-inside:avoid;page-break-inside:avoid}
+.pr-doc .m2-q h4{font-size:11pt;font-weight:900}
+.pr-doc .m2-q p{font-size:10.5pt;line-height:1.8}
+.pr-q+.pr-a{break-before:page;page-break-before:always}
+.pr-ah{display:flex;justify-content:space-between;align-items:flex-end;gap:6mm;padding-bottom:2mm;border-bottom:.6mm solid #111}
+.pr-a h1{font-size:14pt}
+.pr-a .pr-s{margin-top:1mm}
+.pr-nm{flex:none;display:grid;grid-template-columns:auto 44mm;gap:2mm;align-items:end;font-size:9pt}
+.pr-nm i{display:block;height:7mm;border-bottom:.3mm solid #111}
+.pr-dai{margin-top:3mm}
+.pr-dai>h2{margin:0 0 1.2mm;font-size:11.5pt;line-height:1.4;font-weight:900;break-after:avoid;page-break-after:avoid}
+.pr-dai>h2 span{margin-left:2mm;font-size:9.5pt;font-weight:700}
+.pr-f{margin:0 0 2.5mm;break-inside:avoid;page-break-inside:avoid}
+.pr-fh{margin:0 0 .8mm;display:flex;flex-wrap:wrap;gap:1mm 3mm;align-items:baseline;font-size:9pt;line-height:1.35}
+.pr-fh em{font-style:normal;color:#444}
+.pr-sub{margin:2mm 0 1mm;font-size:10pt;font-weight:700}
+.pr-g{display:inline-flex;flex-direction:column;border-top:.3mm solid #555;border-left:.3mm solid #555}
+.pr-gr{position:relative;display:flex}
+.pr-gr i{display:block;width:7mm;height:7mm;border-right:.3mm solid #555;border-bottom:.3mm solid #555}
+.pr-gr i:nth-child(10){border-right-width:.6mm}
+.pr-gr b{position:absolute;left:100%;bottom:.6mm;margin-left:1.5mm;font-size:6.5pt;font-weight:400;color:#777;white-space:nowrap}
+.pr-box{height:42mm;border:.3mm solid #555}
+.pr-num{margin:0 0 2mm;display:flex;flex-wrap:wrap;align-items:flex-end;gap:2mm;font-size:9.5pt}
+.pr-num i{display:inline-block;width:38mm;height:7mm;border-bottom:.3mm solid #111}
+.pr-num i.w{width:52mm}
+.pr-l{color:#444;font-size:8.5pt}
+.pr-ch{letter-spacing:.1em}
+@media print{
+  :root{--paper:#FFFFFF;--sheet:#FFFFFF;--ink:#24282C;--ink-2:#5B6168;--ink-3:#8C9299;--guide:#E6A79D;--guide-soft:#F7E2DE;--drop:#AE4A3E;--mark:#2A2F34;--on-mark:#FFFFFF;
+    --good:#1C7652;--good-soft:#E2F1EA;--bad:#BF342E;--bad-soft:#FBE7E5;--warn:#8F5B00;--warn-soft:#FBEFD9;color-scheme:light}
+  @page{size:A4 portrait;margin:14mm 15mm 15mm}
+  html,body{height:auto!important;overflow:visible!important;background:#fff!important}
+  body.prt-on>*:not(#prt){display:none!important}
+  body.prt-on #prt{display:block}
+}
 
 /* 模擬試験の結果：論点ごとの得点率（レーダーチャート）と所要時間 */
 .radar{width:100%;max-width:420px;height:auto;display:block;margin:0 auto;overflow:visible}
@@ -736,6 +808,7 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
   </nav>
 </div>
 <aside id="k2side" aria-label="問題（保存したPDF）"></aside>
+<div id="prt"></div>
 <section class="panel" id="sess" aria-label="演習" hidden></section>
 <section class="panel" id="msheet" aria-label="過去問の採点" hidden></section>
 <section class="panel" id="mock" aria-label="模擬試験" hidden></section>
@@ -746,7 +819,7 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 <script>
 (function(){
 'use strict';
-var APP_VER='v86';   // sw.js の VER と同じ値にする
+var APP_VER='v87';   // sw.js の VER と同じ値にする
 var STORE='shindan1';
 
 /* ---------- 定数 ---------- */
@@ -2378,9 +2451,10 @@ function renderJ4Q(p,idx,total){
           sc:{観点:1}（自己採点のチェック）, ai:{設問:AI採点}, lid:記録（ST2.log）のid, at:書いた時刻}
    欄のキー：事例Ⅰ〜Ⅲは「大問-その大問の中の欄の番号」（例 '4-1'）。解答例のない事例でも同じキーで書け、あとで解答例が載っても答えが残る。事例Ⅳは欄の k */
 var K2J={1:'事例Ⅰ',2:'事例Ⅱ',3:'事例Ⅲ',4:'事例Ⅳ'},K2JN={1:'組織・人事',2:'マーケティング・流通',3:'生産・技術',4:'財務・会計'},K2MIN=80;
-function loadK2(){
+function loadK2(){   // 過去問の一覧（k2.json）と模試の一覧（m2.json。なくても過去問は出す）。by には両方を入れる（id で引く）
   if(DATA2.k2)return Promise.resolve();
-  return fetch('data/k2.json').then(function(r){return r.json();}).then(function(j){var by={};(j.cases||[]).forEach(function(c){by[c.id]=c;});DATA2.k2={cases:j.cases||[],by:by};});
+  var mk=fetch('data/m2.json').then(function(r){return r.ok?r.json():{cases:[]};}).catch(function(){return {cases:[]};});
+  return Promise.all([fetch('data/k2.json').then(function(r){return r.json();}),mk]).then(function(a){var j=a[0],M=a[1].cases||[],by={};(j.cases||[]).forEach(function(c){by[c.id]=c;});M.forEach(function(c){by[c.id]=c;});DATA2.k2={cases:j.cases||[],by:by,mock:M};});
 }
 function loadK2C(id){
   DATA2.k2c=DATA2.k2c||{};
@@ -2464,7 +2538,8 @@ function viewK2(){
   if(m)return k2Case(m);
   var h='<section class="sec"><div class="sec-h"><span>過去問（令和元〜6年度）</span></div><div class="sheet">'
     +'<p class="lead">協会の問題PDFで与件と設問を読み、80分を計って、解答欄（字数のマス目）に書きます。解き終えたら、解答例・解説・採点の観点で見直します。</p>'
-    +'<p class="fine">解答例と採点の観点はこのアプリが作ったものです（協会は模範解答も採点基準も公表していません）。解答例ができた事例から順に載せます。令和7・8年度は、仕上げに初見で解くために残しています。</p></div></section>';
+    +'<p class="fine">解答例と採点の観点はこのアプリが作ったものです（協会は模範解答も採点基準も公表していません）。解答例ができた事例から順に載せます。令和7・8年度は、仕上げに初見で解くために残しています。</p>'
+    +(d.mock&&d.mock.length?'<button class="linkbtn" type="button" data-act="k2-m2jump">模試（第1〜3回）は、この一覧の下にあります</button>':'')+'</div></section>';
   h+='<section class="sec"><div class="sec-h"><span>年度と事例を選ぶ</span></div><div class="k2-years">';
   for(var y=6;y>=1;y--){
     h+='<div class="k2-yr"><h3>令和'+(y===1?'元':y)+'年度（'+(2018+y)+'）</h3><div class="k2-cards">';
@@ -2476,24 +2551,26 @@ function viewK2(){
     });
     h+='</div></div>';
   }
-  return h+'</div></section>';
+  return h+'</div></section>'+m2List(d);
 }
 function k2Case(m){
-  var c=DATA2.k2c&&DATA2.k2c[m.id],r=k2Rec(m.id),U=k2Units(m,c),rev=!!r.done,yn='令和'+(m.y===1?'元':m.y)+'年度';
+  var c=DATA2.k2c&&DATA2.k2c[m.id],r=k2Rec(m.id),U=k2Units(m,c),rev=!!r.done,mk=k2IsM(m),yn=k2Nm(m);
   var h='<section class="sec"><div class="sec-h"><span>'+yn+' '+K2J[m.j]+'</span></div>'
-    +'<button class="linkbtn back" type="button" data-act="k2-back">← 過去問の一覧に戻る</button>'
+    +'<button class="linkbtn back" type="button" data-act="k2-back">← '+(mk?'模試':'過去問')+'の一覧に戻る</button>'
     +'<div class="sheet k2-head"><p class="lead">'+esc(c?c.theme:K2JN[m.j])+'</p>'
-    +'<div class="k2-links"><a class="btn ghost small" href="'+esc(m.pdf)+'" target="_blank" rel="noopener">問題（協会のPDF）</a>'
-    +(rev?'<a class="btn ghost small" href="'+esc(m.shushi)+'" target="_blank" rel="noopener">出題の趣旨（協会のPDF）</a>':'')+'</div>'
-    +(c?'':'<p class="fine">この事例の解答例・解説は準備中です。解いた答えは残るので、載ったら見直せます。</p>')
-    +'<p class="fine k2-wide-hint">パソコンの広い画面では、保存した問題PDFを左に並べて表示できます。</p></div></section>';
+    +(mk?'':'<div class="k2-links"><a class="btn ghost small" href="'+esc(m.pdf)+'" target="_blank" rel="noopener">問題（協会のPDF）</a>'
+    +(rev?'<a class="btn ghost small" href="'+esc(m.shushi)+'" target="_blank" rel="noopener">出題の趣旨（協会のPDF）</a>':'')+'</div>')
+    +k2PrtBar(m,c)
+    +(c?'':mk?'<p class="fine">与件と設問を読み込んでいます…</p>':'<p class="fine">この事例の解答例・解説は準備中です。解いた答えは残るので、載ったら見直せます。</p>')
+    +(mk?'':'<p class="fine k2-wide-hint">パソコンの広い画面では、保存した問題PDFを左に並べて表示できます。</p>')+'</div></section>';
   if(!rev){
     var run=!!r.t.s,ms=k2Ms(r);
     h+='<div class="k2-timer"><span class="k2-clock'+(ms>K2MIN*60000?' over':ms>(K2MIN-10)*60000?' warn':'')+'" id="k2clock">'+k2Clock(r)+'</span>'
       +'<span class="fine">'+(run?'計っています':ms?'止めています':'80分')+'</span>'
       +'<button class="btn small'+(run?'':' primary')+'" type="button" data-act="'+(run?'k2-pause':'k2-start')+'">'+(run?'一時停止':ms?'再開':'開始')+'</button></div>';
+    if(mk&&c)h+=m2ProbSec(m,c,true);   // 模試：与件と設問（スマホは解答欄の上。広い画面は左の欄）
     U.forEach(function(u){
-      h+='<section class="sec"><div class="ex-qbox"><h4>'+esc(u.h)+'（配点'+u.pts+'点）</h4>'+(u.q?'<p>'+esc(u.q.ask)+'</p>':'<p class="fine">設問は問題PDFで読む。</p>');
+      h+='<section class="sec"><div class="ex-qbox"><h4>'+esc(u.h)+'（配点'+u.pts+'点）</h4>'+(u.q?k2Ask(m,u.q):'<p class="fine">設問は問題PDFで読む。</p>');
       if(m.j<=3)u.f.forEach(function(f){h+=k2TextField(m.id,u.k,f.key,f.label,f.limit,r.a[f.key]||'',false);});
       else h+=k2Parts4(m,u,r,null);
       var memo=r.m[u.k]||'';
@@ -2535,6 +2612,7 @@ function k2Review(m,c,r,U){
   h+=UI.k2Confirm?'<div class="k2-confirm"><p class="fine">今の答えと点は記録に残し、白紙から80分で解き直します。</p><div class="d4-nav"><button class="btn primary small" type="button" data-act="k2-new-yes">白紙にする</button><button class="btn ghost small" type="button" data-act="k2-new-no">やめる</button></div></div>'
     :'<div class="d4-nav"><button class="btn ghost small" type="button" data-act="k2-redo">答えを直す</button><button class="btn ghost small" type="button" data-act="k2-new">もう一度、白紙から解く</button></div>';
   h+='</div></section>';
+  if(c&&k2IsM(m))h+=m2ProbSec(m,c,false);
   if(c){
     // 与件の流れと設問の対応（basis から描く）
     var mx='<div class="d4-tw"><table class="d4-tbl k2-mx"><caption>与件の流れと設問の対応（●＝根拠に使う所）</caption><thead><tr><th scope="col">与件の流れ</th>'+U.map(function(u){return '<th scope="col">'+esc(u.col)+'</th>';}).join('')+'</tr></thead><tbody>';
@@ -2545,7 +2623,7 @@ function k2Review(m,c,r,U){
   }
   U.forEach(function(u){
     var q=u.q,sc=c?k2Self(m,u,r):null,g=r.ai[u.k];
-    h+='<section class="sec" id="k2u-'+esc(u.k)+'"><div class="ex-qbox"><h4>'+esc(u.h)+'（配点'+u.pts+'点）'+(sc!=null?' <span class="k2-us">自己採点 '+sc+'点'+(g?' ・ AI '+g.score+'点':'')+'</span>':'')+'</h4>'+(q?'<p>'+esc(q.ask)+'</p>':'');
+    h+='<section class="sec" id="k2u-'+esc(u.k)+'"><div class="ex-qbox"><h4>'+esc(u.h)+'（配点'+u.pts+'点）'+(sc!=null?' <span class="k2-us">自己採点 '+sc+'点'+(g?' ・ AI '+g.score+'点':'')+'</span>':'')+'</h4>'+(q?k2Ask(m,q):'');
     if(m.j<=3){
       u.f.forEach(function(f){h+=k2TextField(m.id,u.k,f.key,'あなたの答え：'+f.label,f.limit,r.a[f.key]||'',true);});
       if(q){
@@ -2563,7 +2641,7 @@ function k2Review(m,c,r,U){
     }
     if(q){
       h+='<div class="k2-why"><b class="k2-sub">根拠（与件の流れ）</b><ul class="k2-ul">'+q.basis.map(function(b){return '<li>'+b[0]+'. '+esc((c.gist[b[0]-1]||''))+'：'+esc(b[1])+'</li>';}).join('')+'</ul>'
-        +'<b class="k2-sub">出題の趣旨（要約）</b><p class="k2-p">'+esc(q.shushi)+'</p>'
+        +'<b class="k2-sub">'+(k2IsM(m)?'出題の意図':'出題の趣旨（要約）')+'</b><p class="k2-p">'+esc(k2IsM(m)?q.aim:q.shushi)+'</p>'
         +'<b class="k2-sub">解説</b><div class="tx-sec k2-e">'+renderJ2(q.e)+'</div></div>';
     }
     var memo=r.m[u.k];if(memo)h+='<div class="k2-why"><b class="k2-sub">自分のメモ</b><p class="k2-p">'+esc(memo)+'</p></div>';
@@ -2576,10 +2654,12 @@ function k2AiPrompt(m,c,u,r){
   var q=u.q,L=[];
   L.push('あなたは中小企業診断士の第2次試験（筆記）の採点者です。協会は採点基準を公表していないので、下の「採点の観点」を基準に、受験者の解答を観点ごとに採点してください。');
   L.push('');
-  L.push('【事例】令和'+(m.y===1?'元':m.y)+'年度 '+K2J[m.j]+'（'+c.theme+'）');
+  var mk=k2IsM(m);
+  L.push('【事例】'+(mk?k2Nm(m)+' '+K2J[m.j]+'（'+c.theme+'。このアプリが作った新しい事例）':'令和'+(m.y===1?'元':m.y)+'年度 '+K2J[m.j]+'（'+c.theme+'）'));
+  if(mk){L.push('【与件文】（先頭の数字は段落の番号）');m2YkText(c).forEach(function(x){L.push(x);});}
   L.push('【与件の流れ（要約）】'+c.gist.map(function(g,i){return (i+1)+'. '+g;}).join(' / '));
-  L.push('【設問】'+u.h+'（配点'+u.pts+'点）：'+q.ask);
-  L.push('【出題の趣旨（要約）】'+q.shushi);
+  L.push(mk?'【設問文】'+u.h+'（配点'+u.pts+'点）：'+m2Lines(q.qtext).join(' '):'【設問】'+u.h+'（配点'+u.pts+'点）：'+q.ask);
+  L.push(mk?'【出題の意図】'+q.aim:'【出題の趣旨（要約）】'+q.shushi);
   L.push('【与件の根拠】'+q.basis.map(function(b){return b[0]+'. '+(c.gist[b[0]-1]||'')+'：'+b[1];}).join(' / '));
   L.push('【解答例】');
   q.fields.forEach(function(f){L.push('・'+f.label+'（'+f.limit+'字以内）：'+q.model[f.k]);});
@@ -2616,10 +2696,19 @@ function k2PdfShow(id,o){if(UI.k2Pdf&&UI.k2Pdf.url)URL.revokeObjectURL(UI.k2Pdf.
 function k2Side(force){
   var on=UI.stage==='s2'&&UI.tab2==='jkako'&&!!UI.k2Id,side=$('#k2side');
   document.body.classList.toggle('k2w',on);
+  if(!on)m2PrtOff();   // 事例を離れたら、印刷の中身を消す
   if(!side)return;
   if(!on){if(side.dataset.id){side.innerHTML='';side.dataset.id='';}return;}
   var wide=!window.matchMedia||window.matchMedia('(min-width:1100px)').matches;   // 狭い画面では左の欄は出ないので、PDF も開かない
   var m=DATA2.k2&&DATA2.k2.by[UI.k2Id],p=UI.k2Pdf&&UI.k2Pdf.id===UI.k2Id?UI.k2Pdf:null,key=UI.k2Id+'|'+(p&&p.url||'')+'|'+wide;
+  if(m&&k2IsM(m)){   // 模試：問題PDFはないので、与件と設問を左に出す
+    var mc=DATA2.k2c&&DATA2.k2c[m.id];key=m.id+'|m2|'+(mc?1:0)+'|'+wide;
+    if(!force&&side.dataset.id===key)return;
+    side.dataset.id=key;side.setAttribute('aria-label','問題（与件と設問）');
+    side.innerHTML=wide&&mc?'<div class="m2-side"><p class="m2-side-h">'+esc(k2Nm(m)+' '+K2J[m.j]+'の問題')+'</p>'+m2Prob(mc)+'</div>':'';
+    return;
+  }
+  side.setAttribute('aria-label','問題（保存したPDF）');
   if(!m||(!force&&side.dataset.id===key))return;
   if(!wide){side.innerHTML='';side.dataset.id=key;return;}
   side.dataset.id=key;
@@ -2632,10 +2721,142 @@ function k2Open(id){
   UI.k2Id=id;UI.k2Grading={};$('#main').scrollTop=0;
   var need=[loadJText()];if(m.has)need.push(loadK2C(id));if(m.j>3)need.push(loadJ4());
   Promise.all(need).catch(function(){toast('解答例を読み込めませんでした。つながる所で開き直してください');}).then(function(){render();});
-  if(!UI.k2Pdf||UI.k2Pdf.id!==id){if(UI.k2Pdf&&UI.k2Pdf.url)URL.revokeObjectURL(UI.k2Pdf.url);UI.k2Pdf={id:id};k2PdfGet(id).then(function(o){if(UI.k2Id===id&&o)k2PdfShow(id,o);});}
+  if(k2IsM(m)){UI.openG=UI.openG||{};UI.openG['m2p:'+id]=1;}   // 模試：解く画面では、問題（与件と設問）を開いて出す
+  else if(!UI.k2Pdf||UI.k2Pdf.id!==id){if(UI.k2Pdf&&UI.k2Pdf.url)URL.revokeObjectURL(UI.k2Pdf.url);UI.k2Pdf={id:id};k2PdfGet(id).then(function(o){if(UI.k2Id===id&&o)k2PdfShow(id,o);});}
   render();
 }
 window.addEventListener('resize',function(){if(UI.k2Id)k2Side();});
+
+/* ---------- 2次の模試（第1〜3回 × 事例Ⅰ〜Ⅳ） ----------
+   このアプリが作った新しい事例（一覧は data/m2.json、中身は data/m2-<回>-<事例>.json）。問題PDFがないので、与件（段落の番号つき）と設問文をアプリの中に出す。
+   解き方・見直し・自己採点・AI採点・記録は過去問と同じ（ST2.k2[id]・ST2.log の k:'k2'。id が m2- で始まるものが模試）。
+   印刷（A4 縦）：模試は ①問題（与件と設問）と ②解答用紙、過去問は ②解答用紙だけ。#prt に描いて window.print()（画面の飾りは @media print で消す） */
+function k2IsM(m){return !!m&&/^m2-/.test(m.id||'');}
+function k2Nm(m){return k2IsM(m)?'模試 第'+m.r+'回':n2Yr(m.y);}
+function k2All(){return DATA2.k2?DATA2.k2.cases.concat(DATA2.k2.mock||[]):[];}
+function m2Lines(t){return String(t||'').split('\n').map(function(x){return x.trim();}).filter(Boolean);}
+function m2IsFig(p){return /^<svg[\s>]/.test(String(p||''));}   // 図表の段落（ビルドで [[図:名前]] を SVG にしたもの）
+function m2SubH(x){return /^（設問\d+）$/.test(x);}
+/* 一覧：第1〜3回 × 事例Ⅰ〜Ⅳ。中身のない枠は「準備中」（押せない） */
+function m2List(d){
+  var L=d.mock||[];if(!L.length)return '';
+  var R=Math.max.apply(null,L.map(function(c){return c.r;})),h='<section class="sec" id="m2list"><div class="sec-h"><span>模試（第1〜'+R+'回）</span></div><div class="sheet">'
+    +'<p class="lead">本試験と同じ形の、新しい事例です。</p>'
+    +'<p class="fine">過去問を解き終えたあとの力を測ります。与件と設問はこの画面に出し、A4 で印刷もできます。80分で解き、解答例・採点の観点・解説で見直します。事例と解答例はこのアプリが作ったもので、できた事例から順に載せます。</p></div><div class="k2-years">';
+  for(var r=1;r<=R;r++){
+    h+='<div class="k2-yr"><h3>第'+r+'回</h3><div class="k2-cards">';
+    L.filter(function(c){return c.r===r;}).forEach(function(c){
+      var off=!c.has,st=k2Status(c,ST2.k2[c.id]);
+      h+='<button class="m2-card'+(off?' off':'')+'" type="button" data-act="k2-open" data-id="'+esc(c.id)+'"'+(off?' disabled':'')+'><b>'+K2J[c.j]+'</b>'
+        +'<span class="k2-th">'+esc(off?'準備中':c.theme)+'</span>'+(off?'':'<span class="k2-st '+st.c+'">'+esc(st.t)+'</span>')+'</button>';
+    });
+    h+='</div></div>';
+  }
+  return h+'</div></section>';
+}
+/* 与件：文の段落に番号を振る（図表には振らない。本試験の与件に番号はない） */
+function m2Yoken(c){
+  var n=0;
+  return '<div class="m2-yk">'+(c.yoken||[]).map(function(p){
+    if(m2IsFig(p))return '<figure class="m2-fig">'+p+'</figure>';
+    n++;return '<p class="m2-pa"><span class="m2-pn">'+n+'</span>'+esc(p)+'</p>';
+  }).join('')+'</div>';
+}
+/* AI採点に渡す与件（番号つき。図表は中の文字だけ） */
+function m2YkText(c){
+  var n=0;
+  return (c.yoken||[]).map(function(p){
+    if(!m2IsFig(p)){n++;return n+'. '+p;}
+    return '［図表］'+p.replace(/<title>[\s\S]*?<\/title>/g,'').replace(/<\/text>/g,' ／ ').replace(/<[^>]+>/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&').replace(/\s+/g,' ').replace(/(\s*／\s*)+/g,' ／ ').replace(/[\s／]+$/,'').replace(/^[\s／]+/,'');
+  });
+}
+/* 設問：大問ごとに「第N問（配点P点）」。設問1・設問2のある大問は、共通の前置きを一度だけ出す（本試験の冊子と同じ並び） */
+function m2Dai(qs){
+  var D=[],by={};
+  (qs||[]).forEach(function(q){var d=by[q.dai];if(!d){d=by[q.dai]={no:q.dai,pts:0,qs:[]};D.push(d);}d.pts+=q.pts||0;d.qs.push(q);});
+  return D;
+}
+function m2Qtext(c){
+  return m2Dai(c.qs).map(function(d){
+    var L=d.qs.map(function(q){return m2Lines(q.qtext);}),i=0,pre=[];
+    if(L.length>1){while(L.every(function(x){return i<x.length&&x[i]===L[0][i]&&!m2SubH(x[i]);}))i++;pre=L[0].slice(0,i);L=L.map(function(x){return x.slice(i);});}
+    return '<div class="m2-q"><h4>第'+d.no+'問（配点'+d.pts+'点）</h4>'+pre.concat.apply(pre,L).map(function(x){return '<p'+(m2SubH(x)?' class="m2-sq"':'')+'>'+esc(x)+'</p>';}).join('')+'</div>';
+  }).join('');
+}
+function m2Prob(c){return '<h3 class="m2-h">与件文</h3>'+m2Yoken(c)+'<h3 class="m2-h">設問</h3>'+m2Qtext(c);}
+/* 解く画面（開いて出す）と見直し（閉じて出す）の「問題」。広い画面では左の欄に出すので、ここは CSS で隠す */
+function m2ProbSec(m,c,solve){
+  var g=(solve?'m2p:':'m2r:')+m.id,op=UI.openG&&UI.openG[g];
+  return '<section class="sec m2-prob"><details class="m2-det" data-g="'+esc(g)+'"'+(op?' open':'')+'><summary>'+(solve?'問題（与件と設問）':'問題（与件と設問）を見る')+'</summary>'
+    +'<div class="m2-pb">'+m2Prob(c)+'<p class="fine">段落の左の数字は、このアプリが振った段落の番号です（本試験の与件にはありません）。</p></div></details></section>';
+}
+/* 解答欄の上の設問：模試は設問文の全文、過去問は要点（設問文は問題PDF） */
+function k2Ask(m,q){return k2IsM(m)&&q.qtext?'<div class="m2-qt">'+m2Lines(q.qtext).map(function(x){return '<p'+(m2SubH(x)?' class="m2-sq"':'')+'>'+esc(x)+'</p>';}).join('')+'</div>':'<p>'+esc(q.ask)+'</p>';}
+/* 印刷の操作（事例の見出しの中） */
+function k2PrtBar(m,c){
+  if(!k2Units(m,c).length)return '';
+  var q=k2IsM(m)&&!!c;
+  return '<div class="k2-prt"><span class="fine">印刷（A4 縦）'+(q?'':'：解答用紙（問題は協会のPDFを印刷）')+'</span>'
+    +(q?'<button class="btn ghost small" type="button" data-act="k2-print" data-w="q">問題</button>':'')
+    +'<button class="btn ghost small" type="button" data-act="k2-print" data-w="a">解答用紙</button>'
+    +(q?'<button class="btn ghost small" type="button" data-act="k2-print" data-w="qa">問題と解答用紙</button>':'')+'</div>';
+}
+function m2PrtOff(){var p=document.getElementById('prt');if(p&&p.firstChild)p.innerHTML='';document.body.classList.remove('prt-on');}
+function k2Print(w){
+  var m=DATA2.k2&&DATA2.k2.by[UI.k2Id],p=document.getElementById('prt');if(!m||!p)return;
+  var c=DATA2.k2c&&DATA2.k2c[m.id],h='';
+  if(w.indexOf('q')>=0&&k2IsM(m)&&c)h+=m2PrtQ(m,c);
+  if(w.indexOf('a')>=0)h+=k2PrtA(m,c);
+  if(!h)return;
+  p.innerHTML=h;document.body.classList.add('prt-on');
+  try{window.print();}catch(e){toast('印刷を開けませんでした');}
+}
+/* ①問題：本試験の冊子のように、与件のあとに改ページして設問 */
+function m2PrtQ(m,c){
+  return '<article class="pr-doc pr-q"><header class="pr-hd"><p class="pr-k">中小企業診断士 第2次試験 模試（第'+m.r+'回）</p><h1>'+K2J[m.j]+'<span>'+K2JN[m.j]+'</span></h1>'
+    +'<p class="pr-s">解答時間 80分。このアプリが作った事例で、本試験の問題ではありません。段落の左の数字は、見直しのための段落の番号です。</p></header>'
+    +'<div class="pr-yk">'+m2Yoken(c)+'</div><div class="pr-qs"><h2>設問</h2>'+m2Qtext(c)+'</div></article>';
+}
+/* ②解答用紙：設問ごとに、字数の分のマス目（1行20マス。右の数字はその行までの字数） */
+function k2PrtGrid(lim){
+  var h='<div class="pr-g" role="img" aria-label="'+lim+'字のマス目">';
+  for(var r=0;r*20<lim;r++){var n=Math.min(20,lim-r*20);h+='<div class="pr-gr">'+new Array(n+1).join('<i></i>')+'<b>'+(r*20+n)+'</b></div>';}
+  return h+'</div>';
+}
+function k2PrtA(m,c){
+  var D=m2Dai(k2Units(m,c));
+  var h='<article class="pr-doc pr-a"><header class="pr-ah"><div><p class="pr-k">解答用紙</p><h1>'+esc(k2Nm(m))+' '+K2J[m.j]+'<span>'+K2JN[m.j]+'</span></h1></div>'
+    +'<div class="pr-nm"><span>名前</span><i></i><span>日付</span><i></i></div></header>'
+    +'<p class="pr-s">1マスに1字（句読点も1字）。解答時間 80分。</p>';
+  D.forEach(function(d){
+    h+='<section class="pr-dai"><h2>第'+d.no+'問<span>（配点'+d.pts+'点）</span></h2>';
+    d.qs.forEach(function(u){
+      var sub=d.qs.length>1?String(u.h||'').replace(/^第\d+問/,''):'';
+      if(m.j<=3)u.f.forEach(function(f,i){
+        h+='<div class="pr-f"><p class="pr-fh">'+(sub&&!i?'<b>'+esc(sub)+'</b>':'')+(u.f.length>1?'<span>'+esc(f.label)+'</span>':'')+'<em>'+f.limit+'字</em></p>'+k2PrtGrid(f.limit)+'</div>';
+      });
+      else h+=k2PrtA4(u,sub);
+    });
+    h+='</section>';
+  });
+  return h+'</article>';
+}
+/* 事例Ⅳ：設問（parts）ごとに、数値・指標は記入の枠、選ぶ欄は選択肢、記述はマス目、計算過程は広い枠 */
+function k2PrtA4(u,sub){
+  var h=sub?'<p class="pr-sub">'+esc(sub)+'</p>':'';
+  ((u.q&&u.q.parts)||[]).forEach(function(pt){
+    h+='<div class="pr-f">'+(pt.h?'<p class="pr-fh"><b>'+esc(pt.h)+'</b></p>':'');
+    pt.fields.forEach(function(f){
+      if(f.type==='text')h+='<p class="pr-fh"><span>'+esc(f.label||'')+'</span><em>'+f.limit+'字</em></p>'+k2PrtGrid(f.limit);
+      else if(f.type==='proc')h+='<p class="pr-fh"><span>'+esc(f.label||'計算過程')+'</span></p><div class="pr-box"></div>';
+      else if(f.type==='choice')h+='<p class="pr-num"><span>'+esc(f.label||'')+'</span><span class="pr-ch">'+(f.opts||[]).map(esc).join(' ・ ')+'</span></p>';
+      else if(f.type==='ind')h+='<p class="pr-num"><span>'+esc(f.label||'')+'</span><span class="pr-l">名称</span><i class="w"></i><span class="pr-l">値</span><i></i></p>';
+      else h+='<p class="pr-num"><span>'+esc(f.label||'')+'</span><i></i>'+(f.unit?'<span>'+esc(f.unit)+'</span>':'')+'</p>';
+    });
+    h+='</div>';
+  });
+  return h;
+}
 
 function draftOf(st){return {wdMin:String(st.wdMin),weMin:String(st.weMin),newPerDay:String(st.newPerDay),exam1:st.exam1,exam2:st.exam2};}
 function setBind(path,val){var p=path.split('.');if(p[0]==='setDraft'&&!UI.setDraft)UI.setDraft=draftOf(ST.settings);var o=UI[p[0]];if(o)o[p[1]]=val;}
@@ -2678,7 +2899,7 @@ function n2Load(){   // 過去問の一覧・ドリル・演習をまとめて�
 }
 function n2Ready(){return !!(DATA2.k2&&DATA2.j4&&DATA2.ex);}
 function n2Yr(y){return '令和'+(y===1?'元':y)+'年度';}
-function n2Case(id){var m=DATA2.k2&&DATA2.k2.by[id];if(m)return m;var x=/^k2-r(\d+)-(\d)$/.exec(id||'');return x?{id:id,y:+x[1],j:+x[2]}:null;}
+function n2Case(id){var m=DATA2.k2&&DATA2.k2.by[id];if(m)return m;var x2=/^m2-(\d+)-(\d)$/.exec(id||'');if(x2)return {id:id,r:+x2[1],j:+x2[2]};var x=/^k2-r(\d+)-(\d)$/.exec(id||'');return x?{id:id,y:+x[1],j:+x[2]}:null;}
 // 自己採点を済ませたか：観点のチェックが1つでもあるか。事例Ⅳは数値の欄を自動で採点するので、点があれば済みとみる。
 // 解き直す前の回（いまの記録ではない回）はチェックが残らないので、0点より上なら済みとみる
 function n2SelfDone(m,L,r,cur){if(L.self==null)return false;if(m.j===4)return true;return cur?Object.keys(r.sc||{}).length>0:L.self>0;}
@@ -2689,16 +2910,16 @@ function n2Tries(){
     var m=n2Case(L.p);if(!m)return;
     var r=ST2.k2[L.p],cur=!!(r&&r.lid===lid),sd=n2SelfDone(m,L,r,cur),v=null,src='';
     if(L.ai!=null){v=L.ai;src='ai';}else if(sd){v=L.self;src='self';}
-    A.push({lid:lid,id:L.p,y:m.y,j:m.j,at:L.at||0,sec:L.sec||0,self:L.self,ai:L.ai,sd:sd,cur:cur,v:v,src:src});
+    A.push({lid:lid,id:L.p,y:m.y,r:m.r,mk:k2IsM(m),j:m.j,at:L.at||0,sec:L.sec||0,self:L.self,ai:L.ai,sd:sd,cur:cur,v:v,src:src});
   });
   return A.sort(function(a,b){return a.at-b.at;});
 }
-function n2Off(m){return m.j>3&&!m.has;}   // 事例Ⅳで解答例のない年度は、過去問の一覧でも押せない
+function n2Off(m){return k2IsM(m)?!m.has:m.j>3&&!m.has;}   // 模試は中身のない枠   // 事例Ⅳで解答例のない年度は、過去問の一覧でも押せない
 // 次に解く過去問の案：事例ごとに、まだ解いていない事例を古い年度から（解答例のある事例を先に。解答例がないと採点できないため）。
 // 並びは、解いた回の少ない事例から（同じなら事例Ⅰから）。解答中の事例は「続ける」に出すので、案には入れない
 function n2Next(T){
   var cnt={},seen={};
-  T.forEach(function(t){cnt[t.j]=(cnt[t.j]||0)+1;seen[t.id]=1;});
+  T.forEach(function(t){if(t.mk)return;cnt[t.j]=(cnt[t.j]||0)+1;seen[t.id]=1;});   // 模試の回は数えない（過去問の進み具合）
   return [1,2,3,4].map(function(j){
     var C=DATA2.k2.cases.filter(function(m){return m.j===j&&!n2Off(m);});
     function solved(m){var r=ST2.k2[m.id];return !!(seen[m.id]||(r&&r.done));}
@@ -2708,7 +2929,7 @@ function n2Next(T){
 }
 // 採点がまだの過去問（いまの回）：解き終えて解答例があり、観点のチェックが1つもなく、AI採点も終わっていない
 function n2Ungraded(){
-  return DATA2.k2.cases.filter(function(m){
+  return k2All().filter(function(m){   // 過去問と模試
     var r=ST2.k2[m.id];if(!r||!r.done||!m.has)return false;
     var L=r.lid&&ST2.log[r.lid];if(!L||L.ai!=null)return false;
     return !Object.keys(r.sc||{}).length;
@@ -2745,11 +2966,11 @@ function n2DrillCats(){
 function viewJToday(){
   if(!n2Ready())return '';
   var T=n2Tries(),NX=n2Next(T),dr=n2Drill(),R=[];
-  var run=DATA2.k2.cases.filter(function(m){return !n2Off(m)&&k2Status(m,ST2.k2[m.id]).c==='run';}).sort(function(a,b){return (ST2.k2[b.id].at||0)-(ST2.k2[a.id].at||0);});
+  var run=k2All().filter(function(m){return !n2Off(m)&&k2Status(m,ST2.k2[m.id]).c==='run';}).sort(function(a,b){return (ST2.k2[b.id].at||0)-(ST2.k2[a.id].at||0);});
   run.forEach(function(m){var r=ST2.k2[m.id],pc=Math.min(100,k2Ms(r)/(K2MIN*600));
-    R.push({t:n2Yr(m.y)+' '+K2J[m.j]+'を続ける',s:'解答中 ・ <span data-n2clk="'+esc(m.id)+'">残り '+k2Clock(r)+'</span>'+(r.t.s?'（計っています）':'（止めています）')+'<span class="n2-time" aria-hidden="true"><i style="width:'+pc.toFixed(1)+'%"></i></span>',b:'続ける',a:'n2-k2',id:m.id});});
+    R.push({t:k2Nm(m)+' '+K2J[m.j]+'を続ける',s:'解答中 ・ <span data-n2clk="'+esc(m.id)+'">残り '+k2Clock(r)+'</span>'+(r.t.s?'（計っています）':'（止めています）')+'<span class="n2-time" aria-hidden="true"><i style="width:'+pc.toFixed(1)+'%"></i></span>',b:'続ける',a:'n2-k2',id:m.id});});
   n2Ungraded().forEach(function(m){var r=ST2.k2[m.id],part=Object.keys(r.ai||{}).length;
-    R.push({t:n2Yr(m.y)+' '+K2J[m.j]+'の採点',s:esc(md(new Date(r.done)))+'に解き終えた ・ '+(m.j>3?'記述の観点のチェックがまだ':part?'AI採点の途中':'自己採点もAI採点もまだ'),b:'採点する',a:'n2-k2',id:m.id});});
+    R.push({t:k2Nm(m)+' '+K2J[m.j]+'の採点',s:esc(md(new Date(r.done)))+'に解き終えた ・ '+(m.j>3?'記述の観点のチェックがまだ':part?'AI採点の途中':'自己採点もAI採点もまだ'),b:'採点する',a:'n2-k2',id:m.id});});
   n2ExUngraded().forEach(function(o){
     R.push({t:'演習「'+o.c.title.replace(/（[^）]*）$/,'')+'」の採点',s:'答えを書いた '+o.n+'問 ・ AI採点がまだ'+(AI_KEY?'':'（APIキーを演習の画面で設定すると使えます）'),b:'開く',a:'n2-ex',id:o.c.id});});
   var top=NX.filter(function(x){return x.m;})[0],same=NX.every(function(x){return x.n===NX[0].n;});
@@ -2798,7 +3019,7 @@ function viewJRec(){
 function n2JudgeSec(G){
   var S=[1,2,3,4].map(function(j){
     var L=G.filter(function(t){return t.j===j;}),r=L.slice(-3);
-    return {j:j,n:L.length,k:r.length,avg:r.length?Math.round(r.reduce(function(s,t){return s+t.v;},0)/r.length):null};
+    return {j:j,n:L.length,k:r.length,km:r.filter(function(t){return t.mk;}).length,avg:r.length?Math.round(r.reduce(function(s,t){return s+t.v;},0)/r.length):null};
   });
   var few=S.filter(function(s){return s.n<N2_MIN;}),sum=S.reduce(function(a,s){return a+(s.avg||0);},0),low=S.filter(function(s){return s.avg!=null&&s.avg<N2_CUT;}),vd;
   if(few.length)vd={c:'mute',t:'判定は控えています',s:'各事例'+N2_MIN+'回以上の採点がそろうと判定します（あと '+few.map(function(s){return K2J[s.j]+' '+(N2_MIN-s.n)+'回';}).join('・')+'）'};
@@ -2811,11 +3032,11 @@ function n2JudgeSec(G){
     +'<div class="d4-tw"><table class="d4-tbl n2-jtb"><thead><tr><th scope="col">事例</th><th scope="col">直近3回の平均</th><th scope="col">状態</th></tr></thead><tbody>'
     +S.map(function(s){
       var pill=s.n===0?'<span class="pill mute">未採点</span>':s.n<N2_MIN?'<span class="pill mute">あと'+(N2_MIN-s.n)+'回</span>':s.avg>=60?'<span class="pill good">60点以上</span>':s.avg>=N2_CUT?'<span class="pill warn">40〜59点</span>':'<span class="pill bad">40点未満</span>';
-      return '<tr><th scope="row">'+K2J[s.j]+'<small>'+(s.n?'採点 '+s.n+'回':'記録なし')+'</small></th><td>'+(s.avg==null?'<span class="gt-mu">—</span>'
+      return '<tr><th scope="row">'+K2J[s.j]+'<small>'+(s.n?'採点 '+s.n+'回':'記録なし')+'</small>'+(s.km?'<small>平均に模試 '+s.km+'回</small>':'')+'</th><td>'+(s.avg==null?'<span class="gt-mu">—</span>'
         :'<span class="n2-avg"><span class="n2-ab" aria-hidden="true"><i style="width:'+s.avg+'%"></i><s class="l40"></s><s class="l60"></s></span><b>'+s.avg+'</b>点</span>')+'</td><td>'+pill+'</td></tr>';
     }).join('')
     +'</tbody><tfoot><tr><th scope="row">合計</th><td>'+(S.every(function(s){return s.avg!=null;})?'<b>'+sum+'</b> / 400点':'<span class="gt-mu">4事例がそろうと出します</span>')+'</td><td><span class="n2-goal">目安 240点</span></td></tr></tfoot></table></div>'
-    +'<p class="fine">自己採点・AI採点はおよその点です（協会は採点基準を公表していません）。平均は、AI採点があればAI、なければ自己採点の点で出しています。</p>'
+    +'<p class="fine">自己採点・AI採点はおよその点です（協会は採点基準を公表していません）。平均は、AI採点があればAI、なければ自己採点の点で出しています。'+(G.some(function(t){return t.mk;})?'模試の回も入れています。':'')+'</p>'
     +'</div></section>';
   return h;
 }
@@ -2824,7 +3045,7 @@ function n2TrendSec(G){
   if(!G.length)return h+'<p class="fine">過去問を解いて採点すると、事例ごとの得点の推移をここに出します（採点がまだの回は「次の一手」に出ます）。</p></section>';
   function lg(c,line){return '<svg class="n2-lg" viewBox="0 0 16 10" aria-hidden="true">'+(line?'<line x1="0" x2="16" y1="5" y2="5" class="'+c+'"/>':'<circle cx="8" cy="5" r="4" class="'+c+'"/>')+'</svg>';}
   return h+'<div class="n2-tg">'+[1,2,3,4].map(function(j){return n2Spark(j,G.filter(function(t){return t.j===j;}));}).join('')+'</div>'
-    +'<div class="legend"><span>'+lg('n2-ai')+'AI採点</span><span>'+lg('n2-sf')+'自己採点</span><span>'+lg('n2-l60',1)+'60点</span><span>'+lg('n2-l40',1)+'40点（足切り）</span><span>横は解いた順（右が新しい）。100点満点</span></div></section>';
+    +'<div class="legend"><span>'+lg('n2-ai')+'AI採点</span><span>'+lg('n2-sf')+'自己採点</span>'+(G.some(function(t){return t.mk;})?'<span><svg class="n2-lg" viewBox="0 0 16 10" aria-hidden="true"><rect x="4" y="1" width="8" height="8" class="n2-sf"/></svg>四角は模試</span>':'')+'<span>'+lg('n2-l60',1)+'60点</span><span>'+lg('n2-l40',1)+'40点（足切り）</span><span>横は解いた順（右が新しい）。100点満点</span></div></section>';
 }
 function n2Spark(j,L){
   var more=L.length>N2_SHOW;L=L.slice(-N2_SHOW);
@@ -2835,15 +3056,17 @@ function n2Spark(j,L){
     +'<line x1="'+l+'" x2="'+(W-r)+'" y1="'+Y(60)+'" y2="'+Y(60)+'" class="n2-l60"/><line x1="'+l+'" x2="'+(W-r)+'" y1="'+Y(40)+'" y2="'+Y(40)+'" class="n2-l40"/>';
   [100,60,40,0].forEach(function(v){s+='<text x="'+(l-5)+'" y="'+(Y(v)+3.5)+'" class="n2-ax">'+v+'</text>';});
   if(n>1)s+='<polyline points="'+L.map(function(x,i){return X(i).toFixed(1)+','+Y(x.v).toFixed(1);}).join(' ')+'" class="gt-line"/>';
-  L.forEach(function(x,i){s+='<circle cx="'+X(i).toFixed(1)+'" cy="'+Y(x.v).toFixed(1)+'" r="4" class="'+(x.src==='ai'?'n2-ai':'n2-sf')+'"><title>'+esc(md(new Date(x.at))+' '+n2Yr(x.y)+' '+x.v+'点（'+(x.src==='ai'?'AI採点':'自己採点')+'）')+'</title></circle>';});
+  L.forEach(function(x,i){   // 過去問は丸、模試は四角（色は AI採点・自己採点）
+    var cx=X(i),cy=Y(x.v),cl=x.src==='ai'?'n2-ai':'n2-sf',tt='<title>'+esc(md(new Date(x.at))+' '+k2Nm(x)+' '+x.v+'点（'+(x.src==='ai'?'AI採点':'自己採点')+'）')+'</title>';
+    s+=x.mk?'<rect x="'+(cx-4).toFixed(1)+'" y="'+(cy-4).toFixed(1)+'" width="8" height="8" class="'+cl+' n2-mk">'+tt+'</rect>':'<circle cx="'+cx.toFixed(1)+'" cy="'+cy.toFixed(1)+'" r="4" class="'+cl+'">'+tt+'</circle>';});
   if(!n)s+='<text x="'+((l+W-r)/2)+'" y="'+(H/2+4)+'" class="n2-na">記録なし</text>';
   var last=L[n-1];
   return '<div class="n2-sp"><div class="n2-sp-h"><b>'+K2J[j]+'</b>'+(last?'<span>直近 <b>'+last.v+'</b>点</span>':'<span>記録なし</span>')+'</div>'
-    +'<svg class="gt-svg" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(K2J[j]+'の得点の推移：'+(n?L.map(function(x){return x.v+'点（'+(x.src==='ai'?'AI':'自己')+'）';}).join('、'):'記録なし'))+'">'+s+'</svg>'
+    +'<svg class="gt-svg" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(K2J[j]+'の得点の推移：'+(n?L.map(function(x){return x.v+'点（'+(x.mk?'模試・':'')+(x.src==='ai'?'AI':'自己')+'）';}).join('、'):'記録なし'))+'">'+s+'</svg>'
     +(more?'<small>直近'+N2_SHOW+'回</small>':'')+'</div>';
 }
 function n2LogSec(T,G){
-  var h='<section class="sec" id="n2log"><div class="sec-h"><span>過去問の記録</span></div>';
+  var mk=T.some(function(t){return t.mk;}),h='<section class="sec" id="n2log"><div class="sec-h"><span>'+(mk?'過去問・模試の記録':'過去問の記録')+'</span></div>';
   if(!T.length)return h+'<p class="fine">過去問を解き終えると、日付・点・かかった時間をここに残します。</p></section>';
   var ts=T.filter(function(t){return t.sec>0;}),am=ts.length?Math.round(ts.reduce(function(s,t){return s+t.sec;},0)/ts.length/60):0,ov=ts.filter(function(t){return t.sec>K2MIN*60;}).length;
   h+='<p class="fine">解き終えた回 '+T.length+' ・ 採点した回 '+G.length+(ts.length?' ・ かかった時間の平均 '+am+'分（80分を超えた回 '+ov+'）':'')+'。太字が推移と判定に使う点です。</p>';
@@ -2852,9 +3075,9 @@ function n2LogSec(T,G){
     var sf=t.self==null?'<span class="gt-mu">—</span>':!t.sd?'<span class="gt-mu">未</span>':t.src==='self'?'<b>'+t.self+'</b>':String(t.self);
     var ai=t.ai==null?'<span class="gt-mu">—</span>':'<b>'+t.ai+'</b>';
     var mn=t.sec?Math.round(t.sec/60):0;
-    h+='<tr><td>'+esc(md(new Date(t.at)))+'</td><td>'+esc(n2Yr(t.y).replace('年度',''))+'</td><td>'+K2J[t.j].replace('事例','')+'</td><td>'+sf+'</td><td>'+ai+'</td><td'+(t.sec>K2MIN*60?' class="gt-lo"':'')+'>'+(mn?mn+'分':'<span class="gt-mu">—</span>')+'</td></tr>';
+    h+='<tr><td>'+esc(md(new Date(t.at)))+'</td><td>'+(t.mk?'<span class="n2-mk-t">模試'+t.r+'</span>':esc(n2Yr(t.y).replace('年度','')))+'</td><td>'+K2J[t.j].replace('事例','')+'</td><td>'+sf+'</td><td>'+ai+'</td><td'+(t.sec>K2MIN*60?' class="gt-lo"':'')+'>'+(mn?mn+'分':'<span class="gt-mu">—</span>')+'</td></tr>';
   });
-  return h+'</tbody></table></div><p class="fine">「未」は自己採点がまだ、「—」は解答例が準備中か、AI採点をしていない回です。</p></section>';
+  return h+'</tbody></table></div><p class="fine">「未」は自己採点がまだ、「—」は解答例が準備中か、AI採点をしていない回です。'+(mk?'「模試1」は模試の第1回です。':'')+'</p></section>';
 }
 function n2DrillSec(D){
   if(!D.length)return '';
@@ -2983,7 +3206,7 @@ document.addEventListener('click',function(ev){
     case 'jt-ret':{var jf=UI.jtFrom;UI.jtFrom=null;UI.jtSec=null;UI.tab2=(jf&&jf.tab)||'jtext';render();$('#main').scrollTop=(jf&&jf.top)||0;break;}
     /* 過去問 */
     case 'k2-open':k2Open(b.dataset.id);break;
-    case 'k2-back':UI.k2Id=null;UI.k2Confirm=false;$('#main').scrollTop=0;render();break;
+    case 'k2-back':{var kbm=/^m2-/.test(UI.k2Id||'');UI.k2Id=null;UI.k2Confirm=false;$('#main').scrollTop=0;render();if(kbm){var kbl=document.getElementById('m2list');if(kbl)kbl.scrollIntoView({block:'start'});}break;}   // 模試からは模試の一覧へ
     case 'k2-start':{var kr=k2Rec(UI.k2Id);if(!kr.t.s){kr.t.s=Date.now();kr.at=Date.now();save2();}render();break;}
     case 'k2-pause':{var kr=k2Rec(UI.k2Id);k2Stop(kr);kr.at=Date.now();save2();render();break;}
     case 'k2-done':{
@@ -3018,6 +3241,8 @@ document.addEventListener('click',function(ev){
       render();break;
     }
     case 'k2-pdf-del':{var pid=UI.k2Id;if(pid){k2PdfDel(pid);k2PdfShow(pid,null);}break;}
+    case 'k2-print':k2Print(b.dataset.w||'a');break;   // 印刷（模試は問題・解答用紙、過去問は解答用紙）
+    case 'k2-m2jump':{var mj=document.getElementById('m2list');if(mj)mj.scrollIntoView({block:'start'});break;}
     /* 事例Ⅳドリル */
     case 'j4-cat':UI.j4cat=b.dataset.cat;UI.j4i=null;UI.j4sel=null;UI.j4ans=null;UI.d4chk=false;$('#main').scrollTop=0;render();break;
     case 'j4-cats':UI.j4cat=null;UI.j4i=null;UI.d4chk=false;$('#main').scrollTop=0;render();break;
