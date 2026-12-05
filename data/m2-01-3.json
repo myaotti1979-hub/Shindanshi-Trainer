@@ -1,0 +1,351 @@
+{
+ "id": "m2-01-3",
+ "r": 1,
+ "j": 3,
+ "theme": "施設向けの木製家具メーカー：工程管理・特注品・修理",
+ "yoken": [
+  "C社は、X県の山あいにあるY町で、保育所や幼稚園、小学校などの施設（以下、施設）で使われる木製の家具を製造している。資本金は3,000万円、従業員は37名で、総務部3名、営業部8名、製造部26名からなる。2025年度の売上高は約5億5,000万円である。製品は、カタログに載せて販売する標準品と、施設の設計に合わせて寸法や形を決める特注品に分かれ、売上高のおよそ4割が標準品、6割が特注品である。",
+  "C社は、1974年に現社長の父が、住宅の戸や障子などの建具を作る会社として創業した。腕のよい建具職人を抱え、地元の工務店から多くの注文を受けていたが、1990年代に入ると、住宅の洋風化や量産品の広がりにより、建具の注文は減っていった。工場の敷地には、建具の材料を寝かせておくために建てた倉庫が今も残っているが、現在は、その一部を資材の置き場に使っているだけである。",
+  "転機は1998年である。Y町が保育所を建て替える際に、町の担当者から、子どもの体に合う棚や机を作れないかと相談を受けた。入社して数年目だった現社長は、職人たちと工夫を重ね、角を丸め、指を挟みにくくした扉を付けて、植物の油を主な原料とする塗料で仕上げた家具を納めた。この家具が近隣の施設の間で評判となり、C社は2003年に、施設向けの家具を主な事業とすることを決めた。2008年に社長に就任した現社長は、標準品のカタログを作り、施設向けの用品を扱う全国の販売会社12社と取引を始めた。",
+  "標準品は、子ども用の机やいす、絵本棚、ロッカーなど約90品目である。販売会社が施設から注文を受けてC社に発注し、C社は注文を受けてから3週間以内に出荷する取り決めになっている。特注品は、造り付けの棚や受付のカウンターなどで、施設の新築や改修を設計する設計事務所や、工事を請け負う建設会社から、工事の一部として受注する。取引先はX県と隣県の約40社である。特注品の約7割は、標準品の形をもとに、寸法や棚の数、色などを変えたものである。特注品の納期は工事の日程で決まり、新年度に合わせて3月までに工事を終える施設が多いため、納入は1月から3月に集中する。標準品も、新年度に向けた注文が2月と3月に多い。",
+  "製造部には、工場長の下に、木取り課、加工課、組立課、塗装課、出荷課の5つの課がある（図1）。材料は、地元の製材所から、乾燥させたスギやヒノキの板材と合板を仕入れている。木取り課は、部材の寸法を一覧にした木取り表に従って板材を切断する。加工課は、2015年に導入した2台のNCルーターで穴や溝、曲線を加工し、角の丸みや表面の研磨は手作業で仕上げる。組立課は部材を組み立てて金具を取り付ける。塗装課は、塗料を手で塗り、乾燥棚で一晩乾かしてから表面を軽く研磨する作業を3回繰り返す。乾燥棚に一度に置ける製品の量には限りがある。出荷課は検査と梱包、出荷を行い、特注品については施設での据付までを担う。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 319\" role=\"img\" aria-label=\"図1　受注から出荷までの流れと担当\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図1　受注から出荷までの流れと担当</text><rect x=\"2.0\" y=\"29\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.7\" y=\"60.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">受注</text><text x=\"54.7\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">営業担当6名</text><rect x=\"127.3\" y=\"29\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"53.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">設計・承認</text><text x=\"180.0\" y=\"67.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">設計担当2名</text><text x=\"180.0\" y=\"81.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（特注品だけ）</text><rect x=\"252.7\" y=\"29\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"305.3\" y=\"60.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">木取り</text><text x=\"305.3\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">木取り課3名</text><rect x=\"2.0\" y=\"121\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.7\" y=\"138.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">加工</text><text x=\"54.7\" y=\"152.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">加工課8名</text><text x=\"54.7\" y=\"166.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（NCルーター</text><text x=\"54.7\" y=\"180.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">2台と手作業）</text><rect x=\"127.3\" y=\"121\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"152.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">組立</text><text x=\"180.0\" y=\"166.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">組立課6名</text><rect x=\"252.7\" y=\"121\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"305.3\" y=\"138.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">塗装</text><text x=\"305.3\" y=\"152.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">塗装課5名</text><text x=\"305.3\" y=\"166.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（塗る・乾かす・</text><text x=\"305.3\" y=\"180.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">研磨を3回）</text><rect x=\"2.0\" y=\"213\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.7\" y=\"230.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">検査・梱包・出荷</text><text x=\"54.7\" y=\"244.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">出荷課3名</text><text x=\"54.7\" y=\"258.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（特注品は</text><text x=\"54.7\" y=\"272.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">据付まで）</text><path d=\"M109.3 63.0 L125.3 63.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M125.3 63.0L119.9 65.4L119.9 60.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.7 63.0 L250.7 63.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M250.7 63.0L245.2 65.4L245.2 60.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M305.3 98 L305.3 109.0 L54.7 109.0 L54.7 119\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M54.7 119L52.2 113.5L57.1 113.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M109.3 155.0 L125.3 155.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M125.3 155.0L119.9 157.4L119.9 152.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.7 155.0 L250.7 155.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M250.7 155.0L245.2 157.4L245.2 152.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M305.3 190 L305.3 201.0 L54.7 201.0 L54.7 211\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M54.7 211L52.2 205.5L57.1 205.5Z\" style=\"fill:currentColor;stroke:none\"/><text x=\"3\" y=\"299\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">標準品は、受注のあと設計を通らずに木取りへ進む。</text><text x=\"3\" y=\"313\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">製造部の5つの課は工場長が統括する。</text></svg>",
+  "C社の塗料で仕上げた表面は、木の手触りが残り、傷がついても、その部分を研磨して塗り重ねることができる。加工課の8名のうち2名は、建具の時代から勤める60代の職人で、曲面の手加工や仕上げの腕は社内で抜きんでている。曲面の多い特注品や、仕上げの難しい部分は、この2名が受け持つ。一方、標準品はNCルーターの加工のデータがそろっており、若手の作業者でも作ることができる。社長は2名の技能を若手に伝えたいと考えているが、2名は日々の作業で手一杯で、教える時間はとれていない。",
+  "標準品は、販売会社から注文が入るたびに、その数だけを木取りから作っており、製品の在庫はほとんど持っていない。約90品目のうち、売上高の上位20品目で、標準品の売上高の約6割を占める。これらの品目は、ここ数年、形を変えておらず、年間の出荷数も大きくは変わっていない。標準品は、組み立てて塗装を終えた状態で段ボールの箱に入れて出荷している。",
+  "特注品では、営業担当が設計事務所や建設会社と打合せを重ね、聞き取った内容を手書きのメモにまとめて設計担当に渡す。営業部の8名のうち、6名が営業担当、2名が設計担当である。設計担当の1名は建具の時代から勤める57歳の社員で、もう1名は入社4年目の社員である。C社は2010年にCADを導入しており、製作図はCADで描いている。図面はすべて57歳の社員が確かめたうえで、営業担当が顧客に届けて承認を得る。承認された図面をもとに設計担当が木取り表を作って製造部に渡し、製造部は、これを受けて特注品の製造に着手する。",
+  "特注品の図面は、案件ごとに新しく描いている。過去の図面のデータは、それぞれの設計担当のパソコンに保存されており、ファイルの名前の付け方も2人で異なる。設計担当は、メモに書かれていない扉の開く向きや金具の種類、棚の高さなどを、営業担当を通じて顧客に問い合わせることが多く、承認までに図面を描き直す回数は平均で3回ほどになる。特注品の図面が重なる10月から12月には、設計担当の2名が遅くまで残業しても承認が遅れ、製造部の着手が予定より遅れる案件が出ている。",
+  "製造部の生産計画は工場長が作っている。営業部は受注を表計算ソフトの受注台帳で管理しており、工場長は毎月末に、受注台帳から翌月に出荷する製品を選び、製品ごとに着手する週を決めて各課に示す。製品ごとの作業時間は、工場長が経験から見積もっている。各工程の日程や作業の順番は、各課の課長が決める。工事の日程が決まっている特注品は標準品より先に回し、急ぎの注文が入ると、工場長が口頭で各課に割り込ませる。作業者は毎日、受注番号ごとの作業時間を日報に書いて提出しているが、日報は勤務時間の確認に使われているだけである。",
+  "図2は、2025年度の日報をもとに、製造部が製品の製造に使った時間を月ごとに集計したものである。12月から3月は残業や休日出勤が続き、とくに1月から3月は、組み立てを終えて塗装を待つ製品が塗装課の前に並び、乾燥棚に置けずに通路で待つ製品も出る。2025年度は、2月と3月に標準品の出荷が3週間の取り決めを超えることが重なり、販売会社から30件ほどの苦情を受けた。一方、6月から9月は仕事が少なく、工場長は作業者に工場の清掃や設備の点検をさせている。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 340\" role=\"img\" aria-label=\"図2　製造部が製品の製造に使った時間（2025年度、月別、時間）\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図2　製造部が製品の製造に使った時間</text><text x=\"3\" y=\"36\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">（2025年度、月別、時間）</text><rect x=\"3\" y=\"44\" width=\"12\" height=\"10\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"1\"/><text x=\"19\" y=\"53.5\" font-size=\"10.5\" style=\"fill:currentColor\">標準品</text><rect x=\"62.5\" y=\"44\" width=\"12\" height=\"10\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"1\"/><text x=\"78.5\" y=\"53.5\" font-size=\"10.5\" style=\"fill:currentColor\">特注品</text><text x=\"247.2\" y=\"67\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:var(--drop)\">所定の時間 4,000</text><text x=\"34\" y=\"85\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">4月</text><rect x=\"38\" y=\"74\" width=\"73.2\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"111.2\" y=\"74\" width=\"94.2\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"207.4\" y=\"74\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"209.4\" y=\"85\" font-size=\"10.5\" style=\"fill:currentColor\">3,200</text><text x=\"34\" y=\"104\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">5月</text><rect x=\"38\" y=\"93\" width=\"62.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"100.8\" y=\"93\" width=\"83.7\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"186.5\" y=\"93\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"188.5\" y=\"104\" font-size=\"10.5\" style=\"fill:currentColor\">2,800</text><text x=\"34\" y=\"123\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">6月</text><rect x=\"38\" y=\"112\" width=\"52.3\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"90.3\" y=\"112\" width=\"73.2\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"165.5\" y=\"112\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"167.5\" y=\"123\" font-size=\"10.5\" style=\"fill:currentColor\">2,400</text><text x=\"34\" y=\"142\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">7月</text><rect x=\"38\" y=\"131\" width=\"47.1\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"85.1\" y=\"131\" width=\"68.0\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"155.1\" y=\"131\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"157.1\" y=\"142\" font-size=\"10.5\" style=\"fill:currentColor\">2,200</text><text x=\"34\" y=\"161\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">8月</text><rect x=\"38\" y=\"150\" width=\"41.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"79.8\" y=\"150\" width=\"62.8\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"144.6\" y=\"150\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"146.6\" y=\"161\" font-size=\"10.5\" style=\"fill:currentColor\">2,000</text><text x=\"34\" y=\"180\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">9月</text><rect x=\"38\" y=\"169\" width=\"52.3\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"90.3\" y=\"169\" width=\"78.5\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"170.8\" y=\"169\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"172.8\" y=\"180\" font-size=\"10.5\" style=\"fill:currentColor\">2,500</text><text x=\"34\" y=\"199\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">10月</text><rect x=\"38\" y=\"188\" width=\"62.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"100.8\" y=\"188\" width=\"115.1\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"217.8\" y=\"188\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"219.8\" y=\"199\" font-size=\"10.5\" style=\"fill:currentColor\">3,400</text><text x=\"34\" y=\"218\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">11月</text><rect x=\"38\" y=\"207\" width=\"68.0\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"106.0\" y=\"207\" width=\"136.0\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"244.0\" y=\"207\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"246.0\" y=\"218\" font-size=\"10.5\" style=\"fill:currentColor\">3,900</text><text x=\"34\" y=\"237\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">12月</text><rect x=\"38\" y=\"226\" width=\"73.2\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"111.2\" y=\"226\" width=\"146.5\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"259.7\" y=\"226\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"261.7\" y=\"237\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">4,200</text><text x=\"34\" y=\"256\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">1月</text><rect x=\"38\" y=\"245\" width=\"83.7\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"121.7\" y=\"245\" width=\"156.9\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"280.6\" y=\"245\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"282.6\" y=\"256\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">4,600</text><text x=\"34\" y=\"275\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">2月</text><rect x=\"38\" y=\"264\" width=\"99.4\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"137.4\" y=\"264\" width=\"156.9\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"296.3\" y=\"264\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"298.3\" y=\"275\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">4,900</text><text x=\"34\" y=\"294\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3月</text><rect x=\"38\" y=\"283\" width=\"115.1\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"153.1\" y=\"283\" width=\"146.5\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"301.5\" y=\"283\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"303.5\" y=\"294\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">5,000</text><path d=\"M247.2 71L247.2 302\" style=\"stroke:var(--drop)\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\" fill=\"none\"/><path d=\"M38 71L38 302\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"3\" y=\"320\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">日報から集計。残業と休日出勤を含む。点線は、</text><text x=\"3\" y=\"334\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">作業者25名が所定の労働時間（1日8時間、月20日）で作業できる時間。</text></svg>",
+  "作業の進み具合は、工場長が毎日夕方に各課を回り、課長から口頭で聞いている。受注台帳は営業部のパソコンにあり、製造部では工場長だけが見ている。各課の課長は、自分の課の予定は分かるが、前後の課の進み具合は分からない。出荷の前日になって、製品の塗装が終わっていないことが分かることもある。",
+  "木取りした部材には、受注番号を手書きした紙を貼っている。部材や仕掛品の置き場は決まっておらず、空いている所に置かれる。組立課の作業者は、組み立てる部材を探すのに時間をとられ、組立の段階で部材が足りないことに気づいて、木取りからやり直すこともある。",
+  "施設に納めた家具は、10年、20年と使われるうちに、天板の傷や塗装のはがれ、扉の金具のゆるみが出てくる。施設から修理を頼まれたときは、加工課の60代の職人2名が施設に出向くか、家具を工場に引き取って直してきた。料金は部品代だけを受け取っている。修理の依頼は年に50件ほどで、5年前の2倍になった。1件の作業は、2名で半日から1日ほどである。幼稚園や小学校からは、子どもがいない夏休みに作業してほしいと言われることが多い。C社には、2005年以降の納入先と品目が受注台帳に、2010年以降の特注品の図面がCADのデータに残っている。",
+  "X県と隣県でも子どもの数は減っており、施設の新築が少なくなる一方で、今ある建物を改修して使い続ける施設が増えている。施設からは、限られた予算の中で、家具も買い替えずに長く使いたいという声を聞く。社長は、納期の遅れをなくして取引先の信頼を守るとともに、施設に納めた家具の修理と再塗装を有料の事業として始め、施設の家具を長く支える会社にしたいと考えている。"
+ ],
+ "gist": [
+  "C社の概要：施設向け木製家具、標準品と特注品",
+  "建具で創業、注文の減少、残っている材料の倉庫",
+  "保育所の家具が転機、角の丸みと塗料が評判に",
+  "販売会社経由の標準品、工事の一部の特注品",
+  "製造部5課の流れ（図1）、3回の塗装と乾燥棚",
+  "塗り重ねられる表面、60代の職人2名と若手",
+  "標準品は注文ごとに製造、上位20品目の安定",
+  "特注品：打合せのメモ、CAD、承認、木取り表",
+  "図面は毎回新しく、問い合わせと描き直し",
+  "生産計画：工場長が翌月分、作業時間は経験",
+  "月別の作業時間（図2）、繁忙期と閑散期の様子",
+  "進み具合は工場長が口頭で、前後が見えない",
+  "部材の置き場が決まらず、探す・足りない",
+  "修理の依頼の増加、夏休みの作業、納入の記録",
+  "施設の改修と長く使う声、社長の考え"
+ ],
+ "lesson": [
+  "第1問の「生産面」：販売会社12社や設計事務所などとの取引は販売面、子どもの数の減少は外部の変化。生産面の強み（加工と仕上げの技術、NCのデータで若手も作れる標準品）と弱み（工場長の経験と口頭に頼る管理、60代の2名に偏る技能）を、後の設問とつなげて選ぶ。",
+  "第2問は計画と統制の切り分け：前もって何を・いつ・どれだけ作るかを決めるのが計画、決めたとおりに進めるために進み具合や物のありかをつかみ、ずれを直すのが統制。図2の12〜3月の超過と6〜9月の空きを、離れた段落の上位20品目・空いた倉庫・日報と結ぶ。課題は「〜の平準化」「〜の把握」のように目指す状態で書く。",
+  "第3問は条件と対象：「設計担当の増員以外」で、受注から製造部の着手まで。営業部の中に営業担当と設計担当がいる。CADは導入済み。特注品の7割は標準品の形がもと（第4段落）なのに図面を毎回新しく描く（第9段落）と、離れた段落を結ぶ。製造部の中の話（第2問）は書かない。",
+  "第4問は可否・理由・生産面の留意点の3つ。夏の空きを第2問の先行生産と分け合っても足りることを図2で確かめ、設問どうしで矛盾させない。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 20,
+   "qtext": "C社の生産面の強みと弱みを、それぞれ40字以内で述べよ。",
+   "ask": "C社の今の生産面の強みと弱み。欄は別々で各40字以内。配点は第1問で20点（欄ごとの内訳は示されていない）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "(a) 強み",
+     "limit": 40
+    },
+    {
+     "k": "b",
+     "label": "(b) 弱み",
+     "limit": 40
+    }
+   ],
+   "model": {
+    "a": "角を丸める手加工と植物油塗料の仕上げ技術、NCデータで標準品を若手も作れる点。",
+    "b": "計画と進捗の把握が工場長の経験と口頭に頼り、難しい加工の技能が職人2名に偏る点。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "角を丸め油の塗料で仕上げる技術",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "NCデータで標準品を若手も作れる",
+     "w": 5
+    },
+    {
+     "f": "b",
+     "t": "計画と進捗が工場長の経験と口頭",
+     "w": 5
+    },
+    {
+     "f": "b",
+     "t": "難しい加工の技能が2名に偏る",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     3,
+     "角を丸め、指を挟みにくい扉、植物の油の塗料で仕上げた家具が評判に"
+    ],
+    [
+     5,
+     "加工課はNCルーターと手作業。角の丸みと表面の研磨は手で仕上げ、塗装も手で3回"
+    ],
+    [
+     6,
+     "曲面の手加工と仕上げは60代の2名が受け持ち、若手に教える時間がない。標準品はNCのデータがそろい若手も作れる"
+    ],
+    [
+     10,
+     "翌月分の計画を工場長が作り、製品ごとの作業時間は経験で見積もる"
+    ],
+    [
+     12,
+     "工場長が毎夕、各課の課長に口頭で進み具合を尋ねる"
+    ]
+   ],
+   "aim": "C社の生産面の強みと弱みを、販売面の要素や外部環境と区別して与件から整理し、後の設問につながる要素を選ぶ力をみる。",
+   "e": "・**題意**：今のC社の、生産面の強みと弱み。欄は別々で各40字。取引先や販路（販売面）、外の変化は入れない。\n・**組み立て**：強みは「作る力」（角を丸める手加工と植物油の塗料の仕上げの技術。評判のもとで、傷を研磨して塗り直せる）と「仕組み」（標準品はNCのデータがそろい、若手でも作れる）。弱みは「管理の仕組み」と「人」（計画と進み具合が工場長の経験と口頭に頼る、難しい加工と仕上げが60代の2名だけ）。後の設問で使う要素を選ぶ（強み→第2・4問：若手が標準品を作れるので、夏の先行生産も、60代の2名が修理に回ることもできる。弱み→第2・4問）。\n**与件の事実の仕分け**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 309\" role=\"img\" aria-label=\"与件の事実の仕分け\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"106.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"240.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">分類</text><text x=\"314.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">使う設問</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">角を丸めた形、</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">植物の油の塗料の手仕上げ（評判）</text><text x=\"240.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"314.0\" y=\"45.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第4問</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">設計から製造、</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">据付までを社内で行う（図1）</text><text x=\"240.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"314.0\" y=\"83.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第4問</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">標準品はNCの加工データがあり</text><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">若手でも作れる</text><text x=\"240.0\" y=\"120.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"314.0\" y=\"120.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2・4問</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">計画は工場長の経験、</text><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">進み具合は口頭で確認</text><text x=\"240.0\" y=\"158.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><text x=\"314.0\" y=\"158.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 172.8L359 172.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"187.9\" font-size=\"11\" style=\"fill:currentColor\">難しい加工と仕上げは60代の2名だけ、</text><text x=\"6\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">教える暇なし</text><text x=\"240.0\" y=\"195.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><text x=\"314.0\" y=\"195.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第4問</text><path d=\"M1 210.2L359 210.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"225.3\" font-size=\"11\" style=\"fill:currentColor\">特注品の図面を毎回新しく描き、</text><text x=\"6\" y=\"240.5\" font-size=\"11\" style=\"fill:currentColor\">描き直しが多い</text><text x=\"240.0\" y=\"232.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><text x=\"314.0\" y=\"232.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><path d=\"M1 247.6L359 247.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"262.7\" font-size=\"11\" style=\"fill:currentColor\">販売会社12社、設計事務所・</text><text x=\"6\" y=\"277.9\" font-size=\"11\" style=\"fill:currentColor\">建設会社約40社との取引</text><text x=\"240.0\" y=\"270.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">販売面</text><text x=\"314.0\" y=\"270.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">入れない</text><path d=\"M1 285.0L359 285.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"300.1\" font-size=\"11\" style=\"fill:currentColor\">子どもの数の減少、施設の新築の減少</text><text x=\"240.0\" y=\"300.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">外部</text><text x=\"314.0\" y=\"300.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第4問</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M212 0L212 306.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M268 0L268 306.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"306.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】生産面の強み・弱みと、それ以外（販売面・外部）に分けた。右の列は、その事実を主に使う設問。\n・**別の答え方**：強みに「設計から製造・据付までを社内で担う体制」（図1から読める。ただ、与件はこれを取引先の評価として書いておらず、技術や仕組みの要素より弱い）「建具の時代からの曲面の手加工」。弱みに「特注品の図面を毎回新しく描き、描き直しが多い」「部材や仕掛品の置き場が決まっていない」。\n【ひっかけ注意】全国の販売会社12社との取引や、設計事務所・建設会社約40社からの受注は販売面の強みで、生産面の欄には入れにくい。子どもの数の減少は外の変化（脅威）で、弱みではない。建具の注文が多かったのは1990年代より前のことで、今の強みではない（建具の時代の技能は、60代の2名の技能として今も生きている）。\n【2次】j3.over.company|与件のC社の姿と生産の形\n【1次】kigyo.1.1.5|内部環境分析（VRIO）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 30,
+   "qtext": "C社では、繁忙期に標準品の出荷が遅れ、販売会社から苦情を受けている。図2を踏まえ、製造部の生産計画と生産統制のそれぞれについて、取り組むべき課題を(a)欄に各20字以内で、それぞれの課題に対する対応策を(b)欄に各80字以内で述べよ。",
+   "ask": "設問文の前提：忙しい時期に標準品の出荷の遅れがあり、販売会社から苦情が来ている。図2を使い、製造部の計画と統制の別に、課題（(a)各20字以内）と、その課題への対応策（(b)各80字以内）。配点は第2問で計30点（4つの欄ごとの内訳は示されていない）。",
+   "fields": [
+    {
+     "k": "a1",
+     "label": "(a) 生産計画の課題",
+     "limit": 20
+    },
+    {
+     "k": "a2",
+     "label": "(a) 生産統制の課題",
+     "limit": 20
+    },
+    {
+     "k": "b1",
+     "label": "(b) 生産計画の対応策",
+     "limit": 80
+    },
+    {
+     "k": "b2",
+     "label": "(b) 生産統制の対応策",
+     "limit": 80
+    }
+   ],
+   "model": {
+    "a1": "繁忙期に集中する負荷の年間での平準化",
+    "a2": "受注ごとの工程の進捗と現品の日々の把握",
+    "b1": "上位20品目の標準品を6〜9月に先行生産して倉庫の空きに置き、繁忙期の負荷を減らす。日報から標準時間を定め、塗装工程の能力を基準に週ごとの日程を組む。",
+    "b2": "受注台帳を製造部と共有し、各課が受注番号ごとの工程の完了を毎日入力して遅れを早くつかみ応援で対処する。仕掛品の置き場と表示を決め、部材のそろいを確かめる。"
+   },
+   "points": [
+    {
+     "f": "a1",
+     "t": "繁忙期の負荷の平準化（課題）",
+     "w": 5
+    },
+    {
+     "f": "b1",
+     "t": "上位品目を6〜9月に先行生産",
+     "w": 6
+    },
+    {
+     "f": "b1",
+     "t": "標準時間と塗装の能力で週の日程",
+     "w": 4
+    },
+    {
+     "f": "a2",
+     "t": "進捗と現品の把握（課題）",
+     "w": 5
+    },
+    {
+     "f": "b2",
+     "t": "進捗を日々共有し遅れに対処",
+     "w": 6
+    },
+    {
+     "f": "b2",
+     "t": "置き場・表示を決め部材をそろえる",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     2,
+     "建具の材料のために建てた倉庫は、一部しか使っていない"
+    ],
+    [
+     5,
+     "塗る・乾かす・研磨を3回繰り返し、乾燥棚に置ける量に限りがある"
+    ],
+    [
+     7,
+     "標準品は注文のたびに作り在庫はほぼない。上位20品目で約6割、形も数もほぼ同じ"
+    ],
+    [
+     10,
+     "工場長が翌月分を経験で計画し、工程の日程は各課。日報は勤務の確認だけ"
+    ],
+    [
+     11,
+     "図2：12〜3月は4,000時間を超え、6〜9月は2,000〜2,500時間。塗装の前に製品が並ぶ"
+    ],
+    [
+     12,
+     "進み具合は工場長が口頭で聞き、課長は前後の課の様子を知らない"
+    ],
+    [
+     13,
+     "部材の置き場が決まらず、探す手間と、足りない部材の木取りのやり直し"
+    ]
+   ],
+   "aim": "繁忙期の標準品の出荷の遅れについて、図2と与件から製造部の生産計画と生産統制の問題を切り分け、それぞれの課題と対応策を示す力をみる。",
+   "e": "・**題意**：対象は製造部の生産管理。計画と統制のそれぞれに、課題（目指す状態、20字）と対応策（80字）。前提は繁忙期の標準品の出荷の遅れ。図2を使う。\n・**組み立て**：与件の事実を、計画（何を・いつ・どれだけ作るかを前もって決める）と統制（決めたとおりに進んでいるか、物がどこにあるかをつかみ、ずれを直す）に分け、課題→対応策の順に当てる。\n**事実を計画と統制に分ける**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 293\" role=\"img\" aria-label=\"事実を計画と統制に分ける\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"84.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"191.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">分類</text><text x=\"287.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">課題・対応策の向き</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">図2：12〜3月は所定を超え、</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">6〜9月は所定の5〜6割</text><text x=\"191.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">計画</text><text x=\"220\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">負荷の平準化</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">上位20品目は形も数もほぼ</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">同じ、古い倉庫に空きがある</text><text x=\"191.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">計画</text><text x=\"220\" y=\"83.3\" font-size=\"11\" style=\"fill:currentColor\">6〜9月に先に作り置く</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">作業時間は工場長の経験、</text><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">日報は勤務の確認だけ</text><text x=\"191.0\" y=\"120.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">計画</text><text x=\"220\" y=\"120.7\" font-size=\"11\" style=\"fill:currentColor\">日報から標準時間</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">工程の日程は各課任せ、</text><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">乾燥棚に限り</text><text x=\"191.0\" y=\"158.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">計画</text><text x=\"220\" y=\"158.1\" font-size=\"11\" style=\"fill:currentColor\">塗装を基準に週の日程</text><path d=\"M1 172.8L359 172.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"187.9\" font-size=\"11\" style=\"fill:currentColor\">進み具合は工場長が口頭、</text><text x=\"6\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">前後の課が見えない</text><text x=\"191.0\" y=\"195.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--warn)\">統制</text><text x=\"220\" y=\"195.5\" font-size=\"11\" style=\"fill:currentColor\">進捗を日々共有し対処</text><path d=\"M1 210.2L359 210.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"225.3\" font-size=\"11\" style=\"fill:currentColor\">部材の置き場が決まらず、</text><text x=\"6\" y=\"240.5\" font-size=\"11\" style=\"fill:currentColor\">探す・足りない</text><text x=\"191.0\" y=\"232.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--warn)\">統制</text><text x=\"220\" y=\"225.3\" font-size=\"11\" style=\"fill:currentColor\">置き場と表示、</text><text x=\"220\" y=\"240.5\" font-size=\"11\" style=\"fill:currentColor\">そろいの確認</text><path d=\"M1 247.6L359 247.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"262.7\" font-size=\"11\" style=\"fill:currentColor\">図面の承認が遅れ着手が遅れる</text><text x=\"191.0\" y=\"262.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">第3問</text><text x=\"220\" y=\"262.7\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">製造部の外</text><path d=\"M1 269.8L359 269.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"284.9\" font-size=\"11\" style=\"fill:currentColor\">乾燥棚を増やす・人を雇う</text><text x=\"191.0\" y=\"284.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">能力</text><text x=\"220\" y=\"284.9\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">課題の中心ではない</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M168 0L168 291.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M214 0L214 291.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"291.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n・**図2の読み方**：所定の時間（4,000時間）を超えるのは12〜3月で、超えた分は計2,700時間。6〜9月は2,000〜2,500時間で、空きは計6,900時間。上位20品目が標準品の時間でも約6割を占めるとみると（与件の6割は売上高の割合）、どの月も超えた分はその分より小さい。その一部を6〜9月に先に作れば、繁忙期を所定の時間に収められる（目安）。\n**先に作って負荷をならす（目安）**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 337\" role=\"img\" aria-label=\"12〜3月の超えた分を6〜9月に先に作る（目安）\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">12〜3月の超えた分を6〜9月に先に作る（目安）</text><rect x=\"3\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"1\"/><text x=\"19\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">標準品</text><rect x=\"62.5\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"1\"/><text x=\"78.5\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">特注品</text><rect x=\"122.0\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:var(--good);fill-opacity:0.55;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"138.0\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">先に作る分</text><rect x=\"202.5\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 2\"/><text x=\"218.5\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">移した分</text><text x=\"247.2\" y=\"50\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:var(--drop)\">所定の時間 4,000</text><text x=\"34\" y=\"68\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">4月</text><rect x=\"38\" y=\"57\" width=\"73.2\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"111.2\" y=\"57\" width=\"94.2\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"207.4\" y=\"57\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"209.4\" y=\"68\" font-size=\"10.5\" style=\"fill:currentColor\">3,200</text><text x=\"34\" y=\"87\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">5月</text><rect x=\"38\" y=\"76\" width=\"62.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"100.8\" y=\"76\" width=\"83.7\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"186.5\" y=\"76\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"188.5\" y=\"87\" font-size=\"10.5\" style=\"fill:currentColor\">2,800</text><text x=\"34\" y=\"106\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">6月</text><rect x=\"38\" y=\"95\" width=\"52.3\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"90.3\" y=\"95\" width=\"73.2\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"163.5\" y=\"95\" width=\"36.6\" height=\"13\" style=\"fill:var(--good);fill-opacity:0.55;stroke:var(--good)\" stroke-width=\"0.8\"/><rect x=\"202.2\" y=\"95\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"204.2\" y=\"106\" font-size=\"10.5\" style=\"fill:currentColor\">3,100</text><text x=\"34\" y=\"125\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">7月</text><rect x=\"38\" y=\"114\" width=\"47.1\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"85.1\" y=\"114\" width=\"68.0\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"153.1\" y=\"114\" width=\"36.6\" height=\"13\" style=\"fill:var(--good);fill-opacity:0.55;stroke:var(--good)\" stroke-width=\"0.8\"/><rect x=\"191.7\" y=\"114\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"193.7\" y=\"125\" font-size=\"10.5\" style=\"fill:currentColor\">2,900</text><text x=\"34\" y=\"144\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">8月</text><rect x=\"38\" y=\"133\" width=\"41.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"79.8\" y=\"133\" width=\"62.8\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"142.6\" y=\"133\" width=\"31.4\" height=\"13\" style=\"fill:var(--good);fill-opacity:0.55;stroke:var(--good)\" stroke-width=\"0.8\"/><rect x=\"176.0\" y=\"133\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"144\" font-size=\"10.5\" style=\"fill:currentColor\">2,600</text><text x=\"34\" y=\"163\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">9月</text><rect x=\"38\" y=\"152\" width=\"52.3\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"90.3\" y=\"152\" width=\"78.5\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"168.8\" y=\"152\" width=\"36.6\" height=\"13\" style=\"fill:var(--good);fill-opacity:0.55;stroke:var(--good)\" stroke-width=\"0.8\"/><rect x=\"207.4\" y=\"152\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"209.4\" y=\"163\" font-size=\"10.5\" style=\"fill:currentColor\">3,200</text><text x=\"34\" y=\"182\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">10月</text><rect x=\"38\" y=\"171\" width=\"62.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"100.8\" y=\"171\" width=\"115.1\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"217.8\" y=\"171\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"219.8\" y=\"182\" font-size=\"10.5\" style=\"fill:currentColor\">3,400</text><text x=\"34\" y=\"201\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">11月</text><rect x=\"38\" y=\"190\" width=\"68.0\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"106.0\" y=\"190\" width=\"136.0\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"244.0\" y=\"190\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"246.0\" y=\"201\" font-size=\"10.5\" style=\"fill:currentColor\">3,900</text><text x=\"34\" y=\"220\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">12月</text><rect x=\"38\" y=\"209\" width=\"62.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"100.8\" y=\"209\" width=\"146.5\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"247.2\" y=\"209\" width=\"10.5\" height=\"13\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 2\"/><rect x=\"259.7\" y=\"209\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"261.7\" y=\"220\" font-size=\"10.5\" style=\"fill:currentColor\">4,000</text><text x=\"34\" y=\"239\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">1月</text><rect x=\"38\" y=\"228\" width=\"52.3\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"90.3\" y=\"228\" width=\"156.9\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"247.2\" y=\"228\" width=\"31.4\" height=\"13\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 2\"/><rect x=\"280.6\" y=\"228\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"282.6\" y=\"239\" font-size=\"10.5\" style=\"fill:currentColor\">4,000</text><text x=\"34\" y=\"258\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">2月</text><rect x=\"38\" y=\"247\" width=\"52.3\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"90.3\" y=\"247\" width=\"156.9\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"247.2\" y=\"247\" width=\"47.1\" height=\"13\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 2\"/><rect x=\"296.3\" y=\"247\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"298.3\" y=\"258\" font-size=\"10.5\" style=\"fill:currentColor\">4,000</text><text x=\"34\" y=\"277\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3月</text><rect x=\"38\" y=\"266\" width=\"62.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"100.8\" y=\"266\" width=\"146.5\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"247.2\" y=\"266\" width=\"52.3\" height=\"13\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 2\"/><rect x=\"301.5\" y=\"266\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"303.5\" y=\"277\" font-size=\"10.5\" style=\"fill:currentColor\">4,000</text><path d=\"M247.2 54L247.2 285\" style=\"stroke:var(--drop)\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\" fill=\"none\"/><path d=\"M38 54L38 285\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"3\" y=\"303\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">12〜3月の点線の枠は、所定の時間を超えた計2,700時間</text><text x=\"3\" y=\"317\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">（標準品の上位品目）。これを6〜9月に移すと、</text><text x=\"3\" y=\"331\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">6〜9月にはなお計4,200時間の空きが残る。</text></svg>\n【図】形も数もほぼ変わらない上位20品目を選ぶのは売れ残りを避けるため。置き場は、一部しか使っていない古い倉庫（第2段落）。\n・**別の答え方**：計画に「急ぎの特注品を受ける余地を週の計画に残す」「販売会社から年間の注文の見通しを集める」。統制に「塗装課の前に製品が並んだら、余力のある課から研磨などを応援する（余力管理）」。\n【ひっかけ注意】課題の欄に「工場長の経験に頼っている」のような今の悪い状態（問題点）を書かない。進み具合の確認や部材の置き場は統制で、計画の欄に書かない。図面の承認の遅れは製造部の外の話（第3問）。乾燥棚を増やす・人を雇うは能力を足す手で、計画と統制の課題の中心ではない。\n【2次】j3.prod.plan|生産計画と生産統制\n【2次】j3.prod.flow|ボトルネック・段取りと納期\n【1次】unei.1.2.9|スケジューリング（日程計画・PERT・負荷計画）\n【1次】unei.1.2.10|生産統制（現品・余力・進捗管理）"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 20,
+   "qtext": "C社では、特注品の受注から製造部が製造に着手するまでに時間がかかり、着手が予定より遅れる案件が出ている。設計担当の増員以外の方法で、この期間を短くするために営業部が取るべき対応策を、中小企業診断士として120字以内で助言せよ。",
+   "ask": "設問文の前提：特注品は、受注してから製造部が作り始めるまでが長く、遅れる案件もある。設計担当を増やす以外のやり方で、その期間を縮めるための営業部の対応策の助言。120字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "対応策",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "営業担当は標準品を基にした仕様の確認表で扉の向きや金具、棚の高さ等を打合せの場で決め、問い合わせと描き直しを減らす。設計担当は過去の図面データを品目別に整理して共有し、標準品の図面を流用して寸法を変える。これで承認を早め着手を前倒しする。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "確認表で打合せの場で仕様を決める",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "問い合わせと描き直しを減らす",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "図面データを整理して共有する",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "標準品の図面を流用し寸法を変える",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "承認を早め着手を前倒しする",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     4,
+     "特注品は工事の一部として受け、納期は工事の日程。約7割は標準品の形がもと"
+    ],
+    [
+     8,
+     "手書きのメモで設計担当へ。CADは2010年から。図面は57歳の社員がすべて確かめる"
+    ],
+    [
+     9,
+     "図面は案件ごとに新しく描き、データは各自のパソコン。平均3回の描き直し"
+    ]
+   ],
+   "aim": "特注品の受注から製造部の着手までの期間を短くするため、設計担当の増員以外の方法で、営業部が取るべき対応策を助言する力をみる。",
+   "e": "・**題意**：特注品の受注から製造部の着手までを短くする、営業部の対応策（120字）。条件は「設計担当の増員以外」。営業部には営業担当6名と設計担当2名がいるので、両方の動きを書く。\n・**組み立て**：遅れの原因を、打合せ（手書きのメモに項目が抜け、顧客への問い合わせと平均3回の描き直し）と、設計（特注品の7割は標準品の形がもと＝第4段落なのに、図面を毎回新しく描く＝第9段落。データが各自のパソコンにあり探しにくい）に分け、それぞれに対応策を当てる→効果（承認が早まり、着手が前に出る）。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 319\" role=\"img\" aria-label=\"図1　受注から出荷までの流れと担当\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図1　受注から出荷までの流れと担当</text><rect x=\"2.0\" y=\"29\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.7\" y=\"60.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">受注</text><text x=\"54.7\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">営業担当6名</text><rect x=\"127.3\" y=\"29\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"53.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">設計・承認</text><text x=\"180.0\" y=\"67.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">設計担当2名</text><text x=\"180.0\" y=\"81.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（特注品だけ）</text><rect x=\"252.7\" y=\"29\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"305.3\" y=\"60.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">木取り</text><text x=\"305.3\" y=\"74.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">木取り課3名</text><rect x=\"2.0\" y=\"121\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.7\" y=\"138.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">加工</text><text x=\"54.7\" y=\"152.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">加工課8名</text><text x=\"54.7\" y=\"166.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（NCルーター</text><text x=\"54.7\" y=\"180.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">2台と手作業）</text><rect x=\"127.3\" y=\"121\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"152.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">組立</text><text x=\"180.0\" y=\"166.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">組立課6名</text><rect x=\"252.7\" y=\"121\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"305.3\" y=\"138.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">塗装</text><text x=\"305.3\" y=\"152.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">塗装課5名</text><text x=\"305.3\" y=\"166.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（塗る・乾かす・</text><text x=\"305.3\" y=\"180.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">研磨を3回）</text><rect x=\"2.0\" y=\"213\" width=\"105.3\" height=\"68\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.7\" y=\"230.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">検査・梱包・出荷</text><text x=\"54.7\" y=\"244.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">出荷課3名</text><text x=\"54.7\" y=\"258.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（特注品は</text><text x=\"54.7\" y=\"272.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">据付まで）</text><path d=\"M109.3 63.0 L125.3 63.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M125.3 63.0L119.9 65.4L119.9 60.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.7 63.0 L250.7 63.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M250.7 63.0L245.2 65.4L245.2 60.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M305.3 98 L305.3 109.0 L54.7 109.0 L54.7 119\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M54.7 119L52.2 113.5L57.1 113.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M109.3 155.0 L125.3 155.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M125.3 155.0L119.9 157.4L119.9 152.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.7 155.0 L250.7 155.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M250.7 155.0L245.2 157.4L245.2 152.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M305.3 190 L305.3 201.0 L54.7 201.0 L54.7 211\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M54.7 211L52.2 205.5L57.1 205.5Z\" style=\"fill:currentColor;stroke:none\"/><text x=\"3\" y=\"299\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">標準品は、受注のあと設計を通らずに木取りへ進む。</text><text x=\"3\" y=\"313\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">製造部の5つの課は工場長が統括する。</text></svg>\n【図】与件の図1。第3問は、製造部の手前の「受注」と「設計・承認」の箱の話。製造部の中の計画と統制は第2問で書く。\n・**別の答え方**：「図面の確認を57歳の社員1人に頼らず、確認の項目を決めて若手と分担する」「木取り表をCADのデータから作る」「10〜12月に重なる案件は、受注の段階で打合せを早めに始める」。\n【ひっかけ注意】「CADを導入する」は誤り（2010年に導入済み）。設計担当を増やすのは条件の外。設計を社外に頼む案は、条件の外とは言い切れないが与件に根拠がなく、打合せの抜けも残る。着手した後の工程の進め方（第2問）を書かない。\n【2次】j3.link.design|設計・開発と営業の連携\n【1次】unei.1.2.4|製品開発・製品設計（VA/VE・コンカレントエンジニアリング）\n【1次】unei.1.2.2|生産技術・情報システム（ERP・SCM・FA）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 30,
+   "qtext": "C社社長は、施設に納めた家具の修理と再塗装を、有料の事業として始めることを考えている。この事業に取り組むべきか否かを、その理由とともに示し、あわせて事業を進める際の留意点を生産面の観点から、中小企業診断士として140字以内で助言せよ。",
+   "ask": "設問文の前提：社長は、納入した家具の修理と再塗装を、料金をとる事業として始めたい。取り組むか否かとその理由、事業を進めるときの生産面の留意点の助言。140字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "可否・理由・留意点",
+     "limit": 140
+    }
+   ],
+   "model": {
+    "a": "取り組むべきである。依頼が5年で倍増し、研磨して塗り重ねられる塗装と熟練の技能、納入先の記録と図面データを生かせ、図2で余力のある夏に施設の夏休みの作業を受けられるため。留意点は、作業を閑散期に集め繁忙期の生産を妨げないこと、修理の手順を標準化し若手に技能を移すことである。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "取り組むべき・依頼の倍増",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "塗り重ねられる塗装と熟練の技能",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "納入先の記録と図面データ",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "夏の余力と施設の夏休みが合う",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "作業を閑散期に集め繁忙期を守る",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "手順を標準化し若手に技能を移す",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     6,
+     "傷を研磨して塗り重ねられる表面。60代の2名は手一杯で、若手に教える時間がない"
+    ],
+    [
+     11,
+     "図2：6〜9月は仕事が少なく、作業者は清掃や点検に回る"
+    ],
+    [
+     14,
+     "依頼は年50件ほどで5年前の2倍。夏休みの作業の希望。納入先と図面の記録が残る"
+    ],
+    [
+     15,
+     "改修して使い続ける施設、買い替えずに長く使いたい声、社長の考え"
+    ]
+   ],
+   "aim": "納入した家具の修理と再塗装の事業について、取り組むべきか否かとその理由、生産面の留意点を、図2や他の設問と矛盾なく助言する力をみる。",
+   "e": "・**題意**：納入した家具を直して塗り直す仕事を、料金をとる事業として始めることについて、①取り組むべきか否か、②その理由、③生産面の留意点の3つを140字で（30点）。\n・**組み立て**：判断（取り組むべき）→理由（需要：依頼が5年で2倍、改修して長く使う施設／資源：塗り重ねられる表面、60代の2名の技能、納入先と図面の記録／時期：施設の夏休みと図2の6〜9月の空きが重なる）→留意点（繁忙期の生産を妨げない、2名だけに頼らない）。\n**夏の空きは足りるか**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 337\" role=\"img\" aria-label=\"12〜3月の超えた分を6〜9月に先に作る（目安）\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">12〜3月の超えた分を6〜9月に先に作る（目安）</text><rect x=\"3\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"1\"/><text x=\"19\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">標準品</text><rect x=\"62.5\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"1\"/><text x=\"78.5\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">特注品</text><rect x=\"122.0\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:var(--good);fill-opacity:0.55;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"138.0\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">先に作る分</text><rect x=\"202.5\" y=\"27\" width=\"12\" height=\"10\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 2\"/><text x=\"218.5\" y=\"36.5\" font-size=\"10.5\" style=\"fill:currentColor\">移した分</text><text x=\"247.2\" y=\"50\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:var(--drop)\">所定の時間 4,000</text><text x=\"34\" y=\"68\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">4月</text><rect x=\"38\" y=\"57\" width=\"73.2\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"111.2\" y=\"57\" width=\"94.2\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"207.4\" y=\"57\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"209.4\" y=\"68\" font-size=\"10.5\" style=\"fill:currentColor\">3,200</text><text x=\"34\" y=\"87\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">5月</text><rect x=\"38\" y=\"76\" width=\"62.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"100.8\" y=\"76\" width=\"83.7\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"186.5\" y=\"76\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"188.5\" y=\"87\" font-size=\"10.5\" style=\"fill:currentColor\">2,800</text><text x=\"34\" y=\"106\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">6月</text><rect x=\"38\" y=\"95\" width=\"52.3\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"90.3\" y=\"95\" width=\"73.2\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"163.5\" y=\"95\" width=\"36.6\" height=\"13\" style=\"fill:var(--good);fill-opacity:0.55;stroke:var(--good)\" stroke-width=\"0.8\"/><rect x=\"202.2\" y=\"95\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"204.2\" y=\"106\" font-size=\"10.5\" style=\"fill:currentColor\">3,100</text><text x=\"34\" y=\"125\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">7月</text><rect x=\"38\" y=\"114\" width=\"47.1\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"85.1\" y=\"114\" width=\"68.0\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"153.1\" y=\"114\" width=\"36.6\" height=\"13\" style=\"fill:var(--good);fill-opacity:0.55;stroke:var(--good)\" stroke-width=\"0.8\"/><rect x=\"191.7\" y=\"114\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"193.7\" y=\"125\" font-size=\"10.5\" style=\"fill:currentColor\">2,900</text><text x=\"34\" y=\"144\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">8月</text><rect x=\"38\" y=\"133\" width=\"41.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"79.8\" y=\"133\" width=\"62.8\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"142.6\" y=\"133\" width=\"31.4\" height=\"13\" style=\"fill:var(--good);fill-opacity:0.55;stroke:var(--good)\" stroke-width=\"0.8\"/><rect x=\"176.0\" y=\"133\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"178.0\" y=\"144\" font-size=\"10.5\" style=\"fill:currentColor\">2,600</text><text x=\"34\" y=\"163\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">9月</text><rect x=\"38\" y=\"152\" width=\"52.3\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"90.3\" y=\"152\" width=\"78.5\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"168.8\" y=\"152\" width=\"36.6\" height=\"13\" style=\"fill:var(--good);fill-opacity:0.55;stroke:var(--good)\" stroke-width=\"0.8\"/><rect x=\"207.4\" y=\"152\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"209.4\" y=\"163\" font-size=\"10.5\" style=\"fill:currentColor\">3,200</text><text x=\"34\" y=\"182\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">10月</text><rect x=\"38\" y=\"171\" width=\"62.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"100.8\" y=\"171\" width=\"115.1\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"217.8\" y=\"171\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"219.8\" y=\"182\" font-size=\"10.5\" style=\"fill:currentColor\">3,400</text><text x=\"34\" y=\"201\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">11月</text><rect x=\"38\" y=\"190\" width=\"68.0\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"106.0\" y=\"190\" width=\"136.0\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"244.0\" y=\"190\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"246.0\" y=\"201\" font-size=\"10.5\" style=\"fill:currentColor\">3,900</text><text x=\"34\" y=\"220\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">12月</text><rect x=\"38\" y=\"209\" width=\"62.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"100.8\" y=\"209\" width=\"146.5\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"247.2\" y=\"209\" width=\"10.5\" height=\"13\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 2\"/><rect x=\"259.7\" y=\"209\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"261.7\" y=\"220\" font-size=\"10.5\" style=\"fill:currentColor\">4,000</text><text x=\"34\" y=\"239\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">1月</text><rect x=\"38\" y=\"228\" width=\"52.3\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"90.3\" y=\"228\" width=\"156.9\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"247.2\" y=\"228\" width=\"31.4\" height=\"13\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 2\"/><rect x=\"280.6\" y=\"228\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"282.6\" y=\"239\" font-size=\"10.5\" style=\"fill:currentColor\">4,000</text><text x=\"34\" y=\"258\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">2月</text><rect x=\"38\" y=\"247\" width=\"52.3\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"90.3\" y=\"247\" width=\"156.9\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"247.2\" y=\"247\" width=\"47.1\" height=\"13\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 2\"/><rect x=\"296.3\" y=\"247\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"298.3\" y=\"258\" font-size=\"10.5\" style=\"fill:currentColor\">4,000</text><text x=\"34\" y=\"277\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3月</text><rect x=\"38\" y=\"266\" width=\"62.8\" height=\"13\" style=\"fill:currentColor;fill-opacity:0.42;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"100.8\" y=\"266\" width=\"146.5\" height=\"13\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:currentColor\" stroke-width=\"0.8\"/><rect x=\"247.2\" y=\"266\" width=\"52.3\" height=\"13\" style=\"fill:none;stroke:currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 2\"/><rect x=\"301.5\" y=\"266\" width=\"36.0\" height=\"13\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"303.5\" y=\"277\" font-size=\"10.5\" style=\"fill:currentColor\">4,000</text><path d=\"M247.2 54L247.2 285\" style=\"stroke:var(--drop)\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\" fill=\"none\"/><path d=\"M38 54L38 285\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"3\" y=\"303\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">12〜3月の点線の枠は、所定の時間を超えた計2,700時間</text><text x=\"3\" y=\"317\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">（標準品の上位品目）。これを6〜9月に移すと、</text><text x=\"3\" y=\"331\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">6〜9月にはなお計4,200時間の空きが残る。</text></svg>\n【図】第2問で上位品目を6〜9月に先に作っても、空きは計4,200時間残る。今の修理（年50件、1件2名で半日〜1日＝計400〜800時間ほど）が2倍になっても、時間の総量は収まる（目安）。先に作る標準品は若手とNCで作れるので、60代の2名は修理に回りやすい。\n・**2名の日数**：今の修理は60代の2名の組だけで回しており、年25〜50日かかる。依頼が2倍になると50〜100日で、6〜9月の稼働日（80日）を超えうる。施設の夏休みはその一部でしかない。時間の総量より2名の手が先に足りなくなるので、手順の標準化と若手への技能の移転を留意点に入れる。\n・**別の答え方**：判断は「取り組むべき」が与件の流れ（社長の考え、依頼の倍増、改修して長く使う施設の増加）に沿う。「取り組むべきでない」は、2名に頼る今の体制を理由にしても、社長の考えや需要の伸びと合わず、点は伸びにくい。その不安は、可否ではなく留意点（手順の標準化、若手の育成）で書く。ほかの留意点：受注台帳と図面のデータで納入した品目を調べ、金具や部材を前もってそろえる、日報で修理の作業時間を記録して料金の基準にする、施設での作業と工場への引き取りを分ける、繁忙期の依頼は夏まで待ってもらう。\n【ひっかけ注意】判断だけで終わらせず、理由と留意点の両方を書く。留意点は生産面（販促や料金の決め方だけを書かない）。夏の空きの使い方を第2問の先行生産と矛盾させない。60代の2名だけで回す案は、第1問の弱みをそのままにする。\n【2次】j3.strat.future|新規事業と今後の戦略\n【2次】j3.prod.skill|作業の標準化と技能の継承\n【1次】unei.1.3.1|作業管理（標準作業・標準時間・多能工化）"
+  }
+ ]
+}

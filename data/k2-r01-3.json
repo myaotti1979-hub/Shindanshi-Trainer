@@ -1,0 +1,389 @@
+{
+ "id": "k2-r01-3",
+ "y": 1,
+ "j": 3,
+ "theme": "金属熱処理と機械加工：量産の受託と新工場の計画",
+ "gist": [
+  "金属部品の熱処理と機械加工、40名・4部門",
+  "熱処理は設備と技術が要り、外注されやすい",
+  "創業から熱処理専業で、他社の部品を受託",
+  "前工程も頼まれ、設計（2名）と機械加工を設置",
+  "機械加工は多品種少量の受注生産で売上に寄与",
+  "約10年前にX社と取引、専用熱処理で売上2割",
+  "X社の内外作の見直しで、加工の移管が浮上",
+  "工場は2棟、汎用機を機能別に並べ段取り短く",
+  "熱処理は技能士のベテラン、加工は個人の技能",
+  "加工→熱処理の順、両部門が月ごとに日程計画",
+  "材料は計画の確定ごとに発注、在庫は受注分",
+  "受託は10種×約5工程、初の本格量産で量は約2倍",
+  "X社がかんばんを提案、内示3か月前・3日前確定",
+  "引取方式はX社品だけ、他は今の計画と差立て",
+  "敷地内に新工場、社長方針4項目と検討チーム"
+ ],
+ "lesson": [
+  "第1問は事業の変遷を理解したうえでの強み。変遷の段階（熱処理専業 → 設計・機械加工を加える → X社の自動車部品）ごとに、身につけたものを強みにする。今の出来事（機械加工の移管の計画）は強みではない。",
+  "第2問は効果とリスクの両面。同じ事実（初の本格的な量産、量が約2倍、加工から熱処理まで社内）に良い面と困る面がある。生産面に絞り、売上の依存は書くなら操業の話にする。",
+  "第3問は、設問1が工場の形（設備・配置・作業・人）を社長方針の4項目に沿って、設問2が生産管理（計画・材料・在庫・指示）を、今の受注ロット生産と内示・かんばんの差から書く。同じ論点を2つの設問に重ねない。",
+  "第4問は新工場が動いた後の時点。方針①（X社以外の量産も）と第1問の強みを結び、新しい顧客で稼働を保ち、受託で高まるX社への依存を抑える。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 20,
+   "ask": "事業がどう移り変わってきたか（事業の変遷）を踏まえたC社の強み。1欄で80字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "強み",
+     "limit": 80
+    }
+   ],
+   "model": {
+    "a": "熱処理専業で培った素材・形状に応じた熱処理技術と技能士による品質、設計から機械加工・熱処理までの一貫受注体制、X社の増産に専用工程で応えた自動車部品の実績。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "熱処理専業で培った熱処理の技術",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "技能士のベテランによる品質",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "設計から機械加工・熱処理まで一貫受注",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "X社の増産に応えた自動車部品の実績",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     2,
+     "熱処理は製品の品質を支える基盤の技術。設備の投資の負担が大きく、素材や形状ごとの温度の管理などの技術の蓄積も要るので、一般の金属加工業は外注しがち"
+    ],
+    [
+     3,
+     "創業から熱処理だけを手がけ、産業機械・建設機械の部品やネジ・歯車などの熱処理を請け負ってきた"
+    ],
+    [
+     4,
+     "前工程の機械加工もまとめて頼まれるようになり、設計部門（2名。顧客の製品仕様を社内の加工図面にする）と機械加工部門を持った"
+    ],
+    [
+     5,
+     "機械加工は多品種少量の受注生産で、受注が徐々に増え売上を伸ばした（別の答え）"
+    ],
+    [
+     6,
+     "約10年前に工業会の商談会でX社と知り合い、自動車部品の熱処理の取引が始まった。X社の増産に合わせて自動車部品向けの専用の熱処理工程を増やし、X社は売上の約20％"
+    ],
+    [
+     9,
+     "熱処理は、指示された条件のほか材料の形や材質で温度と速度を細かく調整する。技能検定に合格したベテランの技能士が中心となって品質を保つ"
+    ],
+    [
+     10,
+     "機械加工を伴う受注は、材料の調達 → 機械加工 → 熱処理 → 出荷検査の順に社内で流れる"
+    ]
+   ],
+   "shushi": "金属熱処理業として創業してから事業を広げてきた経緯をつかみ、C社の強みを分析する力をみる。",
+   "e": "・**題意**：C社の事業の変遷を踏まえた強みを80字（1欄）。出題の趣旨は、熱処理業として創業してから事業を広げた経緯をつかんだうえでの、強みの分析。\n・**組み立て**：変遷の段階ごとに、何を身につけたかを拾う。①創業からの熱処理専業 → 熱処理の技術と技能士による品質、②前工程の依頼に応えて設計・機械加工を加えた → 設計から熱処理までの一貫受注、③X社の増産に専用の工程で応えた → 自動車部品の熱処理の実績。80字なので3つを名詞でまとめる。\n**事業の変遷と強み**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 318\" role=\"img\" aria-label=\"事業の変遷と強み\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"31.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">時期</text><text x=\"147.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">事業の変化（与件の要約）</text><text x=\"296.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">強み（解答例）</text><text x=\"6\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">創業から</text><text x=\"68\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">熱処理だけを請け負う。</text><text x=\"68\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">熱処理は設備の負担と</text><text x=\"68\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">温度管理などの技術が要り、</text><text x=\"68\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">ほかの金属加工業は外注しがち</text><text x=\"238\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">①熱処理の技術と、</text><text x=\"238\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">技能士による品質</text><path d=\"M1 91.0L359 91.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">その後</text><text x=\"68\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">前工程の機械加工も頼まれ、</text><text x=\"68\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">設計（2名）</text><text x=\"68\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">と機械加工の部門を持った</text><text x=\"238\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">②設計から機械加工・</text><text x=\"238\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">熱処理までの一貫受注</text><path d=\"M1 143.6L359 143.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">その後</text><text x=\"68\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">機械加工は多品種少量の</text><text x=\"68\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">受注生産。受注が増え、</text><text x=\"68\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">売上を伸ばした</text><text x=\"238\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">別の答え（汎用機で</text><text x=\"238\" y=\"181.5\" font-size=\"11\" style=\"fill:currentColor\">多品種少量に応える）</text><path d=\"M1 196.2L359 196.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"241.7\" font-size=\"11\" style=\"fill:currentColor\">約10年前</text><text x=\"68\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">商談会でX社と知り合い、</text><text x=\"68\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">自動車部品の熱処理の取引へ。</text><text x=\"68\" y=\"241.7\" font-size=\"11\" style=\"fill:currentColor\">X社の増産に合わせて</text><text x=\"68\" y=\"256.9\" font-size=\"11\" style=\"fill:currentColor\">専用の工程を増やし、</text><text x=\"68\" y=\"272.1\" font-size=\"11\" style=\"fill:currentColor\">X社は売上の約2割</text><text x=\"238\" y=\"234.1\" font-size=\"11\" style=\"fill:currentColor\">③自動車部品の</text><text x=\"238\" y=\"249.3\" font-size=\"11\" style=\"fill:currentColor\">熱処理の実績</text><path d=\"M1 279.2L359 279.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"301.9\" font-size=\"11\" style=\"fill:currentColor\">今</text><text x=\"68\" y=\"294.3\" font-size=\"11\" style=\"fill:currentColor\">X社が内外作を見直し、</text><text x=\"68\" y=\"309.5\" font-size=\"11\" style=\"fill:currentColor\">機械加工もC社へ移す計画</text><text x=\"238\" y=\"294.3\" font-size=\"11\" style=\"fill:currentColor\">強みではない</text><text x=\"238\" y=\"309.5\" font-size=\"11\" style=\"fill:currentColor\">（第2問以降の前提）</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M62 0L62 315.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M232 0L232 315.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"315.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の順に並べた（要約）。最後の行は今の出来事で、第2問以降の前提になる。\n・**別の答え方**：「段取りの短い汎用機で多品種少量の機械加工に応える力」「輸送用・産業・建設機械にまたがる顧客」「X社との取引の広がり（信頼関係）」。\n【ひっかけ注意】X社から機械加工の移管を求められていることは今の出来事（機会）で、強みそのものではない。書くなら、それを生んだ実績（増産に専用の工程で応えた）として書く。熱処理が外注されやすいのも業界の事情で、C社の強みはそれを担える技術。\n【2次】j3.over.company|与件のC社の姿と生産の形\n【1次】kigyo.1.1.5|内部環境分析（VRIO）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 20,
+   "ask": "X社から依頼された機械加工の受託生産を引き受けた場合に、C社の生産面に生じる効果とリスク（両方）。100字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "効果とリスク",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "効果は、初の本格的な量産で量産加工の技術を蓄積でき、加工から熱処理まで一貫して工程と品質を管理できる事。リスクは、生産量の倍増で設備と人員が不足し、個人の技能に頼る体制では量産の品質が安定しない事。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "効果：量産加工の技術の蓄積",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "効果：加工から熱処理まで一貫で管理",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "リスク：生産量倍増で設備・人員が不足",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "リスク：個人の技能頼みで品質が不安定",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     6,
+     "X社はすでに売上の約20％（別の答え：X社の増減の影響）"
+    ],
+    [
+     8,
+     "今の機械加工工場は、多品種少量の受注に合わせた汎用機を機能別に配置"
+    ],
+    [
+     9,
+     "機械加工の品質は、汎用機に慣れた作業者の個人の技能で保たれている"
+    ],
+    [
+     10,
+     "機械加工を伴う受注は加工の後に熱処理。今は両部門が別々に計画し、工程の順と日程を合わせている"
+    ],
+    [
+     12,
+     "寸法・形状の違う10種類の部品で、各約5工程の機械加工。C社には初の本格的な量産で、機械加工部門の生産量は今の約2倍になる見込み"
+    ],
+    [
+     13,
+     "内示は納品の3か月前に部品ごと、外注かんばんで3日前に確定（別の答え）"
+    ],
+    [
+     15,
+     "今の機械加工の工程能力では足りず、設備の増強が要る。社長方針④は、人材の採用が難しいので新工場の採用を最小限にする"
+    ]
+   ],
+   "shushi": "X社の新しい受託生産を引き受けた場合に、C社の生産面に生じる効果とリスクを分析する力をみる。",
+   "e": "・**題意**：X社の機械加工を受託したときの、生産面の効果とリスクを100字。両方を書く。出題の趣旨も、生産面での効果とリスクの分析。\n・**組み立て**：受託の中身（10種類・各約5工程、初の本格的な量産、機械加工の量が今の約2倍、X社品を加工から熱処理まで社内で）を、良くなる面と困る面に分ける。効果は技術（量産加工が身につく）と管理（工程と品質を一貫してみる）、リスクは量（設備と人員の不足）と質（個人の技能頼みの品質）。\n**同じ事実の効果とリスク**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"同じ事実の効果とリスク\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"48.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実</text><text x=\"160.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">効果（良くなる）</text><text x=\"292.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">リスク（困る）</text><text x=\"6\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">初めての</text><text x=\"6\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">本格的な量産</text><text x=\"102\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">量産加工の</text><text x=\"102\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">技術が身につく</text><text x=\"230\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">量産の経験がない。</text><text x=\"230\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">個人の技能頼みでは</text><text x=\"230\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">品質が安定しない</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">X社品を加工から</text><text x=\"6\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">熱処理まで</text><text x=\"6\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">社内で</text><text x=\"102\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">工程の順・</text><text x=\"102\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">日程と品質を</text><text x=\"102\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">一貫して管理できる</text><text x=\"230\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">（別の答え）</text><text x=\"230\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">今の受注品と、計画や</text><text x=\"230\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">人の取り合いになる</text><path d=\"M1 128.4L359 128.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"151.1\" font-size=\"11\" style=\"fill:currentColor\">機械加工の</text><text x=\"6\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">量が今の約2倍</text><text x=\"102\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">（別の答え）</text><text x=\"102\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">設備の稼働が上がり、</text><text x=\"102\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">量産で効率が上がる</text><text x=\"230\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">今の工程能力では</text><text x=\"230\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">足りない。</text><text x=\"230\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">人も採りにくい</text><path d=\"M1 181.0L359 181.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">X社品の</text><text x=\"6\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">比率が上がる</text><text x=\"102\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">（別の答え）内示で</text><text x=\"102\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">先の生産量が見える</text><text x=\"230\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">（別の答え）X社の</text><text x=\"230\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">増減で操業が左右される</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M96 0L96 217.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M224 0L224 217.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"217.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の事実ごとに、良くなる面と困る面を並べた。（別の答え）は字数の都合で解答例に入れなかったもの。\n・**別の答え方**：効果「機械加工の量が増え、設備の稼働と量産の効率が上がる」「内示で先の生産量が見え、計画を立てやすい」。リスク「量産品と多品種少量の受注品が混ざり、計画や人の取り合いで今の受注品が遅れる」「3日前に確定するかんばんに応えられず欠品する」。\n【ひっかけ注意】「X社への売上の依存が高まる」は販売面のリスク。生産面で書くなら「X社の生産の増減で操業が左右される」のように工場の話にする。「新工場を建てる」などの策は第3問で書き、第2問は受託で起きることを書く。\n【2次】j3.strat.answer|解答の組み立て\n【1次】unei.1.2.5|生産方式"
+  },
+  {
+   "k": "q3a",
+   "h": "第3問（設問1）",
+   "dai": 3,
+   "pts": 20,
+   "ask": "第3問の前提：X社から求められた新しい受託生産を実現するための、C社の対応。設問1は、社長が示した新工場の方針（与件の4項目）に沿って、量産の機械加工で生産性を上げる新工場の在り方。120字以内。配点は第3問で計40点（設問ごとの内訳は示されていない。20点は目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "新工場の在り方",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "工程計画を先に行い、10種の部品を類似工程でまとめ工程順に設備を並べ、段取り替えの容易なNC機を選び他社の量産品にも使える工場にする。作業標準書と治具で品質を作り込み、多台持ちで1人当たりの生産性を高め、標準作業の教育で早期に稼働させる。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "専用化せず他社の量産品にも使える設備",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "類似部品をまとめ工程順に配置",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "標準書と治具で技能に頼らず品質",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "多台持ちで1人当たりの生産性",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "標準作業の教育で早期稼働",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     8,
+     "今の機械加工工場は、多品種少量向けに汎用機を機能別に配置"
+    ],
+    [
+     9,
+     "今の加工の品質は、汎用機に慣れた作業者の個人の技能頼み"
+    ],
+    [
+     12,
+     "10種類の部品は寸法・形状が違い、各約5工程。旋盤・フライス盤・研削盤・マシニングセンタなどが要る"
+    ],
+    [
+     15,
+     "方針①：X社の部品だけの専用機・専用ラインにせず、将来はX社向け以外の量産の機械加工もできる工場にする"
+    ],
+    [
+     15,
+     "方針②：作業者の技能に頼らず、作業を標準化して加工の品質を保つ"
+    ],
+    [
+     15,
+     "方針③：作業の設計や工程の配置の設計などの工程計画を進めて1人当たりの生産性を高め、その後に最適な設備を選ぶ"
+    ],
+    [
+     15,
+     "方針④：人材の採用が難しいので新工場の採用は最小限にし、作業方法を教えて早く稼働させる"
+    ]
+   ],
+   "shushi": "社長の方針に沿って、新しい受託生産のための新工場をどうつくるかを助言する力をみる。",
+   "e": "・**題意**：X社の新しい受託生産に向けた対応のうち、社長方針（4項目）に沿って、量産の生産性を高める新工場の在り方を120字。出題の趣旨も、方針に基づく新工場の在り方の助言。\n・**組み立て**：方針の4項目に1つずつ応える。①専用化しない → 段取り替えの容易なNC機で他社の量産品にも使う、②技能に頼らない → 作業標準書と治具で品質を作り込む、③工程計画を先に → 類似の部品をまとめて工程順に設備を並べ、多台持ちで1人当たりの生産性を上げ、その後で設備を選ぶ、④採用は最小限 → 標準作業を教えて早く立ち上げる。\n**社長方針と新工場の在り方**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" role=\"img\" aria-label=\"社長方針と新工場の在り方\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"46.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">社長方針</text><text x=\"150.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今の機械加工工場</text><text x=\"284.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">新工場の在り方（解答例）</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">①X社専用の</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">機械・</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">ラインにしない</text><text x=\"98\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">汎用の旋盤・</text><text x=\"98\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">フライス盤・研削盤</text><text x=\"214\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">段取り替えの容易な</text><text x=\"214\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">NC機を選び、</text><text x=\"214\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">他社の量産品にも使う</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">②技能に頼らず</text><text x=\"6\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">作業を標準化</text><text x=\"98\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">品質は、汎用機に</text><text x=\"98\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">慣れた作業者の</text><text x=\"98\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">個人の技能頼み</text><text x=\"214\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">作業標準書と治具で</text><text x=\"214\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">品質を作り込む</text><path d=\"M1 128.4L359 128.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">③工程計画を</text><text x=\"6\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">先に、</text><text x=\"6\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">設備は後で</text><text x=\"98\" y=\"151.1\" font-size=\"11\" style=\"fill:currentColor\">設備を機能別に配置</text><text x=\"98\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">（多品種少量向け）</text><text x=\"214\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">類似の部品をまとめて</text><text x=\"214\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">工程順に並べ、多台持ちで</text><text x=\"214\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">1人当たりの生産性を高める</text><path d=\"M1 181.0L359 181.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">④採用は</text><text x=\"6\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">最小限、</text><text x=\"6\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">教育で早期稼働</text><text x=\"98\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">人材の採用が難しい</text><text x=\"214\" y=\"203.7\" font-size=\"11\" style=\"fill:currentColor\">標準作業を教え、少ない</text><text x=\"214\" y=\"218.9\" font-size=\"11\" style=\"fill:currentColor\">人数で早く立ち上げる</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M92 0L92 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M208 0L208 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"232.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】今の機械加工工場（多品種少量向け）と比べた。方針③の順（工程計画の後に設備を選ぶ）も答えに入れた。\n・**別の答え方**：「熱処理の工程への運搬が短い配置」「段取りの外段取り化と治具の共通化」「多能工を育て、少ない人員を工程の間で融通する」。\n【ひっかけ注意】X社の部品だけの専用ライン、設備を先に決めてからの配置、多くの人を採って立ち上げる案は、方針（①③④）に反する。内示・かんばんへの対応（計画・材料・在庫）は設問2で書き、設問1は工場の形（設備・配置・作業・人）に絞る。\n【2次】j3.prod.skill|作業の標準化と技能の継承\n【1次】unei.1.4.4|工場計画（SLP・レイアウト）\n【1次】unei.1.3.1|作業管理（標準作業・標準時間・多能工化）"
+  },
+  {
+   "k": "q3b",
+   "h": "第3問（設問2）",
+   "dai": 3,
+   "pts": 20,
+   "ask": "第3問の前提は設問1と同じ。設問2は、X社との間で外注かんばんを使う後工程引取方式を作り、運用していくために、これまで受注ロット生産だったC社が、生産管理の面で検討すべきこと。140字以内。配点は第3問で計40点（設問ごとの内訳は示されていない。20点は目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "生産管理の検討事項",
+     "limit": 140
+    }
+   ],
+   "model": {
+    "a": "検討事項は、内示に基づく部品別の月次生産計画と設備・要員の負荷調整、月ごとの見直しへの対応、内示による材料の先行手配と商社との契約見直し、3日前確定に即納する完成品の在庫基準、引取分を加工と熱処理へ補充指示する方法とロットの同期、従来品と区分した管理である。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "内示で月次計画・負荷を決め毎月見直す",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "内示で材料を先行手配・契約見直し",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "即納のための完成品の在庫基準",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "引取分の補充指示と加工・熱処理の同期",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "従来品と区分した管理",
+     "w": 2
+    }
+   ],
+   "basis": [
+    [
+     8,
+     "熱処理は炉ごとのバッチ処理"
+    ],
+    [
+     10,
+     "今は両部門が受注生産で納期を優先し、月ごとの日程計画から日々の作業を差し立てる。短納期の注文は受注の時点で計画を直して加える"
+    ],
+    [
+     11,
+     "材料は計画が決まると発注し、加工する日の1週間前には届くよう商社と契約。材料の在庫は受注分だけ"
+    ],
+    [
+     13,
+     "X社は自社で使う後工程引取方式を両社の間の管理に使うよう提案。内示は納品の3か月前に部品ごとに出て毎月見直され、納品の3日前に届く外注かんばんで確定する。やりとりは通信回線のデータ交換"
+    ],
+    [
+     14,
+     "かんばんを電子化する仕組みは、X社が全面的に支援して作る予定。外注かんばんは確定した受注の情報になるので、社内の生産管理を見直す必要がある。方式はX社の部品の機械加工と自動車部品専用の熱処理だけに使い、ほかは今の計画と差立てを続ける"
+    ]
+   ],
+   "shushi": "X社とC社の間で後工程引取方式を作り、運用していくために、C社が生産管理で検討すべきことを助言する力をみる。",
+   "e": "・**題意**：X社との間で外注かんばんを使う後工程引取方式（与件では、X社の提案で、3か月前の内示と組み合わせる）を作り運用するために、受注ロット生産だったC社が生産管理で検討すべきことを140字。出題の趣旨も、両社の間でこの方式を作り運用するための、生産管理上の検討の助言。\n・**組み立て**：今のやり方（受注を受けてから月ごとの日程計画、材料は計画が決まると発注、在庫は受注分だけ、日々の差立て）と、X社の仕組み（3か月前の内示、毎月の見直し、3日前のかんばんで確定）の差を拾う。3日前の確定を待って材料を頼むと、加工日の1週間前に届く今の契約では間に合わない（与件の2つの記述からの推論）。そこで内示で計画と材料を先に用意し、完成品の在庫から納め、引き取られた分を補充する形を検討する。\n**今のやり方と、X社品で検討すること**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 288\" role=\"img\" aria-label=\"今のやり方と、X社品で検討すること\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"37.4\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"22.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"119.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今（受注ロット生産）</text><text x=\"277.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">X社品（後工程引取方式）</text><text x=\"277.0\" y=\"30.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">で検討すること</text><text x=\"22.0\" y=\"68.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">計画</text><text x=\"50\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">受注を受けて、</text><text x=\"50\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">両部門が別々に</text><text x=\"50\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">月ごとの日程計画を作る</text><text x=\"200\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">3か月前の内示で部品別の</text><text x=\"200\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">月次計画と負荷を決め、</text><text x=\"200\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">毎月の見直しで直す</text><path d=\"M1 91.0L359 91.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"22.0\" y=\"121.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">材料</text><text x=\"50\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">計画が決まると発注し、</text><text x=\"50\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">加工する日の1週間前には</text><text x=\"50\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">届く。在庫は受注分だけ</text><text x=\"200\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">内示で先に手配する。</text><text x=\"200\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">材料商社との契約を見直す</text><path d=\"M1 143.6L359 143.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"22.0\" y=\"173.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">納品</text><text x=\"50\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">受注した分を作って出す</text><text x=\"200\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">3日前のかんばんで確定。</text><text x=\"200\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">すぐ納められる完成品の</text><text x=\"200\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">在庫の基準を決める</text><path d=\"M1 196.2L359 196.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"22.0\" y=\"226.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">指示</text><text x=\"50\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">日程計画から日々の</text><text x=\"50\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">作業を差し立てる。</text><text x=\"50\" y=\"241.7\" font-size=\"11\" style=\"fill:currentColor\">急ぎは計画に追加</text><text x=\"200\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">引き取られた分を補充するよう</text><text x=\"200\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">加工と熱処理に指示し、</text><text x=\"200\" y=\"241.7\" font-size=\"11\" style=\"fill:currentColor\">ロットを合わせる</text><path d=\"M1 248.8L359 248.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"22.0\" y=\"271.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">範囲</text><text x=\"50\" y=\"271.5\" font-size=\"11\" style=\"fill:currentColor\">全部の加工品</text><text x=\"200\" y=\"263.9\" font-size=\"11\" style=\"fill:currentColor\">X社品だけ。ほかは今の計画と</text><text x=\"200\" y=\"279.1\" font-size=\"11\" style=\"fill:currentColor\">差立てのまま（区分して管理）</text><path d=\"M1 38.4L359 38.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M44 0L44 285.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M194 0L194 285.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"285.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の今のやり方（要約）と、後工程引取方式に合わせて検討することを並べた。\n・**別の答え方**：「かんばんの受信データを社内の生産指示と在庫の記録に結びつける（システムの構築はX社が支援するが、社内の運用は自社で決める）」「加工ロットを小さくし、段取りの時間を短くする」「熱処理のバッチの大きさと回数を、引取りの量に合わせて決める」。\n【ひっかけ注意】後工程引取方式はX社の部品の機械加工と専用の熱処理だけに使い、ほかの加工品は今の計画と差立てを続ける（与件）。全社の生産方式を切り替える答えにしない。内示は毎月見直されるので、内示の数を確定の注文として作り切る計画にもしない。\n【2次】j3.prod.plan|生産計画と生産統制\n【1次】unei.1.2.1|JITシステム（平準化・かんばん方式）\n【1次】unei.1.2.11|生産指示（プッシュ・プル・差立）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 20,
+   "ask": "新工場が動き出した後に、C社がとるべき戦略。観点の指定はない。120字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "戦略",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "新工場の他社品にも使える量産ラインと標準化した量産技術を生かし、熱処理を外注しがちな輸送用機械等の部品メーカーやX社以外の自動車部品メーカーへ、加工から熱処理までの一貫量産を商談会等で提案する。稼働率を高め、X社依存を抑えて売上を伸ばす。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "新工場の量産ラインと量産技術を生かす",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "加工から熱処理までの一貫量産を提案",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "X社以外の部品メーカーを狙う",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "商談会などで提案する",
+     "w": 2
+    },
+    {
+     "f": "a",
+     "t": "稼働率向上・X社依存の低下・売上拡大",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     1,
+     "顧客は、輸送用機械・産業機械・建設機械などの金属部品のメーカー"
+    ],
+    [
+     2,
+     "熱処理は設備と技術の蓄積が要るので、一般の金属加工業は外注しがち"
+    ],
+    [
+     4,
+     "設計部門が顧客の製品仕様を社内の加工図面にする（別の答え）"
+    ],
+    [
+     6,
+     "工業会の商談会でX社と知り合い、自動車部品の熱処理の取引が始まった。X社は売上の約20％"
+    ],
+    [
+     12,
+     "C社には初の本格的な量産。機械加工部門の生産量は今の約2倍の見込み"
+    ],
+    [
+     15,
+     "社長方針①：X社専用にせず、将来はX社向け以外の量産の機械加工もできる新工場にする。方針②は作業の標準化"
+    ]
+   ],
+   "shushi": "新工場が動き、X社の新しい受託生産が始まった後に、C社がとるべき戦略を助言する力をみる。",
+   "e": "・**題意**：新工場が動き、X社の受託生産が始まった後の、C社の戦略を120字。観点の指定はない。出題の趣旨も、その時点の戦略の助言。\n・**組み立て**：誰に・何を・どの強みで・どう売り・何が良くなるか。社長方針①（将来はX社以外の量産も）を受け、第1問の強み（熱処理の技術、一貫受注）と、新工場で身につく量産加工を合わせて、熱処理を外注しがちな部品メーカーなどへ、加工から熱処理までの一貫量産を提案する。効果は、新工場の稼働を保ち、受託で高まるX社への依存を抑えた売上の拡大。\n**新工場の稼働後の戦略の組み立て**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 288\" role=\"img\" aria-label=\"新工場の稼働後の戦略の組み立て\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"24.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">要素</text><text x=\"134.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の根拠（要約）</text><text x=\"290.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">戦略（解答例）</text><text x=\"24.0\" y=\"53.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">強み</text><text x=\"54\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">熱処理の技術、設計から</text><text x=\"54\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">熱処理までの一貫受注。</text><text x=\"54\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">新工場で量産加工も身につく</text><text x=\"226\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">一貫した量産の</text><text x=\"226\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">受託として売り込む</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"24.0\" y=\"106.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">方針</text><text x=\"54\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">社長方針①：</text><text x=\"54\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">将来はX社以外の量産の</text><text x=\"54\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">機械加工もできる工場にする</text><text x=\"226\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">新工場の稼働を</text><text x=\"226\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">他社品でも埋める</text><path d=\"M1 128.4L359 128.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"24.0\" y=\"166.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">顧客</text><text x=\"54\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">輸送用・産業・建設機械の</text><text x=\"54\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">金属部品のメーカー。</text><text x=\"54\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">ほかの金属加工業は</text><text x=\"54\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">熱処理を外注しがち</text><text x=\"226\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">X社以外の量産部品を狙う</text><path d=\"M1 196.2L359 196.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"24.0\" y=\"218.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">営業</text><text x=\"54\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">工業会の商談会で</text><text x=\"54\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">X社と出会った</text><text x=\"226\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">商談会などで</text><text x=\"226\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">一貫量産を提案する</text><path d=\"M1 233.6L359 233.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"24.0\" y=\"263.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">効果</text><text x=\"54\" y=\"248.7\" font-size=\"11\" style=\"fill:currentColor\">X社は今も売上の約2割</text><text x=\"54\" y=\"263.9\" font-size=\"11\" style=\"fill:currentColor\">（受託で比率はさらに</text><text x=\"54\" y=\"279.1\" font-size=\"11\" style=\"fill:currentColor\">上がると考えられる）</text><text x=\"226\" y=\"256.3\" font-size=\"11\" style=\"fill:currentColor\">稼働率を保ち、依存を</text><text x=\"226\" y=\"271.5\" font-size=\"11\" style=\"fill:currentColor\">抑えて売上を伸ばす</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M48 0L48 285.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M220 0L220 285.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"285.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の根拠（要約）と、解答例の要素を並べた。\n・**別の答え方**：「設計部門を強め、顧客の仕様から加工と熱処理の工程を提案して受注につなげる」「多品種少量の受注生産（今の機械加工工場）も続け、量産と両輪で伸ばす」。\n【ひっかけ注意】「X社との取引をさらに深める」だけでは、方針①（X社以外の量産）にも、依存のリスクにも応えない。新工場を専用ラインにする案は、設問1の方針に反する。\n【2次】j3.strat.future|新規事業と今後の戦略\n【1次】kigyo.1.2.2|多角化（成長ベクトル）\n【1次】kigyo.3.4.5|生産財マーケティング"
+  }
+ ]
+}
