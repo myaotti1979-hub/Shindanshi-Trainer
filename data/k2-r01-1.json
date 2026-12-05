@@ -1,0 +1,353 @@
+{
+ "id": "k2-r01-1",
+ "y": 1,
+ "j": 1,
+ "theme": "農業用乾燥機メーカーの事業転換と、風土・組織の改革",
+ "gist": [
+  "地方の農村部の機械メーカー、役員は縁戚",
+  "社長（2代目の長男）・弟・いとこの3人で経営",
+  "社員約80名・営業所7、2000年代後半に承継",
+  "主力の葉たばこ乾燥機、規制と補助金で売上増",
+  "1980年代半ばから縮小、新人のA社長に切迫感なし",
+  "2000年代半ば存続の危機、メンテ事業化ならず",
+  "干し椎茸用は補えず、古参は新事業を受け入れにくい",
+  "2代目が会長に退き新体制、高コストの見直しへ",
+  "保有期間後の部品も個別対応、営業所は手書き帳簿",
+  "定年間近の社員を削減、若返りと成果に応じた賞与",
+  "コア技術を「農作物の乾燥技術」と定め社員と共有",
+  "3年後、多様な農作物の乾燥機とソフトを開発",
+  "独自に開けたのは既存市場だけ、的を絞れず",
+  "HPと試験乾燥：初年度100件超、新たな市場と接点",
+  "機能別組織のまま、助言を受け再編を見送る"
+ ],
+ "lesson": [
+  "「最大の理由」（第1問・第5問）は、主因を1つ立てて先に書き、ほかの要素はそれを支える形で添える。",
+  "設問文にだけある前提（第2問の古い営業体質、第3問のHPを開いた目的、第4問の営業社員の変化）を、与件の事実と取り違えない。",
+  "風土（第2問）は社内で共有された考え方を答え、それを生んだ要因と、それが生んだ体質（個別対応・手書きの帳簿）を因果でつなぐ。",
+  "新規事業は、基盤が少しずつ固まってきた段階：第4問では手応えとして、第5問では再編の条件が整わない理由として、同じ事実を矛盾なく使う。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 20,
+   "ask": "A社長がトップに就く前、苦境を打開しようとA社が取り組んだメンテナンス（自社製品）の事業化が、ビジネスとしてうまくいかなかった最大の理由。100字以内（理由そのものは与件に書かれていない）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "理由",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "最大の理由は、縮小を続ける葉たばこ乾燥機の既存顧客を対象とした既存事業の延長で、市場の縮小とともに需要も先細りし、売上減少を補えなかったため。保有期間を過ぎた部品にまで個別に応じ、費用もかさんだ。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "縮小する葉たばこ乾燥機の既存顧客が対象",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "市場の縮小とともに需要も先細り",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "既存事業の延長で売上減を補えない",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "古い部品にも個別に応じ費用がかさむ",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     4,
+     "主力の葉たばこ乾燥機は、規制による高い参入障壁と補助金に支えられ、売上が伸び続けた"
+    ],
+    [
+     5,
+     "1980年代半ばの民営化から逆風。健康志向と受動喫煙の問題、生産者の後継者不足・高齢化で、市場と耕作面積が縮んだ"
+    ],
+    [
+     6,
+     "2000年代半ば、存続が現実の問題に。自社製品のメンテナンスを事業にしようとしたが成り立たず、売上の減少と費用の増加が重なった"
+    ],
+    [
+     7,
+     "技術を見直した干し椎茸用の乾燥機は成功の部類だが、葉たばこの落ち込みを補う規模ではなかった（メンテナンスとの対比に使う。理由そのものではない）"
+    ],
+    [
+     9,
+     "部品の保有期間が過ぎた古い機械でも、頼まれれば部品を一つずつ用意しており、在庫が大きく膨らんで利益を押し下げていた（新体制が見直した、就任前からのやり方）"
+    ]
+   ],
+   "shushi": "事業を立て直すための新規事業づくりで、経営者が考えるべき戦略上の課題を分析させる。",
+   "e": "・**題意**：時点はA社長がトップに就く前。苦境の打開を狙ったメンテナンス（自社製品）の事業化が、事業として成り立たなかった「最大の理由」を1つ立てる。出題の趣旨は、事業を立て直す新規事業づくりで経営者が考えるべき戦略上の課題。\n・**組み立て**：主因＝対象が縮小する葉たばこ乾燥機の既存顧客（既存の製品×既存の市場）で、市場とともに需要も細り、売上の減少を補えない。補足＝保有期間を過ぎた部品まで個別に応じるやり方で費用がかさむ（与件の、売上減と費用増が重なった「二重苦」の費用の側）。\n**苦境の中の取り組み（製品と市場）**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" role=\"img\" aria-label=\"苦境の中の取り組み（製品と市場）\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"26.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">時点</text><text x=\"102.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">取り組み</text><text x=\"206.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">製品と市場</text><text x=\"310.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">結果</text><text x=\"26.0\" y=\"53.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">就任前</text><text x=\"58\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">メンテナンスの</text><text x=\"58\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">事業化（存続が</text><text x=\"58\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">問題になる中）</text><text x=\"158\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">自社の</text><text x=\"158\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">既存製品×縮む</text><text x=\"158\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">葉たばこの顧客</text><text x=\"266\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">成り立たず。</text><text x=\"266\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">売上減と</text><text x=\"266\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">費用増が重なる</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"26.0\" y=\"106.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">就任前</text><text x=\"58\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">干し椎茸用の</text><text x=\"58\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">乾燥機</text><text x=\"158\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">技術を見直した新</text><text x=\"158\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">製品×新しい用途</text><text x=\"266\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">成功の部類。</text><text x=\"266\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">落ち込みを補う</text><text x=\"266\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">規模ではない</text><path d=\"M1 128.4L359 128.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"26.0\" y=\"158.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">就任前</text><text x=\"58\" y=\"151.1\" font-size=\"11\" style=\"fill:currentColor\">古い機械の部品</text><text x=\"58\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">にも個別に対応</text><text x=\"158\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">保有期間を</text><text x=\"158\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">過ぎた機械を</text><text x=\"158\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">使う既存の顧客</text><text x=\"266\" y=\"151.1\" font-size=\"11\" style=\"fill:currentColor\">在庫が膨らみ、</text><text x=\"266\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">利益を圧迫</text><path d=\"M1 181.0L359 181.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"26.0\" y=\"211.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">就任後</text><text x=\"58\" y=\"203.7\" font-size=\"11\" style=\"fill:currentColor\">コア技術の明確化</text><text x=\"58\" y=\"218.9\" font-size=\"11\" style=\"fill:currentColor\">（参考）</text><text x=\"158\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">農作物の</text><text x=\"158\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">乾燥技術×多様な</text><text x=\"158\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">農作物と新市場</text><text x=\"266\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">新製品の開発。</text><text x=\"266\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">HPで</text><text x=\"266\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">新市場と接点</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M52 0L52 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M152 0L152 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M260 0L260 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"232.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】就任前の取り組みを製品と市場で並べた。就任後の行は対比のための参考で、第1問の根拠にはしない。メンテナンスと部品の個別対応のつながりを与件は直接は書いていないので、費用の要素は3点と軽くした。\n・**別の答え方**：「生産者の高齢化と後継者不足で耕作が減り、保守を頼む先そのものが減った」。「保守は製品に付随するサービスで、単独では収益を生みにくい」（与件に直接の記述はない）。\n【ひっかけ注意】干し椎茸用の乾燥機（成功の部類）は別の取り組みで、メンテナンスの理由には使わない。コア技術の明確化や人員削減は就任の後の出来事。理由を並べるだけにせず、「最大の」1つを軸にする。\n【2次】j1.ans.reason|過去の判断を問う設問の答え方\n【2次】j1.over.company|与件のA社の姿と時点\n【1次】kigyo.1.2.1|ドメイン\n【1次】kigyo.1.2.2|多角化（アンゾフの成長ベクトル）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 20,
+   "ask": "設問文の前提：新経営陣が改革に取り組んだ高コスト体質は、古い営業体質から生じていた。その営業体質を生んだ背景にある、A社の企業風土。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "企業風土",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "規制と補助金に守られ売上が伸び続けた成功体験と、縁戚経営や地元の古参社員との温情的な関係から、危機感や計数・コストの意識が乏しく、顧客の求めには採算を問わず応じ、前例を踏襲して変化を嫌う風土。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "規制と補助金に守られた成功体験",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "縁戚経営と古参社員との温情的な関係",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "危機感と計数・コストの意識が乏しい",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "採算を問わず顧客の求めに応じる",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "前例を踏襲し変化を嫌う",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     1,
+     "本社は創業時から地方の農村部にあり、役員は縁戚関係"
+    ],
+    [
+     4,
+     "規制で参入障壁が高く補助金もあり、売上は右肩上がり（最盛期は今の数倍を超える）"
+    ],
+    [
+     5,
+     "市場が縮み始めても売上は今の倍以上あり、入社当初の社長には切迫感がなく、存続の危機とは見ていなかった"
+    ],
+    [
+     7,
+     "古参社員は新しい事業をなかなか受け入れなかった"
+    ],
+    [
+     9,
+     "保有期間の過ぎた古い機械の部品まで、頼まれれば一つずつ用意して在庫が膨らんだ。営業所は手書きの帳簿で、全社の計数管理もない"
+    ],
+    [
+     10,
+     "業績が悪くなっても人員は見直されず100名を超えていた。地元で長く苦楽を共にした社員への退職勧告は、初めての辛い試練だった"
+    ]
+   ],
+   "shushi": "企業の体質と企業風土がどう形づくられ、互いにどう関わるかの理解をみる。",
+   "e": "・**題意**：設問の前提は、高コスト体質の要因が古い営業体質にあったこと（この語は設問だけにあり、与件は具体の事実で書く）。その営業体質を生んだ背景の企業風土＝社内で共有された考え方を答える。出題の趣旨は、体質と風土が形づくられた要因と、両者の関係。\n・**組み立て**：形成の要因（規制と補助金の下で売上が伸び続けた成功体験、縁戚の経営と地元の古参との温情的な関係）→ 風土（危機感と計数・コストの意識が乏しい、顧客の求めを採算より優先する、前例踏襲で変化を嫌う）→ 体質（保有期間を過ぎた部品の個別対応、手書きの帳簿）。答えの中心は風土で、文末を「〜風土」で結ぶ。\n**形成の要因・風土・体質**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" role=\"img\" aria-label=\"形成の要因・風土・体質\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"40.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">段階</text><text x=\"155.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"295.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">読み取り</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">形成の要因</text><text x=\"86\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">規制と補助金で売上が</text><text x=\"86\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">右肩上がり。役員は縁戚、</text><text x=\"86\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">社員は地元で長く共に働く</text><text x=\"236\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">成功体験と、</text><text x=\"236\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">温情的な関係</text><rect x=\"1\" y=\"75.8\" width=\"358\" height=\"83.0\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">風土（答え）</text><text x=\"86\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">市場が縮んでも入社当初の</text><text x=\"86\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">社長に切迫感はない。</text><text x=\"86\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">古参は新事業を</text><text x=\"86\" y=\"144.1\" font-size=\"11\" style=\"fill:currentColor\">受け入れにくい</text><text x=\"236\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">危機感と計数・</text><text x=\"236\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">コストの意識が</text><text x=\"236\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">乏しい。顧客の求めを</text><text x=\"236\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">採算より優先。</text><text x=\"236\" y=\"151.7\" font-size=\"11\" style=\"fill:currentColor\">前例踏襲で変化を嫌う</text><path d=\"M1 158.8L359 158.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"181.5\" font-size=\"11\" style=\"fill:currentColor\">体質（設問の</text><text x=\"6\" y=\"196.7\" font-size=\"11\" style=\"fill:currentColor\">前提）</text><text x=\"86\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">保有期間を過ぎた</text><text x=\"86\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">部品にも個別に対応。</text><text x=\"86\" y=\"204.3\" font-size=\"11\" style=\"fill:currentColor\">営業所は手書きの帳簿</text><text x=\"236\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">部品の個別対応や</text><text x=\"236\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">手書きの帳簿が</text><text x=\"236\" y=\"204.3\" font-size=\"11\" style=\"fill:currentColor\">続く古い営業体質</text><path d=\"M1 211.4L359 211.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">結果</text><text x=\"86\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">在庫が膨らみ、利益を圧迫</text><text x=\"236\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">高コスト体質</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M80 0L80 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M230 0L230 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"232.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】風土（答えの中心）を、生んだ要因と、生まれた体質の間に置いた。温情的な関係は、業績が悪くなっても人員を見直さなかったこと、初めての退職勧告が辛い試練だったことから読む推測なので3点と軽くした。\n・**別の答え方**：「顧客との関係を最優先し、要望には何でも応じる風土」。「営業所ごとのやり方に任せ、全社で数字を共有しない風土」（手書きの帳簿と、全社の計数管理がないことから）。\n【ひっかけ注意】在庫の膨張や手書きの帳簿は体質（目に見えるやり方）で、並べるだけでは風土の答えにならない。規制と補助金（風土を生んだ背景）と、市場の縮小（風土が合わなくなった変化）を取り違えない。\n【2次】j1.org.culture|組織文化と組織の変革\n【1次】kigyo.2.3.1|組織文化のレベル（シャイン）\n【1次】kigyo.2.3.2|組織文化と経営戦略（成功体験への固執）"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 20,
+   "ask": "設問文の前提：A社は新規事業のアイデアを集めるためにHPを開き、試験乾燥のサービスで市場開拓に成功した。宣伝効果など、HPに普通期待される働きとは違う点に着目したと考えられる。その成功の背景にある要因。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "要因",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "ネットの普及で多くの反応が得られ、乾物や漢方など多様な分野に乾燥の需要があったこと。試験乾燥で、乾燥させたいモノと用途の情報を顧客から集め、自社で絞れなかった市場を見出し、営業の提案に生かしたこと。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "ネットの普及で多くの反応",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "乾物・漢方など多様な分野の乾燥需要",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "試験乾燥でモノと用途の情報を集める",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "自社で絞れなかった市場を見出す",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "営業の提案に生かす",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     13,
+     "新規事業を広げるには市場開拓と販売チャネルが要るが、独自に開けたのは既存市場だけ。何を何のために乾燥させるか、狙う市場を絞れなかった"
+    ],
+    [
+     14,
+     "HPで乾燥技術と製品を知らせ、顧客が送ったモノを乾燥して返す試験乾燥を始めた（見えない潜在市場について、顧客に用途を尋ねる形）。反応は黎明期とは比べものにならず、初年度で100件超。依頼元は、生産農家やその取りまとめの団体、乾物の食品会社、漢方薬のメーカー、乾物を特産とする地域など。これまで届かなかった市場と結びつき、営業部隊のプレゼンも功を奏した"
+    ]
+   ],
+   "shushi": "市場の動きと、ホームページなどを使った情報の戦略との結びつきの理解をみる。",
+   "e": "・**題意**：設問の前提は、新規事業のアイデアを集めるためにHPを開き、試験乾燥で市場開拓に成功したこと（与件は、HPで乾燥技術と製品を知らせ、試験乾燥で顧客に用途を尋ねる形をとったと書く）。宣伝効果などとは別の点に着目したと考えられる、その成功の背景の要因を答える。出題の趣旨は、市場の動きと、HPなどを使った情報戦略の結びつき。\n・**組み立て**：市場の動き（ネットの普及で反応が多い、乾物・漢方など多様な分野に乾燥の需要）＋情報戦略（試験乾燥で、乾燥させたいモノと用途という顧客の情報を集める）→ 自社で絞れなかった市場が見える → 営業部隊の提案へ。\n**宣伝と試験乾燥の違い**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"宣伝と試験乾燥の違い\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"37.4\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"38.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"138.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">宣伝（HPに</text><text x=\"138.0\" y=\"30.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">普通期待する働き）</text><text x=\"280.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">試験乾燥（A社が着目した点）</text><text x=\"6\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">情報の向き</text><text x=\"82\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">A社→顧客（技術と</text><text x=\"82\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">製品を知らせる）</text><text x=\"206\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">顧客→A社（乾燥させたい</text><text x=\"206\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">モノと用途が届く）</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">得られ</text><text x=\"6\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">るもの</text><text x=\"82\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">知ってもらうこと</text><text x=\"206\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">何を何のために</text><text x=\"206\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">乾燥させたいか</text><text x=\"206\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">（潜在的な需要）</text><path d=\"M1 128.4L359 128.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"151.1\" font-size=\"11\" style=\"fill:currentColor\">背景の</text><text x=\"6\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">市場の動き</text><text x=\"206\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">ネットの普及（黎明期と</text><text x=\"206\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">比べ反応が多い）。乾物・</text><text x=\"206\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">漢方など多様な分野の需要</text><path d=\"M1 181.0L359 181.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"203.7\" font-size=\"11\" style=\"fill:currentColor\">その後</text><text x=\"206\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">絞れなかった市場が見え、</text><text x=\"206\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">営業部隊のプレゼンへ</text><path d=\"M1 38.4L359 38.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M76 0L76 217.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M200 0L200 217.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"217.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】宣伝はA社から顧客への一方向。試験乾燥は顧客からモノと用途が届く逆向きの流れで、A社が求めていた、何を何のために乾燥させるかの答えが分かる。「営業の提案に生かす」は、営業部隊のプレゼンが功を奏したという与件の記述から読む推測なので3点。\n・**別の答え方**：「顧客が実物で乾燥の品質を確かめられ、信頼が生まれた」。「依頼ごとに乾燥の条件や結果が社内にたまり、製品の改良に生かせる」（どちらも与件に直接の記述はない）。\n【ひっかけ注意】「HPで技術を広く知らせた」は、設問が外した宣伝効果に当たるので中心にしない。与件の「黎明期」（1990年代後半）は反応の多さを比べる基準で、HPを開いた時期ではない。\n【2次】jc.solve.question|設問の読み方\n【2次】j1.strat.growth|成長と事業の領域\n【1次】kigyo.3.3.1|調査目的の明確化（探索的調査）\n【1次】kigyo.3.4.3|デジタル・マーケティング（オウンド・メディア）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 20,
+   "ask": "設問文の前提：新しい経営陣が事業の領域をはっきりさせた後、古い営業体質を残していた営業社員たちが、新規事業を広げることに前向きになった。そうなった要因として考えられること。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "要因",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "コア技術を農作物の乾燥技術と定め共有し、新規事業の意義と方向が明確になったこと。高齢社員の退職で若返り、成果に応じた賞与で努力が報われること。燃費の良い新製品とHPの引き合いで売れる手応えを得たこと。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "コア技術の共有で意義と方向が明確",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "高齢社員の退職で若返り",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "成果に応じた賞与で努力が報われる",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "燃費の良い新製品がそろう",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "HPの引き合いで売れる手応え",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     7,
+     "古参社員は新しい事業をなかなか受け入れなかった"
+    ],
+    [
+     10,
+     "定年が近い高齢の社員を対象に人員を減らし、平均年齢が10歳ほど下がった。削ったコストを成果に応じた賞与に回せるようになった"
+    ],
+    [
+     11,
+     "社内の整備と並行して、自社のコア技術を「農作物の乾燥技術」に定め、社員に共有させて、葉たばこに代わる新規事業の開発体制を強めた"
+    ],
+    [
+     12,
+     "3年後、多様な農作物を乾燥できる機器と、それを動かすソフトウエアを開発。灯油の燃費も大きく改善し、新規事業の基盤が固まり始めた"
+    ],
+    [
+     14,
+     "HPと試験乾燥に、初年度で100件を超える依頼。営業部隊のプレゼンも功を奏した"
+    ]
+   ],
+   "shushi": "新規事業の営業力を高めるのに要る意識の改革を、どんな経営の施策で進めるかの理解と分析をみる。",
+   "e": "・**題意**：設問の前提は、事業領域をはっきりさせた後、古い営業体質が残っていた営業社員が新規事業の拡大に前向きになったこと（この変化は与件になく、設問だけにある）。その要因を答える。出題の趣旨は、新規事業の営業力を高めるのに要る意識改革を、どんな経営の施策で進めるか。\n・**組み立て**：施策→意識の変化で並べる。①コア技術（農作物の乾燥技術）を定めて共有＝葉たばこに代わる事業の意義と方向が分かる。②人員削減で若返り＋成果に応じた賞与＝新しい挑戦が報われる。③新製品とHP・試験乾燥の引き合い＝売れる手応え。\n**施策と意識の変化**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 227\" role=\"img\" aria-label=\"施策と意識の変化\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"37.4\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"95.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">経営の施策（与件）</text><text x=\"275.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">営業社員の意識の変化</text><text x=\"275.0\" y=\"30.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">（読み取り）</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">コア技術を「農作物の乾燥技術」</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">と定め、社員と共有</text><text x=\"196\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">葉たばこに代わる事業の</text><text x=\"196\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">意義と方向が分かる</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">定年間近の社員を削減</text><text x=\"6\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">（平均年齢が約10歳下がる）</text><text x=\"196\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">新しい事業を受け</text><text x=\"196\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">入れにくい人が減る（推測）</text><path d=\"M1 113.2L359 113.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"135.9\" font-size=\"11\" style=\"fill:currentColor\">削ったコストを成果に応じた賞与へ</text><text x=\"196\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">新規事業で成果を</text><text x=\"196\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">上げれば報われる</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">多様な農作物の乾燥機、</text><text x=\"6\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">燃費の大幅な改善</text><text x=\"196\" y=\"173.3\" font-size=\"11\" style=\"fill:currentColor\">売れる製品がそろう</text><path d=\"M1 188.0L359 188.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"210.7\" font-size=\"11\" style=\"fill:currentColor\">HPと試験乾燥（初年度100件超）</text><text x=\"196\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">引き合いが来て、</text><text x=\"196\" y=\"218.3\" font-size=\"11\" style=\"fill:currentColor\">提案の機会と手応えを得る</text><path d=\"M1 38.4L359 38.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M190 0L190 224.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"224.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】左が与件の施策、右が営業社員の意識の変化（読み取り）。与件は、退職した高齢者が新事業を受け入れにくかった古参社員だとは書いていないので、若返りは3点と軽くした。\n・**別の答え方**：「辛い人員削減を経て、存続の危機が社員に共有された（変革の解凍）」。「乾燥技術という軸で、既存の顧客にも新しい製品を提案できるようになった」。\n【ひっかけ注意】「事業領域を明確にした」と言い換えるだけでは要因にならない。なぜ意識が変わったか（意義の共有・報酬・人・手応え）まで書く。人員削減を「コストの削減」だけで終わらせない（賞与の原資と若返りが意識の変化につながる）。\n【2次】j1.hr.reward|評価・報酬・能力開発と士気\n【2次】j1.org.culture|組織文化と組織の変革\n【1次】kigyo.2.7.1|変革の段階（解凍・変化・再凍結）\n【1次】kigyo.2.4.2|モチベーション（期待理論）"
+  },
+  {
+   "k": "q5",
+   "h": "第5問",
+   "dai": 5,
+   "pts": 20,
+   "ask": "経営コンサルタントの助言をA社長がよく考えたうえで、今回は組織の再編を見送った。その最大の理由として考えられること。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "理由",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "最大の理由は、新規事業は基盤が固まり始めた段階で新市場の開拓も途上にあり、事業ごとに分ける規模や任せる人材など再編の条件が整っていないため。今は機能別の方が乾燥技術を軸に全社で新規事業を育てやすい。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "新規事業は基盤が固まり始めた段階",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "新市場の開拓が途上",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "規模・人材など再編の条件が未整備",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "機能別で乾燥技術を軸に全社で育てる",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     2,
+     "経営の中心は3人：社長、その弟（副社長）、いとこ（専務）"
+    ],
+    [
+     12,
+     "新規事業の基盤は少しずつ固まってきた段階"
+    ],
+    [
+     13,
+     "独自に開けたのは既存市場だけで、狙う市場を絞れなかった"
+    ],
+    [
+     14,
+     "HPと試験乾燥で、これまで届かなかった市場と結びついた"
+    ],
+    [
+     15,
+     "組織は創業時からの機能別（本社に製造・開発・総務、全国7地域を束ねる営業部）。営業は副社長、開発と製造は専務が主に統括し、社長は全体に目を配る。改革を進めても組織は変えておらず、コンサルタントが今の段階の再編に反対し、社長は熟考して見送った"
+    ]
+   ],
+   "shushi": "組織再編に踏み切るときに満たすべき条件を分析させる。",
+   "e": "・**題意**：今の段階の再編には賛成できないという経営コンサルタントの助言をよく考えて、A社長が組織再編を見送った最大の理由。与件は再編の中身も、反対の理由も書いていない。出題の趣旨は、組織再編を実施するときの条件。\n・**組み立て**：主因＝再編の条件（柱になる事業・狙う市場・規模・任せる人材）が「今」は整っていない。補足＝今の機能別組織で足りる理由（乾燥技術という1つの軸で、開発・製造と営業を経営陣が統括し、全社で新規事業を育てる）。\n**組織再編の条件とA社の今**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 189\" role=\"img\" aria-label=\"組織再編の条件とA社の今\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"37.4\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"48.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">再編の条件</text><text x=\"48.0\" y=\"30.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">（一般）</text><text x=\"188.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">A社の今（与件）</text><text x=\"320.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">見立て</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">柱になる</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">事業が育つ</text><text x=\"102\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">新規事業は基盤が</text><text x=\"102\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">固まり始めた段階</text><text x=\"320.0\" y=\"61.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">途上</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">狙う市場が</text><text x=\"6\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">見えている</text><text x=\"102\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">既存市場の外とは、</text><text x=\"102\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">HPと試験乾燥で結びついたところ</text><text x=\"320.0\" y=\"98.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">途上</text><path d=\"M1 113.2L359 113.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">事業を任せる</text><text x=\"6\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">人がいる</text><text x=\"102\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">経営は縁戚の3人。</text><text x=\"102\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">営業は副社長、開発・製造は専務</text><text x=\"320.0\" y=\"135.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">記述なし</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">今の組織で</text><text x=\"6\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">足りるか</text><text x=\"102\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">乾燥技術という1つの軸。</text><text x=\"102\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">社員は約80名</text><text x=\"320.0\" y=\"165.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">機能別で</text><text x=\"320.0\" y=\"180.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">足りる</text><path d=\"M1 38.4L359 38.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M96 0L96 187.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M280 0L280 187.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"187.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】再編の中身は与件にないので、機能別からの再編として一般的な、事業や市場ごとに分ける形を想定した。規模と人材は、新規事業の段階と、経営を縁戚の3人が担う体制から読む推測。\n・**別の答え方**：「人員削減など改革が続いた後で、さらに組織を変えると社員の負担と混乱が大きい」。「縁戚の3人が機能ごとに分担する体制を崩すと、意思決定が乱れる」。\n【ひっかけ注意】機能別組織の欠点（部門間の調整が社長に集まるなど）を並べると、再編すべき理由になってしまう。問いは見送った理由で、鍵は「現段階」。第4問で手応えとして使った、新規事業の基盤が少しずつ固まってきたという事実と矛盾させない。\n【2次】j1.org.structure|組織構造と権限\n【2次】j1.ans.reason|過去の判断を問う設問の答え方\n【1次】kigyo.2.2.2|職能部門組織\n【1次】kigyo.2.7.5|経営戦略と組織（組織は戦略に従う）"
+  }
+ ]
+}
