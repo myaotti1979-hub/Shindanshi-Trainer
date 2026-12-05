@@ -1,0 +1,422 @@
+{
+ "id": "k2-r02-3",
+ "y": 2,
+ "j": 3,
+ "theme": "ステンレス製品の個別受注生産：納期遅延とモニュメント事業",
+ "gist": [
+  "ステンレス製品を個別受注で製作・据付、30名",
+  "ビル建築用金属製品とモニュメント、高さ7m以内",
+  "鏡面仕上げにこだわり、溶接・研磨技術を高めた",
+  "装飾性の高い製品へ広げ、設計〜据付を一貫受注",
+  "3代目社長がデザイナーの依頼を機にモニュメントへ",
+  "モニュメントは売上の4割、付加価値高く増加狙い",
+  "営業部が設計も担い、担当者が受注〜引渡しを担当",
+  "承認で仕様・図面の変更が多い、据付は協力会社",
+  "製作前に時間がかかり、製作期間が足りず遅延",
+  "「納期遅延の根絶」に取り組み、IT化も検討",
+  "溶接・組立と研磨は5名×4班、技術力に差",
+  "モニュメントは全工程で高い技術、検査で手直し",
+  "製造部長が月次で納期順に計画、標準化は未確立",
+  "加工物の大型化で工場が狭く、仕掛品を動かす",
+  "稼働調査：運搬・歩行と打合せの不在が多い"
+ ],
+ "lesson": [
+  "第2問は、同じ納期遅延を部門で分けて問う。製作の前（見積・契約・図面・承認）は営業部門（設問1）、製作の中（計画・班・工場・稼働）は製造部門（設問2）に根拠を振り分け、問題点と対応策を対にする。",
+  "第2問（業務のやり方）と第3問（社内のIT活用）を書き分ける。図面の3次元化と、部門の間の情報の共有は第3問で書く。手がかりは与件の2次元CADと、打合せのための不在。",
+  "与件の最後の段落（稼働調査）は、製造部長が遅れの問題点を探った結果。調査の結果は、そのまま製造部門の問題点の根拠になる。",
+  "第4問は「充実」と「拡大」の両方。第1問の強み（溶接・研磨の技術、一貫受注）で受注を広げ、弱み（班の技術力の差）を補って作る力をそろえる。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 20,
+   "ask": "C社の強み（a）と弱み（b）。観点や時点の指定はない。欄は別々で、各40字以内。配点は第1問で20点（欄ごとの内訳は示されていない）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "(a) 強み",
+     "limit": 40
+    },
+    {
+     "k": "b",
+     "label": "(b) 弱み",
+     "limit": 40
+    }
+   ],
+   "model": {
+    "a": "鏡面仕上げなど表面品質に優れた溶接・研磨技術と、設計から据付までの一貫受注体制。",
+    "b": "班の技術力の差、工程順序や工数見積の標準化の未確立、製作期間不足による納期遅延。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "鏡面仕上げなどの溶接・研磨技術",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "設計から据付までの一貫受注体制",
+     "w": 4
+    },
+    {
+     "f": "b",
+     "t": "班の技術力の差",
+     "w": 4
+    },
+    {
+     "f": "b",
+     "t": "工程順序・工数見積の標準化が未確立",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "製作期間の不足による納期遅延",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     3,
+     "鏡面仕上げなど表面の品質にこだわり、溶接と研磨の技術を高めてきた"
+    ],
+    [
+     4,
+     "装飾性の高い製品へ広げ、設計の技術者をそろえて、設計・製作・据付工事までをまとめて受注できるようになった"
+    ],
+    [
+     5,
+     "特殊な加工と高い仕上げの品質が要る、ステンレスのモニュメントの受注を始めた"
+    ],
+    [
+     9,
+     "製作の前の段階に時間がかかって製作期間が足りず、納期遅延が起きている（C社の大きな悩み）"
+    ],
+    [
+     11,
+     "4班で技術力に差があり、高度な技術の要る製品は任せられない班もある"
+    ],
+    [
+     13,
+     "工程の順序と工数の見積もりは、基準となる標準化が確立していない"
+    ],
+    [
+     14,
+     "加工物の大型化で工場が手狭になっている（別の答え）"
+    ]
+   ],
+   "shushi": "ステンレス加工業のC社の事業の中身をつかみ、強みと弱みを分析する力をみる。",
+   "e": "・**題意**：C社の強み（a）と弱み（b）を、別々の欄に各40字（観点の指定はない）。出題の趣旨は、ステンレス加工業としての事業の中身をつかんだうえでの、強みと弱みの分析。\n・**組み立て**：強みは、技術（鏡面仕上げなどの溶接・研磨）と体制（設計から据付までの一貫受注）の2つ。弱みは、納期遅延（与件が大きな悩みと書く）と、その元になる製造の弱さ（班の技術力の差、工程の順序と工数の見積もりの標準化が未確立）を並べる。40字なので名詞でまとめる。\n**強み・弱みの候補と与件の根拠**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 385\" role=\"img\" aria-label=\"強み・弱みの候補と与件の根拠\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"46.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">候補</text><text x=\"197.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の根拠（要約）</text><text x=\"331.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">答え</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">溶接・</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">研磨の技術</text><text x=\"98\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">鏡面仕上げなど表面の品質にこだわり、</text><text x=\"98\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">溶接と研磨の技術を高めた。</text><text x=\"98\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">特殊な加工と高い仕上げの</text><text x=\"98\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">品質が要るモニュメントも受注</text><text x=\"331.0\" y=\"61.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><path d=\"M1 91.0L359 91.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">一貫受注の体制</text><text x=\"98\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">設計の技術者をそろえ、設計・</text><text x=\"98\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">製作・据付工事までをまとめて受注</text><text x=\"98\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">（据付は協力会社、施工管理は営業部）</text><text x=\"331.0\" y=\"121.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><path d=\"M1 143.6L359 143.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">デザイナーとの</text><text x=\"6\" y=\"181.5\" font-size=\"11\" style=\"fill:currentColor\">関係</text><text x=\"98\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">モニュメントの顧客はデザイナー。</text><text x=\"98\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">建築プロジェクトの</text><text x=\"98\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">デザイナーの依頼が始まり</text><text x=\"331.0\" y=\"173.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">別の答え</text><path d=\"M1 196.2L359 196.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"218.9\" font-size=\"11\" style=\"fill:currentColor\">依頼の増加</text><text x=\"98\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">都市型の建築が増え、</text><text x=\"98\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">モニュメントの製作依頼が増えている</text><text x=\"331.0\" y=\"218.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--warn)\">機会</text><path d=\"M1 233.6L359 233.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"256.3\" font-size=\"11\" style=\"fill:currentColor\">班の技術力の差</text><text x=\"98\" y=\"248.7\" font-size=\"11\" style=\"fill:currentColor\">4班で技術力に差。</text><text x=\"98\" y=\"263.9\" font-size=\"11\" style=\"fill:currentColor\">高度な製品は任せられない班がある</text><text x=\"331.0\" y=\"256.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><path d=\"M1 271.0L359 271.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"293.7\" font-size=\"11\" style=\"fill:currentColor\">標準が未確立</text><text x=\"98\" y=\"286.1\" font-size=\"11\" style=\"fill:currentColor\">工程の順序と工数の見積もりは、</text><text x=\"98\" y=\"301.3\" font-size=\"11\" style=\"fill:currentColor\">基準となる標準化が確立していない</text><text x=\"331.0\" y=\"293.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><path d=\"M1 308.4L359 308.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"331.1\" font-size=\"11\" style=\"fill:currentColor\">納期遅延</text><text x=\"98\" y=\"323.5\" font-size=\"11\" style=\"fill:currentColor\">製作の前の段階に時間がかかり、</text><text x=\"98\" y=\"338.7\" font-size=\"11\" style=\"fill:currentColor\">製作期間が足りない</text><text x=\"331.0\" y=\"331.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><path d=\"M1 345.8L359 345.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"368.5\" font-size=\"11\" style=\"fill:currentColor\">工場の手狭</text><text x=\"98\" y=\"360.9\" font-size=\"11\" style=\"fill:currentColor\">加工物の大型化で作業スペースが</text><text x=\"98\" y=\"376.1\" font-size=\"11\" style=\"fill:currentColor\">取りにくい。設置の高さは7m以内</text><text x=\"331.0\" y=\"368.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">別の答え</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M92 0L92 382.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M302 0L302 382.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"382.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】答えに入れたもの、字数の都合で外したもの（別の答え）、外部の環境（機会）に分けた。\n・**別の答え方**：強み「デザイナーの意匠を立体の造形に仕上げるモニュメントの製作実績」「デザイナーとの取引」。弱み「加工物の大型化で工場が手狭」「承認の段階での仕様・図面の変更の多さ」。\n【ひっかけ注意】都市型の建築が増えてモニュメントの依頼が増えていることは外部の機会で、強みではない。弱みに「納期遅延」だけを書くと、何が弱いのかが伝わらない。班や標準など、遅れの元になる内部の弱さも書く。\n【2次】j3.over.company|与件のC社の姿と生産の形\n【1次】kigyo.1.1.5|内部環境分析（VRIO）"
+  },
+  {
+   "k": "q2a",
+   "h": "第2問（設問1）",
+   "dai": 2,
+   "pts": 20,
+   "ask": "第2問の前提：納期遅延がC社の大きな悩みになっている。設問1は、営業部門で起きている問題点（a）と、それへの対応策（b）。各60字以内。配点は第2問で計40点（設問ごとの内訳は示されていない。20点は目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "(a) 問題点",
+     "limit": 60
+    },
+    {
+     "k": "b",
+     "label": "(b) 対応策",
+     "limit": 60
+    }
+   ],
+   "model": {
+    "a": "製作図・施工図の承認段階で仕様や図面の変更が多く、モニュメントは造形の摺合わせにも時間がかかり、製作期間が不足する。",
+    "b": "見積段階で仕様確認書により仕様を固め、モニュメントは造形も摺り合わせる。変更期限を契約で定め、製作期間を確保する。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "承認段階で仕様・図面の変更が多い",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "モニュメントの造形の摺合わせが長い",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "製作期間が不足する",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "見積段階で仕様確認書で仕様を固める",
+     "w": 4
+    },
+    {
+     "f": "b",
+     "t": "造形も見積段階で摺り合わせる",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "変更期限を契約で定め製作期間を確保",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     7,
+     "営業部が受注・設計・据付工事の施工管理を受け持つ。引合いごとに決めた担当者が受注から引渡しまでを担い、顧客の設計図と仕様書をもとに製作仕様と納期を確かめて見積書を出す"
+    ],
+    [
+     8,
+     "契約の後に製作図と施工図を作って顧客の承認を得るが、承認の段階で仕様や図面の変更が多く、やりとりが多い。モニュメントは造形のイメージの摺合わせに時間がかかり、承認の後の製作の段階でも打合せが要ることがある"
+    ],
+    [
+     9,
+     "契約から引渡しまで平均約2か月。最終の引渡日は決まっているが、契約・図面作成・顧客承認に時間がかかり、製作期間を十分に取れない"
+    ],
+    [
+     15,
+     "営業の担当者らとの打合せで、作業者が持ち場を離れることが多い"
+    ]
+   ],
+   "shushi": "納期遅延の原因になっている営業部門の問題を整理し、解決の手を助言する力をみる。",
+   "e": "・**題意**：C社の大きな悩みである納期遅延について、営業部門で起きている問題点（a）と対応策（b）を各60字。出題の趣旨は、遅れに影響している営業部門の問題点の整理と、解決策の助言。\n・**組み立て**：営業部門の受け持ち（引合い・見積 → 契約 → 製作図と施工図・顧客の承認 → 施工管理と引渡し）のうち、製作より前の段階で時間がかかる所を拾う。問題点は、承認の段階の変更の多さと、モニュメントの造形の摺合わせ → 製作期間が足りない。対応策は、仕様と造形を見積の段階で詰め（前倒し）、変更の期限を契約で決めて、製作期間を確保する。\n**仕様を固める時期の前倒し（模式図）**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 118\" role=\"img\" aria-label=\"仕様を固める時期の前倒し（模式図）\" font-size=\"12\"><text x=\"38\" y=\"42.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">今</text><path d=\"M44 58L352 58\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><rect x=\"93.7\" y=\"22\" width=\"49.7\" height=\"32\" style=\"fill:var(--ink-3);fill-opacity:0.16;stroke:currentColor\" stroke-width=\"1\"/><text x=\"118.5\" y=\"42.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">見積</text><rect x=\"143.4\" y=\"22\" width=\"114.3\" height=\"32\" style=\"fill:var(--drop);fill-opacity:0.3;stroke:var(--drop)\" stroke-width=\"1\"/><text x=\"200.5\" y=\"42.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">図面・承認</text><rect x=\"257.6\" y=\"22\" width=\"64.6\" height=\"32\" style=\"fill:var(--good);fill-opacity:0.3;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"289.9\" y=\"42.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">製作</text><rect x=\"322.2\" y=\"22\" width=\"29.8\" height=\"32\" style=\"fill:var(--ink-3);fill-opacity:0.16;stroke:currentColor\" stroke-width=\"1\"/><text x=\"337.1\" y=\"42.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">据付</text><text x=\"38\" y=\"82.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">対策後</text><path d=\"M44 98L352 98\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><rect x=\"44.0\" y=\"62\" width=\"99.4\" height=\"32\" style=\"fill:var(--warn);fill-opacity:0.3;stroke:var(--warn)\" stroke-width=\"1\"/><text x=\"93.7\" y=\"82.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">仕様と造形を固める</text><rect x=\"143.4\" y=\"62\" width=\"64.6\" height=\"32\" style=\"fill:var(--ink-3);fill-opacity:0.16;stroke:currentColor\" stroke-width=\"1\"/><text x=\"175.6\" y=\"82.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">図面・承認</text><rect x=\"207.9\" y=\"62\" width=\"89.4\" height=\"32\" style=\"fill:var(--good);fill-opacity:0.3;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"252.6\" y=\"82.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">製作</text><rect x=\"297.4\" y=\"62\" width=\"29.8\" height=\"32\" style=\"fill:var(--ink-3);fill-opacity:0.16;stroke:currentColor\" stroke-width=\"1\"/><text x=\"312.3\" y=\"82.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">据付</text><path d=\"M44 18L44 98\" style=\"stroke:currentColor\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M44 98L352 98\" style=\"stroke:currentColor\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M143.4 14L143.4 98\" style=\"stroke:var(--drop)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"143.4\" y=\"11\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:var(--drop)\">契約</text><path d=\"M327.2 14L327.2 98\" style=\"stroke:var(--drop)\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"327.2\" y=\"11\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:var(--drop)\">引渡日</text></svg>\n【図】長さは模式（与件に段階ごとの日数はない。与件にあるのは、契約から引渡しまで平均約2か月と、最終の引渡日が決まっていること）。今は製作の期間が短く、据付が引渡日を越える（納期遅延）。見積の段階で詰める分、契約の後の図面と承認が短くなり、製作期間を取れる。\n・**別の答え方**：「モニュメントは承認の後も打合せが要ることがあり、製造の作業者が持ち場を離れる → 打合せの時期と窓口を決める」「担当者が受注から引渡しまで受け持つので、施工管理などを分担する」（与件に負荷の記述はなく、図面を誰が描くかも書かれていない。書くなら短く）「過去の図面を流用し、図面を早く描く」「3次元CADで完成の姿を見せて承認を早める」（ITは第3問の中心）。\n【ひっかけ注意】営業部門の設問なので、班・計画・工場の話（製造部門）は設問2に回す。「顧客に変更を控えてもらう」だけでは、C社の業務の対応策にならない。変更を減らす仕組み（確認書・期限）を書く。\n【2次】j3.link.design|設計・開発と営業の連携\n【2次】j3.prod.flow|ボトルネック・段取りと納期\n【1次】unei.1.2.4|製品開発・製品設計（フロントローディング）"
+  },
+  {
+   "k": "q2b",
+   "h": "第2問（設問2）",
+   "dai": 2,
+   "pts": 20,
+   "ask": "第2問の前提と配点の扱い（20点は目安）は設問1と同じ。設問2は、製造部門で起きている問題点（a）と、それへの対応策（b）。各60字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "(a) 問題点",
+     "limit": 60
+    },
+    {
+     "k": "b",
+     "label": "(b) 対応策",
+     "limit": 60
+    }
+   ],
+   "model": {
+    "a": "工程順序や工数見積の標準化が未確立で製作が計画を超え、班の技術力に差がある。工場が狭く運搬・歩行や打合せの不稼働が多い。",
+    "b": "工程順序と標準工数を定め班の負荷を見て計画し、技能を標準化して班の技術差を縮める。レイアウトを見直し運搬・歩行を減らす。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "工程順序・工数見積の標準化が未確立",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "班の技術力に差がある",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "運搬・歩行や打合せの不稼働が多い",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "標準工数を定め班の負荷を見て計画",
+     "w": 4
+    },
+    {
+     "f": "b",
+     "t": "技能を標準化し班の技術差を縮める",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "レイアウトを見直し運搬・歩行を減らす",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     9,
+     "形の複雑な、高い加工技術の要る受注では、製作が計画より長引き、納期に遅れる"
+    ],
+    [
+     11,
+     "切断と曲げはNC加工機で2名。溶接・組立と研磨は手作業で、5名ずつの4班が受注製品ごとに受け持ち、班リーダーの熟練技術者が作業を管理する。班で技術力に差があり、高度な製品は任せられない班もある"
+    ],
+    [
+     12,
+     "モニュメントは複雑な曲線の形が多く、全工程で製作図を理解する力と高い加工技術が要る"
+    ],
+    [
+     13,
+     "製造部長が月次で、受注と仕様の情報から納期の順に計画し、難しさなどを考えて班に振り分ける。工程の順序と工数の見積もりは、標準化が確立していない"
+    ],
+    [
+     14,
+     "加工物の大型化で溶接・組立と研磨の作業スペースが取りにくく、新しい製品に着手すると作業途中の加工物を動かす"
+    ],
+    [
+     15,
+     "製造部長が納期遅延の問題点をつかむために調べた。不稼働は材料・工具の運搬や歩行などモノの移動が多く、打合せで作業者が持ち場を離れることも多い"
+    ]
+   ],
+   "shushi": "納期遅延の原因になっている製造部門の問題を整理し、解決の手を助言する力をみる。",
+   "e": "・**題意**：同じ納期遅延について、製造部門で起きている問題点（a）と対応策（b）を各60字。出題の趣旨は設問1と同じ組み立てで、対象が製造部門。\n・**組み立て**：生産の現状の段落（班、製品ごとの難しさ、検査、計画、工場、稼働調査）から、遅れにつながる所を3つ拾い、対応策を対にする。①計画：工程の順序と工数の見積もりの標準化が未確立で、高度な製品の製作が計画を超える → 標準を定め、班の負荷を見て計画。②人：班の技術力の差 → 熟練者の技能を標準化して差を縮める。③場所と動き：工場が狭く、運搬・歩行や打合せの不稼働が多い → レイアウトを見直す。\n**製造部門の今と対応策**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 348\" role=\"img\" aria-label=\"製造部門の今と対応策\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"25.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"135.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今（与件）</text><text x=\"290.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">対応策（解答例）</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">計画</text><text x=\"56\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">製造部長が月次で、</text><text x=\"56\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">納期の順に組む。工程の</text><text x=\"56\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">順序と工数の見積もりは、</text><text x=\"56\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">標準化が未確立。高度な</text><text x=\"56\" y=\"99.1\" font-size=\"11\" style=\"fill:currentColor\">製品は製作が計画より長引く</text><text x=\"226\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">①工程順序と</text><text x=\"226\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">標準工数を定め、</text><text x=\"226\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">班の負荷を見て計画する</text><path d=\"M1 106.2L359 106.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"144.1\" font-size=\"11\" style=\"fill:currentColor\">班</text><text x=\"56\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">5名ずつの4班が</text><text x=\"56\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">受注製品ごとに受け持つ。</text><text x=\"56\" y=\"151.7\" font-size=\"11\" style=\"fill:currentColor\">技術力に差があり、高度な</text><text x=\"56\" y=\"166.9\" font-size=\"11\" style=\"fill:currentColor\">製品は任せられない班がある</text><text x=\"226\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">②熟練者の技能を</text><text x=\"226\" y=\"144.1\" font-size=\"11\" style=\"fill:currentColor\">標準化し、</text><text x=\"226\" y=\"159.3\" font-size=\"11\" style=\"fill:currentColor\">班の技術の差を縮める</text><path d=\"M1 174.0L359 174.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"211.9\" font-size=\"11\" style=\"fill:currentColor\">工場</text><text x=\"56\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">加工物の大型化で、溶接・</text><text x=\"56\" y=\"204.3\" font-size=\"11\" style=\"fill:currentColor\">組立と研磨の作業スペースが</text><text x=\"56\" y=\"219.5\" font-size=\"11\" style=\"fill:currentColor\">足りない。新しい製品に</text><text x=\"56\" y=\"234.7\" font-size=\"11\" style=\"fill:currentColor\">着手すると仕掛品を動かす</text><text x=\"226\" y=\"204.3\" font-size=\"11\" style=\"fill:currentColor\">③レイアウトを見直し、</text><text x=\"226\" y=\"219.5\" font-size=\"11\" style=\"fill:currentColor\">運搬と歩行を減らす</text><path d=\"M1 241.8L359 241.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"272.1\" font-size=\"11\" style=\"fill:currentColor\">稼働</text><text x=\"56\" y=\"256.9\" font-size=\"11\" style=\"fill:currentColor\">不稼働は運搬・歩行など</text><text x=\"56\" y=\"272.1\" font-size=\"11\" style=\"fill:currentColor\">モノの移動が多い。打合せで</text><text x=\"56\" y=\"287.3\" font-size=\"11\" style=\"fill:currentColor\">持ち場を離れることも多い</text><text x=\"226\" y=\"256.9\" font-size=\"11\" style=\"fill:currentColor\">③のほか、</text><text x=\"226\" y=\"272.1\" font-size=\"11\" style=\"fill:currentColor\">打合せは設問1の前倒しと</text><text x=\"226\" y=\"287.3\" font-size=\"11\" style=\"fill:currentColor\">第3問の共有で減らす</text><path d=\"M1 294.4L359 294.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"324.7\" font-size=\"11\" style=\"fill:currentColor\">検査</text><text x=\"56\" y=\"309.5\" font-size=\"11\" style=\"fill:currentColor\">モニュメントはデザイナーの</text><text x=\"56\" y=\"324.7\" font-size=\"11\" style=\"fill:currentColor\">立会いで検査し、</text><text x=\"56\" y=\"339.9\" font-size=\"11\" style=\"fill:currentColor\">手直しが出ることがある</text><text x=\"226\" y=\"324.7\" font-size=\"11\" style=\"fill:currentColor\">別の答え</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M50 0L50 346.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M220 0L220 346.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"346.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】稼働調査は、製造部長が納期遅延の問題点をつかむために行ったもの（与件）。打合せで持ち場を離れることは、設問1の前倒しと第3問の情報の共有で減らす。\n・**別の答え方**：「月次の計画を週ごとに見直す」「工具と材料の置き場を決める（5S）」「班に振り分けるとき、技術力と負荷の両方を見る」「モニュメントは製作の途中でデザイナーと確かめ、最終検査での手直しを減らす」。\n【ひっかけ注意】営業の話（承認・変更）は設問1。ITでの情報の共有は第3問の中心なので、ここは業務のやり方（標準・技能・配置）で書く。\n【2次】j3.prod.plan|生産計画と生産統制\n【2次】j3.prod.skill|作業の標準化と技能の継承\n【1次】unei.1.3.2|分析手法（稼働分析）\n【1次】unei.1.4.4|工場計画（SLP・レイアウト）"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 20,
+   "ask": "設問文の前提：社長は、納期遅延を防ぐ手として、社内のIT化を考えている（与件にも、改善の活動を支える仕組みとしてIT化の検討がある）。どんなIT活用をすべきかの助言。120字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "IT活用",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "①2次元CADを3次元CADに替え、完成形を立体で示して顧客と早く合意し、変更を減らす。②受注・仕様・図面・生産計画・進捗をデータベースで一元管理し、営業部と製造部が即時に共有して打合せを減らす。これにより製作期間を確保し納期遅延を防ぐ。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "3次元CADで完成形を示し早く合意",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "受注〜進捗の情報をDBで一元管理",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "営業部と製造部で共有し打合せを減らす",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "製作期間を確保し納期遅延を防ぐ",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     8,
+     "設計は早くから2次元CAD。承認の段階で仕様・図面の変更が多く、モニュメントは造形の摺合わせに時間がかかる"
+    ],
+    [
+     9,
+     "製作の前の段階に時間がかかり、製作期間を十分に取れない"
+    ],
+    [
+     10,
+     "全社で「納期遅延の根絶」を掲げて業務全体を見直し、対策を支える仕組みとしてIT化を検討している"
+    ],
+    [
+     12,
+     "モニュメントは全工程で製作図を理解する力が要る"
+    ],
+    [
+     13,
+     "製造部長が、営業部からの受注と、設計担当者からの製品の仕様の情報で、月次の計画を作る"
+    ],
+    [
+     15,
+     "作業者どうしの打合せと、営業の担当者との打合せのための不在が多い"
+    ]
+   ],
+   "shushi": "納期遅延の対策として役立つ、社内でのITの使い方を助言する力をみる。",
+   "e": "・**題意**：社長が考える社内のIT化について、納期遅延の対策としてのIT活用を助言する（120字）。出題の趣旨も、納期遅延の対策に役立つ社内のIT活用。\n・**組み立て**：遅れの元を、ITでつなげる情報に置き換える。①図面：2次元の図面では造形が伝わりにくく、承認の段階で変更が多い → 3次元CADで完成の姿を早く共有する。②部門の間の情報：打合せが多く、作業者が持ち場を離れる（受注・仕様・図面・計画・進捗を部門の間で共有する仕組みの記述は与件にない）→ データベースで一元管理し、営業部と製造部が即時に見る。効果は、打合せが減り、製作期間を確保して遅れを防ぐこと。\n**情報ごとの今とIT活用**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 333\" role=\"img\" aria-label=\"情報ごとの今とIT活用\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"35.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">情報</text><text x=\"150.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今（与件）</text><text x=\"295.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">IT活用（解答例）</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">図面</text><text x=\"76\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">早くから2次元CAD。</text><text x=\"76\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">承認の段階で仕様・</text><text x=\"76\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">図面の変更が多い。</text><text x=\"76\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">モニュメントは造形の</text><text x=\"76\" y=\"99.1\" font-size=\"11\" style=\"fill:currentColor\">摺合わせに時間がかかる</text><text x=\"236\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">①3次元CADで完成の</text><text x=\"236\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">姿を立体で示し、</text><text x=\"236\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">早く合意する</text><path d=\"M1 106.2L359 106.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">製作図の</text><text x=\"6\" y=\"144.1\" font-size=\"11\" style=\"fill:currentColor\">理解</text><text x=\"76\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">モニュメントは全工程で</text><text x=\"76\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">製作図を読み取る力が要る。</text><text x=\"76\" y=\"151.7\" font-size=\"11\" style=\"fill:currentColor\">作業者どうしの打合せが多い</text><text x=\"236\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">①の立体のデータを</text><text x=\"236\" y=\"144.1\" font-size=\"11\" style=\"fill:currentColor\">製造部も見る</text><path d=\"M1 158.8L359 158.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">受注・</text><text x=\"6\" y=\"204.3\" font-size=\"11\" style=\"fill:currentColor\">仕様・計画</text><text x=\"76\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">製造部長が、</text><text x=\"76\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">営業部からの受注と、</text><text x=\"76\" y=\"204.3\" font-size=\"11\" style=\"fill:currentColor\">設計担当者からの仕様の</text><text x=\"76\" y=\"219.5\" font-size=\"11\" style=\"fill:currentColor\">情報で、月次の計画を組む</text><text x=\"236\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">②データベースで</text><text x=\"236\" y=\"204.3\" font-size=\"11\" style=\"fill:currentColor\">一元管理する</text><path d=\"M1 226.6L359 226.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"264.5\" font-size=\"11\" style=\"fill:currentColor\">進捗・変更</text><text x=\"76\" y=\"241.7\" font-size=\"11\" style=\"fill:currentColor\">営業の担当者らとの</text><text x=\"76\" y=\"256.9\" font-size=\"11\" style=\"fill:currentColor\">打合せで、作業者が持ち</text><text x=\"76\" y=\"272.1\" font-size=\"11\" style=\"fill:currentColor\">場を離れる。承認の後も</text><text x=\"76\" y=\"287.3\" font-size=\"11\" style=\"fill:currentColor\">打合せが要ることがある</text><text x=\"236\" y=\"249.3\" font-size=\"11\" style=\"fill:currentColor\">②営業部と製造部が</text><text x=\"236\" y=\"264.5\" font-size=\"11\" style=\"fill:currentColor\">即時に共有し、</text><text x=\"236\" y=\"279.7\" font-size=\"11\" style=\"fill:currentColor\">打合せを減らす</text><path d=\"M1 294.4L359 294.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"317.1\" font-size=\"11\" style=\"fill:currentColor\">工数の実績</text><text x=\"76\" y=\"309.5\" font-size=\"11\" style=\"fill:currentColor\">工数の見積もりの</text><text x=\"76\" y=\"324.7\" font-size=\"11\" style=\"fill:currentColor\">標準化が未確立</text><text x=\"236\" y=\"309.5\" font-size=\"11\" style=\"fill:currentColor\">別の答え：実績を</text><text x=\"236\" y=\"324.7\" font-size=\"11\" style=\"fill:currentColor\">蓄えて標準工数に使う</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M70 0L70 330.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M230 0L230 330.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"330.8\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n・**別の答え方**：「工数の実績を記録して蓄え、標準工数と計画の精度を上げる」（設問2の標準化を支える）「3次元のデータをNC加工機の加工に使う（CAD/CAM）」「進捗を見える化し、計画を随時見直す」。\n【ひっかけ注意】「IT化を進める」「システムを入れる」だけでは、C社のどの遅れに効くかが分からない。どの情報を誰が使い、どの段階が短くなるか（承認・打合せ）まで書く。問われたのは社内のIT活用なので、取引先とのシステムの連携を中心にしない（3次元CADは社内の設計の道具で、その画面を顧客との合意にも使う）。\n【2次】j3.link.it|ITとデータの活用\n【1次】unei.1.2.2|生産技術・情報システム（CAD・CIM）\n【1次】joho.1.3.1|データベースの種類と構成"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 20,
+   "ask": "設問文の前提：社長は、付加価値が高いモニュメント製品の事業を広げることを、戦略に据えている。この事業をどう充実させ、拡大していくべきかの助言。120字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "充実と拡大",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "都市型建築の増加を捉え、建築案件のデザイナーに鏡面仕上げ技術と設計から据付までの一貫対応を提案する。熟練者の技能を標準化しOJTでモニュメントを担える班を増やし、3次元CADで意匠を形にし手直しを減らす。これにより高付加価値の受注を伸ばす。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "都市型建築の増加を捉えデザイナーに提案",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "鏡面仕上げの技術と一貫対応を訴求",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "技能を標準化し担える班を増やす",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "3次元CADで意匠を形にし手直し減",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "高付加価値の受注を伸ばす",
+     "w": 2
+    }
+   ],
+   "basis": [
+    [
+     2,
+     "工場の建屋の制約で、設置の高さ7m以内の製品に限る"
+    ],
+    [
+     3,
+     "鏡面仕上げなど表面の品質にこだわり、溶接・研磨の技術を高めた"
+    ],
+    [
+     4,
+     "設計から製作・据付工事までを一貫して受注できる"
+    ],
+    [
+     5,
+     "建築プロジェクトで外装のデザインを担ったデザイナーの依頼がきっかけで、モニュメントの受注を始めた"
+    ],
+    [
+     6,
+     "都市型の建築が増えて製作依頼が増加。受注量の変動は大きいが売上の40％で、付加価値が高く、今後も受注増を狙う"
+    ],
+    [
+     8,
+     "モニュメントは造形の摺合わせに時間がかかる"
+    ],
+    [
+     11,
+     "高度な製品は任せられない班もある"
+    ],
+    [
+     12,
+     "全工程で高い加工技術が要り、最終検査ではデザイナーの指示で手直しが出ることがある"
+    ],
+    [
+     14,
+     "加工物の大型化で工場が手狭"
+    ]
+   ],
+   "shushi": "モニュメント事業を充実させ広げようとするC社の戦略について、助言する力をみる。",
+   "e": "・**題意**：社長が戦略に据えるモニュメント製品の事業を、どう充実させ（作る力・提案の力）、どう拡大する（受注）かの助言（120字）。出題の趣旨は、モニュメント事業を充実させ広げたいC社の戦略への助言。\n・**組み立て**：拡大：機会（都市型の建築の増加）に、強み（溶接・研磨の技術、設計から据付までの一貫受注）を当て、依頼主のデザイナーに提案する。充実：受注が増えても作れるように、弱み（任せられない班がある）を補い、モニュメントを担える班を増やす。設計では、造形の摺合わせと検査の手直しを減らす。効果は、付加価値の高い受注が伸びること。\n**モニュメント事業の今と方策**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 272\" role=\"img\" aria-label=\"モニュメント事業の今と方策\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"24.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"134.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">C社の今（与件）</text><text x=\"290.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">方策（解答例）</text><text x=\"6\" y=\"53.5\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--warn)\">機会</text><text x=\"54\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">都市型の建築が増え、</text><text x=\"54\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">製作依頼が増加。</text><text x=\"54\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">売上の4割で、付加価値が高い</text><text x=\"226\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">拡大：受注を増やす</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"106.1\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"54\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">溶接・研磨の技術</text><text x=\"54\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">（鏡面仕上げ）、</text><text x=\"54\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">設計から据付までの一貫受注</text><text x=\"226\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">拡大：建築案件の</text><text x=\"226\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">デザイナーに提案</text><path d=\"M1 128.4L359 128.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"158.7\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">生産</text><text x=\"54\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">全工程で高い技術が要るが、</text><text x=\"54\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">高度な製品は</text><text x=\"54\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">任せられない班がある</text><text x=\"226\" y=\"151.1\" font-size=\"11\" style=\"fill:currentColor\">充実：技能の標準化と</text><text x=\"226\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">OJTで担える班を増やす</text><path d=\"M1 181.0L359 181.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"211.3\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">設計</text><text x=\"54\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">造形の摺合わせに</text><text x=\"54\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">時間がかかる。最終検査で</text><text x=\"54\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">デザイナーの手直しが出る</text><text x=\"226\" y=\"203.7\" font-size=\"11\" style=\"fill:currentColor\">充実：3次元CADで意匠を</text><text x=\"226\" y=\"218.9\" font-size=\"11\" style=\"fill:currentColor\">形にし、手直しを減らす</text><path d=\"M1 233.6L359 233.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"256.3\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">制約</text><text x=\"54\" y=\"248.7\" font-size=\"11\" style=\"fill:currentColor\">受注量の変動が大きい。工場は</text><text x=\"54\" y=\"263.9\" font-size=\"11\" style=\"fill:currentColor\">手狭で、設置の高さは7m以内</text><text x=\"226\" y=\"256.3\" font-size=\"11\" style=\"fill:currentColor\">別の答え</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M48 0L48 270.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M220 0L220 270.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"270.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n・**別の答え方**：「工場のレイアウトを見直し、大型の加工物の作業スペースをつくる」（手狭で、設置の高さは7m以内）「ビル建築用の製品と組み合わせて、受注の変動をならす」「デザイナーの構想の段階から加わり、素材と仕上げを提案する」「ビル建築用の製品の顧客（建築用金属製品メーカー）とのつながりから、建築案件のモニュメントの引合いを得る」。\n【ひっかけ注意】「営業を強める」だけでは、増えた受注を作りきれない（班の技術力の差、納期遅延）。拡大（受注）と充実（作る力）の両方を書く。第2問・第3問の答え（標準化・3次元CAD）と矛盾させない。\n【2次】j3.strat.future|新規事業と今後の戦略\n【1次】kigyo.1.1.6|コア・コンピタンス\n【1次】kigyo.3.4.5|生産財マーケティング"
+  }
+ ]
+}

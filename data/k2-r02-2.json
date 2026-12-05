@@ -1,0 +1,400 @@
+{
+ "id": "k2-r02-2",
+ "y": 2,
+ "j": 2,
+ "theme": "離島のハーブ栽培と加工：取引先・自社サイト・ツアー",
+ "gist": [
+  "ハーブの無農薬栽培と粉末への加工、従業者10名",
+  "X島：絶景、温暖で海の遊び、星空。農業と観光が主力",
+  "島は若者の流出・高齢化・耕作放棄地で活力低下",
+  "島育ちの社長が窮状の打開を志し、約10年前に設立",
+  "ハーブY：島に自生し、健康・長寿の言い伝え",
+  "試験場の支援で無農薬・年4〜5回収穫の栽培法",
+  "練り込みの試作品は不振、知名度の低さを痛感",
+  "大手製薬Z社が効能と社長の姿勢・思いを評価",
+  "島内に工場を建て、粉末にして輸送費を抑える",
+  "Z社製品が30〜40代女性に支持、ハーブは島の顔に",
+  "Z社製品は鈍化、2〜3年で製造中止の可能性",
+  "安眠ハーブに引き合い、Z社依存は変わらず",
+  "自社ブランドに再挑戦、安眠の茶を自社サイトで",
+  "事業の早期の見直しへ、診断士に相談"
+ ],
+ "lesson": [
+  "第1問のSWOTは「現在」のB社。Z社の取引の縮小（T）や安眠ハーブの引き合い（O）など今の事実を使い、後の設問で使う要素を優先する。以前の試作品の不振は、今の弱み（自社製品の開発・販売の実績の乏しさ）として読む。",
+  "「取引先構成」を問われたら、1社への依存を下げる分散の方向を示す。B社は原料の売り手なので、「異なるターゲット層」は取引先の製品を買う最終の消費者の層で考え、その層に届く業種の企業を選ぶ（第2問）。",
+  "枠組みの指定（製品・市場マトリックス）には、製品と市場がそれぞれ今のものか新しいものかを示して象限の名で結び、出題の趣旨が問う今の事業との関係（共有する資源）を添える（第3問設問1）。",
+  "場面の条件を守る：第3問設問2は「サイト上」の施策、第4問は「観光以外」の訪問のプログラム。第4問はB社の強み（栽培・加工）と島の文化の両方を体験にして、B社と島の両方のファンにする。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 20,
+   "ask": "現在のB社の状況を、SWOT分析で整理する。各要素を①〜④の欄に各40字以内（設問文は欄ごとの区分を書いていない。ここではS・W・O・Tの順とした）。配点は第1問で計20点（欄ごとの内訳は示されていない。各5点は目安）。問題の注意事項：新型コロナとその影響は考えなくてよい。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "①強み（S）",
+     "limit": 40
+    },
+    {
+     "k": "b",
+     "label": "②弱み（W）",
+     "limit": 40
+    },
+    {
+     "k": "c",
+     "label": "③機会（O）",
+     "limit": 40
+    },
+    {
+     "k": "d",
+     "label": "④脅威（T）",
+     "limit": 40
+    }
+   ],
+   "model": {
+    "a": "無農薬で高品質なハーブを年4〜5回収穫できる栽培技術と、大手Z社との取引実績。",
+    "b": "Z社との取引への依存が続き、自社ブランド製品の開発・販売の実績が乏しい点。",
+    "c": "ヘルスケア市場の拡大と安眠ハーブへの引き合い、大都市圏の女性からの注文。",
+    "d": "Z社製品の販売鈍化で取引が減り、2〜3年で製造中止の可能性。業界の激しい競争。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "無農薬・高品質、年4〜5回収穫の栽培",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "大手Z社との取引実績",
+     "w": 2
+    },
+    {
+     "f": "b",
+     "t": "Z社との取引への依存",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "自社製品の開発・販売の実績が乏しい",
+     "w": 2
+    },
+    {
+     "f": "c",
+     "t": "市場の拡大と安眠ハーブの引き合い",
+     "w": 3
+    },
+    {
+     "f": "c",
+     "t": "大都市圏の女性からの注文",
+     "w": 2
+    },
+    {
+     "f": "d",
+     "t": "Z社の取引減少と製造中止の可能性",
+     "w": 3
+    },
+    {
+     "f": "d",
+     "t": "メーカー間（業界）の激しい競争",
+     "w": 2
+    }
+   ],
+   "basis": [
+    [
+     6,
+     "農業試験場の支援で、無農薬・高品質のハーブを同じ畑で年4〜5回とれる栽培法を開発"
+    ],
+    [
+     7,
+     "ハーブ入りの乾麺・焼き菓子の試作品は、大都市のフェアで売上げが振るわず、自社での製品開発をいったんやめた"
+    ],
+    [
+     8,
+     "健康志向でヘルスケア市場は伸びているが、メーカーどうしの競争も激しい"
+    ],
+    [
+     10,
+     "Z社の製品を通じ、健康に関心の高い人々に、ハーブは島を代表するものとして知られた"
+    ],
+    [
+     11,
+     "Z社の製品の売れ行きが鈍り、取引量が少しずつ減少。担当者から、2〜3年で製造をやめる可能性が高いと伝えられた"
+    ],
+    [
+     12,
+     "安眠の効果があるとされるハーブに、メーカーなどから原料の引き合い（Z社との実績が安心材料）。成立した取引は少量で、Z社への依存は続く"
+    ],
+    [
+     13,
+     "試しに作った安眠の茶を自社サイトで売ると、大都市圏に住む20代後半〜50代の女性から注文"
+    ]
+   ],
+   "shushi": "B社の内と外の経営環境を読み解く力をみる（内部と外部の環境の分析）。",
+   "e": "・**題意**：現在のB社をSWOTで、4つの欄に各40字（出題の趣旨も、社内と社外の経営環境の分析）。時点は「現在」。配点は大問で20点（欄ごとは示されていない。各5点は目安）。\n**SWOTの要素と使う設問**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 406\" role=\"img\" aria-label=\"SWOTの要素と使う設問\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"20.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"146.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の根拠（要約）</text><text x=\"306.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">使う設問</text><text x=\"20.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">S</text><text x=\"46\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">無農薬・高品質で、</text><text x=\"46\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">同じ畑で年4〜5回収穫できる栽培技術</text><text x=\"258\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">第2問・第4問</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"20.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">S</text><text x=\"46\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">大手Z社との約10年の取引実績</text><text x=\"46\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">（引き合いの安心材料）</text><text x=\"258\" y=\"83.3\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"20.0\" y=\"120.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">S</text><text x=\"46\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">島内の工場で、</text><text x=\"46\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">とれたてを粉末に加工できる</text><text x=\"258\" y=\"120.7\" font-size=\"11\" style=\"fill:currentColor\">第4問（見学）</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"20.0\" y=\"150.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">W</text><text x=\"46\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">Z社との取引への依存が続く</text><text x=\"258\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 157.6L359 157.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"20.0\" y=\"180.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">W</text><text x=\"46\" y=\"172.7\" font-size=\"11\" style=\"fill:currentColor\">練り込みの試作品は不振。</text><text x=\"46\" y=\"187.9\" font-size=\"11\" style=\"fill:currentColor\">製品の製造はOEMに委託</text><text x=\"258\" y=\"180.3\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><path d=\"M1 195.0L359 195.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"20.0\" y=\"217.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">O</text><text x=\"46\" y=\"210.1\" font-size=\"11\" style=\"fill:currentColor\">健康志向でヘルスケア市場が拡大。</text><text x=\"46\" y=\"225.3\" font-size=\"11\" style=\"fill:currentColor\">安眠ハーブに引き合い</text><text x=\"258\" y=\"217.7\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 232.4L359 232.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"20.0\" y=\"255.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">O</text><text x=\"46\" y=\"247.5\" font-size=\"11\" style=\"fill:currentColor\">自社サイトの茶に、</text><text x=\"46\" y=\"262.7\" font-size=\"11\" style=\"fill:currentColor\">大都市圏の20代後半〜50代女性の注文</text><text x=\"258\" y=\"255.1\" font-size=\"11\" style=\"fill:currentColor\">第3問・第4問</text><path d=\"M1 269.8L359 269.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"20.0\" y=\"292.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">O</text><text x=\"46\" y=\"284.9\" font-size=\"11\" style=\"fill:currentColor\">健康に関心の高い層で、</text><text x=\"46\" y=\"300.1\" font-size=\"11\" style=\"fill:currentColor\">ハーブが島の顔として知られた</text><text x=\"258\" y=\"292.5\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 307.2L359 307.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"20.0\" y=\"329.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">T</text><text x=\"46\" y=\"322.3\" font-size=\"11\" style=\"fill:currentColor\">Z社製品の鈍化と取引の減少。</text><text x=\"46\" y=\"337.5\" font-size=\"11\" style=\"fill:currentColor\">2〜3年で製造中止の可能性</text><text x=\"258\" y=\"329.9\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 344.6L359 344.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"20.0\" y=\"359.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">T</text><text x=\"46\" y=\"359.7\" font-size=\"11\" style=\"fill:currentColor\">メーカー間の競争が激しい</text><text x=\"258\" y=\"359.7\" font-size=\"11\" style=\"fill:currentColor\">第2問（差別化）</text><path d=\"M1 366.8L359 366.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"20.0\" y=\"389.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">T</text><text x=\"46\" y=\"381.9\" font-size=\"11\" style=\"fill:currentColor\">島の若者の流出・</text><text x=\"46\" y=\"397.1\" font-size=\"11\" style=\"fill:currentColor\">高齢化・耕作放棄地の増加</text><text x=\"258\" y=\"389.5\" font-size=\"11\" style=\"fill:currentColor\">—</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M40 0L40 403.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M252 0L252 403.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"403.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】後の設問の根拠になる要素を優先した。40字の1つの欄に要素は2〜3つ。\n・**組み立て**：S＝栽培技術（第2問で品質を訴え、第4問の体験の土台にもなる）と大手Z社との取引実績（第2問で新しい取引先に訴える）。W＝Z社への依存（第2問）と自社製品の実績の乏しさ（第3問）。O＝ヘルスケア市場の拡大と安眠ハーブの引き合い（第2問）、大都市圏の女性の注文（第3問）。T＝Z社の取引の縮小と製造中止の可能性（第2問の前提）、メーカー間の競争。\n・**別の答え方**：Sに「島内の工場で、とれたてを粉末にする加工」「健康・長寿の言い伝えのある希少なハーブ」「6〜7種類のハーブを育てる」。Oに「健康に関心の高い層でハーブが島の顔として知られた」「島民がB社を誇りに思い始めた」。Tに「島の若者の流出・高齢化・耕作放棄地の増加（人手の確保が難しくなる）」。\n【ひっかけ注意】Z社の製造中止は「可能性が高い」と告げられた段階で、決まったことではない。大消費地での知名度の低さは、試作品を売った当時に社長が痛感したことで、その後Z社の製品で健康に関心の高い層には知られた。今の弱みとして書くなら、自社ブランドの実績や知名度に絞る。島の人口流出などはB社の外のこと（T）。\n【2次】j2.base.anal|現状分析の設問（SWOT・3C）\n【1次】kigyo.1.1.3|戦略策定プロセス（SWOT分析とクロスSWOT）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 30,
+   "ask": "前提（設問文）：Z社との取引が縮小するため、B社はYの乾燥粉末を売る新しい取引先企業を探している。B社は、Z社の製品と違うターゲット層を得たいと考えている。問いは、今後のB社にとって望ましい取引先の構成の方向性（助言）。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "取引先構成の方向性",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "Z社依存を改め、Z社製品と客層の違う複数の業種の企業へ分散する。健康・長寿の言い伝えを生かす高齢者向けの健康食品や、家庭向けの茶・調味料のメーカーに、無農薬・高品質と取引実績を訴え、経営を安定させる。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "Z社依存を下げ分散し、経営を安定",
+     "w": 8
+    },
+    {
+     "f": "a",
+     "t": "客層がZ社製品と違う業種を選ぶ",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "高齢者向け健康食品のメーカー",
+     "w": 7
+    },
+    {
+     "f": "a",
+     "t": "家庭向けの茶・調味料のメーカー",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "無農薬・高品質と取引実績を訴える",
+     "w": 6
+    }
+   ],
+   "basis": [
+    [
+     5,
+     "ハーブYは島で健康・長寿に良いとされ、高齢者は普段の料理で食べている"
+    ],
+    [
+     6,
+     "無農薬・高品質で、同じ畑で年4〜5回とれる（量を安定して出せる）"
+    ],
+    [
+     7,
+     "ハーブは、茶・調味料・健康食品・アロマオイル・香水などの原料に使える"
+    ],
+    [
+     10,
+     "Z社の製品（ドリンク・サプリメント）は、主に30〜40代の女性が支持した"
+    ],
+    [
+     11,
+     "Z社との取引量が減り、2〜3年で製造をやめる可能性が高い"
+    ],
+    [
+     12,
+     "Z社と取引してきた実績が安心材料になり、Yとは別の安眠ハーブに、ほかのメーカーから引き合いが来る。Z社への依存は変わらない"
+    ]
+   ],
+   "shushi": "B社の今の状況を踏まえ、既存の製品の新しい売り先を提言する力をみる。",
+   "e": "・**題意**：前提はZ社との取引の縮小（製造中止の可能性）。B社はYの乾燥粉末の新しい取引先企業を探し、Z社の製品と違うターゲット層を得たい（どちらも設問文）。問いは、今後の望ましい取引先の構成の方向性。出題の趣旨は、現状を踏まえた既存製品の新しい販売先。\n**取引先の候補と客層**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 227\" role=\"img\" aria-label=\"取引先の候補と客層\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"56.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">取引先の候補</text><text x=\"188.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">最終製品／客層</text><text x=\"312.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">判断</text><text x=\"6\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">Z社（今の取引先）</text><text x=\"118\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">ドリンク・サプリメント</text><text x=\"118\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">／主に30〜40代の女性</text><text x=\"270\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">縮小へ。</text><text x=\"270\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">依存を下げる</text><rect x=\"1\" y=\"60.6\" width=\"358\" height=\"37.4\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">高齢者向けの</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">健康食品のメーカー</text><text x=\"118\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">健康・長寿の言い伝えを</text><text x=\"118\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">生かす健康食品／高齢者</text><text x=\"270\" y=\"83.3\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">中心</text><rect x=\"1\" y=\"98.0\" width=\"358\" height=\"37.4\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">茶・調味料などの</text><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">食品メーカー</text><text x=\"118\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">日々の食卓で使う品</text><text x=\"118\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">／幅広い世代の家庭</text><text x=\"270\" y=\"120.7\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">中心</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"158.1\" font-size=\"11\" style=\"fill:currentColor\">化粧品・</text><text x=\"6\" y=\"173.3\" font-size=\"11\" style=\"fill:currentColor\">香料のメーカー</text><text x=\"118\" y=\"158.1\" font-size=\"11\" style=\"fill:currentColor\">アロマオイル・香水など</text><text x=\"118\" y=\"173.3\" font-size=\"11\" style=\"fill:currentColor\">／美容に関心のある層</text><text x=\"270\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">別の答え方</text><text x=\"270\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">（Z社の客層と</text><text x=\"270\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">重なりうる）</text><path d=\"M1 188.0L359 188.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">Z社と同じ層を</text><text x=\"6\" y=\"218.3\" font-size=\"11\" style=\"fill:currentColor\">狙う製薬メーカー</text><text x=\"118\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">ドリンク・サプリメント</text><text x=\"118\" y=\"218.3\" font-size=\"11\" style=\"fill:currentColor\">／30〜40代の女性</text><text x=\"270\" y=\"203.1\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">避ける</text><text x=\"270\" y=\"218.3\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">（層が同じ）</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M112 0L112 224.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M264 0L264 224.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"224.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】B社は原料の売り手なので、ターゲット層は、取引先の製品を買う最終の消費者で考える（原料の需要は、その製品の売れ行きから生まれる派生需要）。色の付いた2行を選んだ。\n・**組み立て**：構成（Z社への依存を下げ、客層の違う複数の業種に分ける。安眠ハーブの取引は始まったが、まだ少量）→どこと（健康・長寿の言い伝え→高齢者向けの健康食品のメーカー。島では料理として食べ、茶や調味料にもなる→家庭の食卓に届く茶・調味料のメーカー）→何を訴えるか（無農薬・高品質、年4〜5回の収穫、Z社との取引実績）→効果（取引の縮小の影響を抑え、経営を安定させる）。\n・**別の答え方**：「香りを生かす化粧品・アロマのメーカー」（ただし客層がZ社の30〜40代の女性と重なりうる）。「Z社も評価したアンチエイジングの効能を生かす、50代以上の女性向けの化粧品のメーカー」（Z社の主な客より上の年代に絞る）。「島の土産物や飲食の事業者に卸し、観光客に届ける（島の活性化にもつながる）」。「1社に偏らないよう、取引量の目安を決めて多くの企業と取引する」。\n【ひっかけ注意】Z社に代わる大手1社を探す答えは、依存の形が変わらない。Z社と同じ30〜40代の女性向けのドリンク・サプリメントのメーカーでは、違う層を得る条件に合わない。自社ブランドの直販（第3問の話）を中心にすると、取引先企業の構成という問いからそれる。製造中止は「可能性が高い」段階なので、Z社との取引をすぐにやめる書き方にしない。\n【2次】j2.mix.target|ターゲット（誰に：取引先〈BtoB〉の切り口）\n【2次】j2.mix.price|価格と販路（販路の選び方：取引先への偏り）\n【1次】kigyo.3.4.5|生産財マーケティング（派生需要、取引先の開拓）\n【1次】kigyo.2.6.1|資源依存（取引先への依存とパワー）"
+  },
+  {
+   "k": "q3a",
+   "h": "第3問（設問1）",
+   "dai": 3,
+   "pts": 15,
+   "ask": "第3問の前提（設問文）：最近、社長が自社サイトで「眠る前に飲むハーブティー」を売ったところ、ある程度満足できる売上げになった。設問1は、この事象を、アンゾフの製品・市場マトリックスの考え方で説明する。50字以内。配点は第3問で計30点（設問ごとの内訳は示されていない。15点は目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "説明",
+     "limit": 50
+    }
+   ],
+   "model": {
+    "a": "製品は原料から完成品の茶、市場は企業から大都市圏の女性と、共に新しく、栽培・加工を生かす関連多角化。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "製品：原料→完成品の茶（新）",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "市場：企業→大都市圏の女性（新）",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "新製品×新市場＝多角化",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "栽培・加工を生かす関連型",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     1,
+     "今の事業：ハーブの栽培と、乾燥粉末への一次加工・出荷（原料）"
+    ],
+    [
+     10,
+     "Z社は粉末を原料として仕入れ、ドリンク・サプリメントに加工して全国で売った（B社は原料の売り手）"
+    ],
+    [
+     12,
+     "安眠の効果があるとされるハーブも育てて粉末にし、メーカーなどに原料として売る"
+    ],
+    [
+     13,
+     "試しに安眠ハーブの茶をOEMで作り、自社サイトで売ると、大都市圏の20代後半〜50代の女性から注文"
+    ]
+   ],
+   "shushi": "B社の新しい事業が、今の事業とどう関わるかを分析する力をみる。",
+   "e": "・**題意**：自社サイトで「眠る前に飲むハーブティー」を売ったこと（設問文の前提）を、アンゾフの製品・市場マトリックスで説明する。出題の趣旨は、新しい事業と今の事業との関係の分析。50字。\n**B社の製品・市場マトリックス**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 199\" role=\"img\" aria-label=\"B社の製品・市場マトリックス\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"26\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"142.5\" y=\"18\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今の製品：原料の粉末</text><text x=\"287.5\" y=\"18\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">新しい製品：完成品</text><rect x=\"73.0\" y=\"29\" width=\"139.0\" height=\"73\" rx=\"5\" style=\"fill:var(--ink-3);fill-opacity:0.12;stroke:var(--ink-3)\" stroke-width=\"1\"/><text x=\"142.5\" y=\"46\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"12\" style=\"fill:var(--ink-3)\">市場浸透</text><text x=\"79.0\" y=\"64\" font-size=\"11\" style=\"fill:currentColor\">Z社などのメーカーに</text><text x=\"79.0\" y=\"79\" font-size=\"11\" style=\"fill:currentColor\">粉末を売る（今の事業）</text><rect x=\"218.0\" y=\"29\" width=\"139.0\" height=\"73\" rx=\"5\" style=\"fill:var(--ink-3);fill-opacity:0.12;stroke:var(--ink-3)\" stroke-width=\"1\"/><text x=\"287.5\" y=\"46\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"12\" style=\"fill:var(--ink-3)\">新製品開発</text><text x=\"224.0\" y=\"64\" font-size=\"11\" style=\"fill:currentColor\">今の取引先に、新しい</text><text x=\"224.0\" y=\"79\" font-size=\"11\" style=\"fill:currentColor\">種類の製品を出す（この</text><text x=\"224.0\" y=\"94\" font-size=\"11\" style=\"fill:currentColor\">事象には当たらない）</text><text x=\"35.0\" y=\"54.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今の市場</text><text x=\"35.0\" y=\"69.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">Z社など</text><text x=\"35.0\" y=\"84.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今の取引先</text><path d=\"M1 26L359 26\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"73.0\" y=\"108\" width=\"139.0\" height=\"88\" rx=\"5\" style=\"fill:var(--warn);fill-opacity:0.12;stroke:var(--warn)\" stroke-width=\"1\"/><text x=\"142.5\" y=\"125\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"12\" style=\"fill:var(--warn)\">市場開拓</text><text x=\"79.0\" y=\"143\" font-size=\"11\" style=\"fill:currentColor\">Yの粉末を、客層の</text><text x=\"79.0\" y=\"158\" font-size=\"11\" style=\"fill:currentColor\">違う別の業種の企業へ</text><text x=\"79.0\" y=\"173\" font-size=\"11\" style=\"fill:currentColor\">（第2問の新しい取引先）</text><rect x=\"218.0\" y=\"108\" width=\"139.0\" height=\"88\" rx=\"5\" style=\"fill:var(--drop);fill-opacity:0.12;stroke:var(--drop)\" stroke-width=\"1\"/><text x=\"287.5\" y=\"125\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"12\" style=\"fill:var(--drop)\">多角化</text><text x=\"224.0\" y=\"143\" font-size=\"11\" style=\"fill:currentColor\">「眠る前に飲む</text><text x=\"224.0\" y=\"158\" font-size=\"11\" style=\"fill:currentColor\">ハーブティー」を</text><text x=\"224.0\" y=\"173\" font-size=\"11\" style=\"fill:currentColor\">自社サイトで大都市圏の</text><text x=\"224.0\" y=\"188\" font-size=\"11\" style=\"fill:currentColor\">女性へ（この事象）</text><text x=\"35.0\" y=\"133.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">新しい市場</text><text x=\"35.0\" y=\"148.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">客層の</text><text x=\"35.0\" y=\"163.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">違う企業・</text><text x=\"35.0\" y=\"178.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">消費者</text><path d=\"M1 105L359 105\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M70 1L70 198\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"197\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】製品は「原料の粉末か、完成品か」、市場は「Z社など今の取引先か、客層の違う企業・消費者か」で分けた。茶は製品も市場も新しいので多角化。第2問の新しい取引先は、今の製品の売り先を広げる市場開拓に当たる。\n・**組み立て**：製品（原料の粉末→消費者が飲む完成品の茶。製造はOEM）、市場（ヘルスケアのメーカー→大都市圏の20代後半〜50代の女性。自社サイトで直販）→どちらも新しい＝多角化→今の事業との関係（B社が育てて粉末にしている安眠ハーブを使う＝資源を共有する関連型。シナジーが働く。与件は茶の原料を「安眠効果のあるハーブ」とだけ書くが、前の段落のB社の安眠ハーブと読める）。\n・**別の答え方**：関係を「Z社への依存を下げる、今の事業を補う新しい柱」と書く（主力の需要の減退が多角化を促す外的な誘引）。「自社サイトという新しい販路で、消費者と直接つながる」を足す。\n【ひっかけ注意】Z社の製品の主な客（30〜40代の女性）とサイトの客（20代後半〜50代の女性）が重なる点から「新製品開発」とみる答えもありうるが、B社が直接売ってきた相手は企業なので、多角化の方が素直。原料が同じハーブなので「市場開拓」とみる答えは、売る物が原料の粉末から完成品の茶に変わった点を見落とす。象限の名前だけで、製品と市場のどちらが新しいかを示さない答えは、説明にならない。\n【2次】j2.base.anal|現状分析の設問（製品・市場マトリックスを指定されたら）\n【1次】kigyo.1.2.2|多角化（アンゾフの成長ベクトル、シナジー、関連型）"
+  },
+  {
+   "k": "q3b",
+   "h": "第3問（設問2）",
+   "dai": 3,
+   "pts": 15,
+   "ask": "第3問の前提と配点の扱い（15点は目安）は設問1と同じ。設問2：社長は今後も自社サイトで売り続けるつもりで、製品づくりに顧客を巻き込みたいと考えている。そのために顧客の関与を高める、サイト上のコミュニケーション施策を助言する。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "施策",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "購入者に飲んだ感想や眠りの悩みを投稿してもらい、6〜7種のハーブによる新ブレンドの案を募り投票で選ぶ。試作品はモニターが試飲し、改良の経過を発信して対話し、関与と愛着を高め継続購入につなげる。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "感想や眠りの悩みを投稿してもらう",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "新ブレンドの案を募り投票で選ぶ",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "試作品をモニターが試飲する",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "経過を発信・対話し関与と愛着を高める",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     7,
+     "以前に試作した練り込みの製品は、大都市のフェアで売上げが振るわなかった"
+    ],
+    [
+     12,
+     "Yのほかに6〜7種類のハーブを育てて粉末にしている（ブレンドの素材）"
+    ],
+    [
+     13,
+     "社長は自社ブランドに再挑戦したい。サイトの客は大都市圏の20代後半〜50代の女性"
+    ]
+   ],
+   "shushi": "新しい事業で、顧客の視点に立つ価値づくりを実現する施策を助言する力をみる。",
+   "e": "・**題意**：今後も自社サイトで売り続ける前提で、顧客を製品づくりに巻き込むために、顧客の関与を高めるサイト上のコミュニケーション施策（設問文）。出題の趣旨は、新しい事業で顧客の視点に立つ価値づくりを実現する施策。\n**サイト上で関与を深める段階**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 174\" role=\"img\" aria-label=\"サイト上で関与を深める段階\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"32.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">段階</text><text x=\"156.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">サイト上の施策（解答例）</text><text x=\"304.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">顧客の関わり</text><text x=\"6\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">声を聞く</text><text x=\"70\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">飲んだ感想や眠りの</text><text x=\"70\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">悩みを投稿してもらう</text><text x=\"254\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">自分の声が届く</text><rect x=\"1\" y=\"60.6\" width=\"358\" height=\"37.4\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"83.3\" font-size=\"11\" style=\"fill:currentColor\">案を募る</text><text x=\"70\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">6〜7種のハーブで新しい</text><text x=\"70\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">ブレンドの案を募り、投票で選ぶ</text><text x=\"254\" y=\"83.3\" font-size=\"11\" style=\"fill:currentColor\">作る側に加わる</text><rect x=\"1\" y=\"98.0\" width=\"358\" height=\"37.4\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"120.7\" font-size=\"11\" style=\"fill:currentColor\">試す</text><text x=\"70\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">試作品をモニターに</text><text x=\"70\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">試飲してもらう</text><text x=\"254\" y=\"120.7\" font-size=\"11\" style=\"fill:currentColor\">評価に関わる</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"158.1\" font-size=\"11\" style=\"fill:currentColor\">伝える</text><text x=\"70\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">改良の経過を発信し、</text><text x=\"70\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">投稿に応えて対話する</text><text x=\"254\" y=\"158.1\" font-size=\"11\" style=\"fill:currentColor\">愛着・継続購入</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M64 0L64 171.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M248 0L248 171.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"171.8\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】声を聞く→案を募る→試す→伝える、と進むほど、顧客は「買う人」から「一緒に作る人」になる（1次の共創）。色の付いた2行が、製品づくりへの巻き込みの中心。\n・**組み立て**：誰に（サイトで買った大都市圏の20代後半〜50代の女性）→何を聞く（飲んだ感想、眠りの悩み）→どう巻き込む（6〜7種のハーブで新しいブレンドの案を募って投票で選ぶ。試作品をモニターに試飲してもらう）→どうつなぐ（改良の経過を発信し、投稿に応える）→効果（求める製品を共に作り、愛着と継続購入を高める）。\n・**別の答え方**：「飲み方や飲む場面の投稿を募って紹介する」「製品名やパッケージの案を募る」「採用した案の投稿者の名を製品に添える」「島の畑や収穫の様子を発信し、季節の限定品の予約を受ける」。以前の練り込みの試作品は売上げが振るわなかったので、客の声を聞いて作る形は、作り手の思いだけで作るより外れにくい（一つの見方）。\n【ひっかけ注意】サイトの外の施策（SNSの広告、店頭の試飲、ツアー）は「サイト上で」の条件からそれる（ツアーは第4問）。値引きやポイントは、購入を促しても製品づくりへの巻き込みにならない。B社から発信するだけの一方向の施策では、関与が高まりにくい。\n【2次】j2.mix.promo|販促とコミュニケーション（関わってもらう段階）\n【2次】j2.rel.digital|デジタルの活用\n【1次】kigyo.3.5.3|新製品開発（消費者が参加する製品開発・共創）\n【1次】kigyo.3.9.5|デジタル時代のコミュニケーション（UGC）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 20,
+   "ask": "前提（設問文）：社長は、自社サイトのユーザーに向けて、X島に泊まって訪ねるツアーの企画を決めた。狙いは、訪問をきっかけに、参加者をB社とX島の両方のファンにすること。絶景スポットや星空の観賞などの観光のほかに、どんなプログラムを立てるべきかを助言する。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "プログラム",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "社長の案内でハーブ畑の収穫と島内工場の見学を行い、好きなハーブで自分の茶を調合する。島の高齢者にハーブYの郷土料理を習い共に味わう交流も行い、品質へのこだわりと島の文化に触れ、B社と島のファンにする。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "ハーブ畑の収穫と工場の見学",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "好きなハーブで自分の茶を調合",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "島の高齢者とハーブYの郷土料理",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "こだわりと文化に触れ両方のファンに",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     2,
+     "絶景、温暖でマリンスポーツや釣りを楽しめる海、星空は観光の資源（設問はこの観光を除いた）"
+    ],
+    [
+     3,
+     "島は若者の流出や高齢化で活力が落ちている（島のファンを増やす背景）"
+    ],
+    [
+     4,
+     "島育ちの社長の、島の苦境を何とかしたいという思い"
+    ],
+    [
+     5,
+     "ハーブYは健康・長寿の言い伝えがあり、祝いの膳や島の行事で食べる。高齢者はおひたしや酢みそあえで食べる"
+    ],
+    [
+     6,
+     "無農薬・年4〜5回収穫の栽培法。一面の畑で、緑の葉が青い空に映える"
+    ],
+    [
+     9,
+     "島内の工場で、とれたてのハーブを粉末に加工する"
+    ],
+    [
+     10,
+     "島民はB社を誇りに思い始めている（交流の担い手になりうる）"
+    ],
+    [
+     12,
+     "Yのほかに6〜7種類のハーブを育てる（調合の素材）"
+    ]
+   ],
+   "shushi": "B社の強みを生かして、新しい事業で得た顧客の愛着（ロイヤルティ）を高める施策を助言する力をみる。",
+   "e": "・**題意**：自社サイトのユーザー向けの、X島に泊まって訪ねるツアーのプログラム（設問文）。狙いは、訪問をきっかけに参加者をB社とX島の両方のファンにすること。絶景スポットや星空の観賞などの観光は除く。出題の趣旨は、B社の強みを生かし、新しい事業で得た客の愛着（ロイヤルティ）を強める施策。\n**プログラムと生かす資源**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" role=\"img\" aria-label=\"プログラムと生かす資源\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"64.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">プログラム</text><text x=\"212.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">生かす強み・資源</text><text x=\"328.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">ファンの先</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">社長の案内で、ハーブ</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">畑の収穫と工場の見学</text><text x=\"134\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">無農薬・年4〜5回収穫の栽培、</text><text x=\"134\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">島内での粉末加工</text><text x=\"328.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">B社</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">好きなハーブで</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">自分の茶を調合</text><text x=\"134\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">6〜7種類のハーブ、</text><text x=\"134\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">サイトで買った茶</text><text x=\"328.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">B社</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">島の高齢者に</text><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">ハーブYの料理を</text><text x=\"6\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">習い、共に味わう</text><text x=\"134\" y=\"120.7\" font-size=\"11\" style=\"fill:currentColor\">健康・長寿の言い伝え、祝いの</text><text x=\"134\" y=\"135.9\" font-size=\"11\" style=\"fill:currentColor\">膳、おひたし・酢みそあえ</text><text x=\"328.0\" y=\"128.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--warn)\">X島</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">（除く）</text><text x=\"6\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">絶景スポット・</text><text x=\"6\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">星空の観賞</text><text x=\"134\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">設問が除いた観光</text><text x=\"328.0\" y=\"180.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">—</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M128 0L128 202.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M296 0L296 202.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"202.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】右の列は、主にどちらのファンにつながるか。B社の強みの体験と、島の文化・人との交流を組み合わせて、両方に届くようにした。\n・**組み立て**：B社の強み（無農薬・年4〜5回収穫の栽培、島内の加工）→畑の収穫と工場の見学で品質へのこだわりを実感→製品の体験（好きなハーブで自分の茶を調合）→島の文化（ハーブYの健康・長寿の言い伝えと料理を、島の高齢者に習って共に味わう）→効果（B社と島への愛着。帰った後の継続購入や口コミ、再訪）。\n・**別の答え方**：「祝いの膳や島の行事に加わり、ハーブYを食べる風習にふれる」「社長と語る会で、島の窮状と事業にかける思いを聞く」「新しいブレンドの試飲会で意見を聞き、製品に生かす（第3問設問2の巻き込みとつながる）」「ツアーの後も、サイトで参加者に限定品や島の便りを届ける」。\n【ひっかけ注意】ハーブ畑の景色を眺めるだけでは、除かれた観光に近い。収穫・調合・料理・交流のように参加する形にする。マリンスポーツや釣りも観光で、B社の強みも生かさない。工場の見学だけ（B社だけ）、郷土料理だけ（島だけ）では、両方のファンという狙いの片方が欠ける。\n【2次】j2.rel.collab|協業と地域の資源（地域の資源とファン）\n【2次】j2.rel.crm|顧客との関係づくり\n【1次】kigyo.3.7.4|消費者の感覚と感情（経験価値）\n【1次】kigyo.3.4.1|リレーションシップ・マーケティング（CRM・ロイヤルティ）"
+  }
+ ]
+}
