@@ -1,0 +1,468 @@
+{
+ "id": "k2-r02-4",
+ "y": 2,
+ "j": 4,
+ "theme": "住宅と飲食：不採算店の3案のNPV・負ののれん・ROI評価",
+ "gist": [
+  "約40年前創業、従業員106名、連結子会社なし",
+  "戸建住宅：注文住宅を企画・設計して販売",
+  "引渡し後の手厚いケアで評判、商圏は4県に限定",
+  "丁寧な顧客対応は費用が重く、適正な水準を模索",
+  "飲食事業：「食」でも地域を支えたい、地元食材の5店",
+  "ステーキ店とレストランが赤字、ステーキ店は2期連続",
+  "取締役は事業ごとのROI（期末の資産）で評価",
+  "出店の予定がない土地は駐車場として貸す",
+  "住宅購入者のリフォーム、バリアフリー需要で拡充検討",
+  "財務諸表（D社と同業他社の当期）",
+  "ステーキ店：変動費率の変化と3つの対応案",
+  "リフォームの作業補助を任せていたE社の買収案",
+  "戸建住宅のVRソフトの導入案と業績評価"
+ ],
+ "lesson": [
+  "経営分析は、売上総利益の段階の強み（顧客志向）と、販管費・借入の弱みを分けて見る。悪い2つは観点を分け、財政状態を示す安全性を入れる",
+  "変動費率が売上高で変わる損益分岐点は、境目までの限界利益で固定費を回収できるかを先に見て、足りない分を境目の後の限界利益率で割る",
+  "確率のある案は、場合ごとのCFを時点の表にして期待値で比べる。期首に払う広告料・改装費と、休業で半額になる初年度に注意",
+  "ROIで事業を評価すると、全社に有益でも事業のROIを下げる投資が見送られる（部分最適）。負ののれんは生じた期の利益にする"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 25,
+   "ask": "D社と同業他社の当期の財務諸表を比べ、設問1はD社の良い指標1つ（①）と悪い指標2つ（②）の名称と値（小数第3位を四捨五入、単位をカッコ内に）、設問2は同業他社と比べたD社の財政状態と経営成績の特徴（60字以内）。配点は第1問で計25点（設問ごとの内訳は示されていない。アプリは設問ごとに均等に分ける目安）。",
+   "parts": [
+    {
+     "h": "設問1",
+     "q": "D社と同業他社の当期の財務諸表を比べ、D社が同業他社より良い指標を1つ（①）、悪い指標を2つ（②）選び、名称と値を答えよ。値は小数第3位を四捨五入して小数第2位まで示し、単位をカッコ内に書く（貸借対照表は当期末の1期分なので、期末の値で計算する）。\nアプリの答え合わせ：②の2つは「収益性か効率性」から1つと「安全性」から1つとして見る（順は問わない。理由は解説）。",
+     "fields": [
+      {
+       "k": "i1",
+       "type": "ind",
+       "label": "①優れている指標",
+       "dp": 2,
+       "accept": {
+        "売上高総利益率": {
+         "v": 26.39,
+         "u": "%"
+        },
+        "売上高売上原価比率": {
+         "v": 73.61,
+         "u": "%"
+        },
+        "棚卸資産回転率": {
+         "v": 3.91,
+         "u": "回"
+        },
+        "総資本回転率": {
+         "v": 1.18,
+         "u": "回"
+        }
+       }
+      },
+      {
+       "k": "i2",
+       "type": "ind",
+       "label": "②劣っている指標（1つ目）",
+       "dp": 2,
+       "grp": "劣る",
+       "accept": {
+        "売上高営業利益率": {
+         "v": 2.15,
+         "u": "%"
+        },
+        "売上高経常利益率": {
+         "v": 1.65,
+         "u": "%"
+        },
+        "売上高販売費及び一般管理費比率": {
+         "v": 24.24,
+         "u": "%"
+        },
+        "有形固定資産回転率": {
+         "v": 5.3,
+         "u": "回"
+        },
+        "固定資産回転率": {
+         "v": 4.63,
+         "u": "回"
+        }
+       }
+      },
+      {
+       "k": "i3",
+       "type": "ind",
+       "label": "②劣っている指標（2つ目）",
+       "dp": 2,
+       "grp": "劣る",
+       "accept": {
+        "自己資本比率": {
+         "v": 15.82,
+         "u": "%"
+        },
+        "負債比率": {
+         "v": 532.24,
+         "u": "%"
+        },
+        "当座比率": {
+         "v": 28.74,
+         "u": "%"
+        },
+        "流動比率": {
+         "v": 110.64,
+         "u": "%"
+        },
+        "固定比率": {
+         "v": 161.84,
+         "u": "%"
+        }
+       }
+      }
+     ],
+     "steps": [
+      "①（収益性）売上高総利益率＝売上総利益1,202÷売上高4,555×100≒26.39%（同業他社16.32%）",
+      "②（収益性）売上高営業利益率＝営業利益98÷売上高4,555×100≒2.15%（同業他社3.95%）",
+      "②（安全性）自己資本比率＝純資産608÷総資本3,844×100≒15.82%（同業他社66.12%）",
+      "①の別解：売上高売上原価比率73.61%、棚卸資産回転率3.91回、総資本回転率1.18回",
+      "②の別解（収益性・効率性）：売上高経常利益率1.65%、売上高販売費及び一般管理費比率24.24%、有形固定資産回転率5.30回、固定資産回転率4.63回",
+      "②の別解（安全性）：負債比率532.24%、当座比率28.74%、流動比率110.64%、固定比率161.84%",
+      "棚卸資産は販売用不動産1,165、借入金は短期借入金1,249と社債・長期借入金561の計1,810"
+     ]
+    },
+    {
+     "h": "設問2",
+     "q": "同業他社と比べたときの、D社の財政状態と経営成績の特徴を述べよ（60字以内）。",
+     "fields": [
+      {
+       "k": "t12",
+       "type": "text",
+       "label": "解答",
+       "limit": 60,
+       "model": "顧客志向の注文住宅で売上高総利益率は高いが、アフターケアの費用や飲食店の赤字で営業利益率が低く、借入依存で安全性も低い。",
+       "points": [
+        "顧客志向の注文住宅で売上高総利益率が高い（強み）",
+        "アフターケアの費用や飲食店の赤字で、営業利益率が低い",
+        "借入金に依存し、安全性が低い（財政状態）"
+       ]
+      }
+     ]
+    }
+   ],
+   "ce": {
+    "i1": "よくある誤り：自己資本当期純利益率（D社5.76%、同業他社3.72%）を選ぶ。高いのは自己資本が薄く、法人税等が△27百万円（税金が戻る）ためで、総合の指標でもある。売上債権回転率（126.53回、同28.66回）は数値では上回るが、売上債権は36百万円と小さく、与件に根拠がないので取らない。",
+    "i2": "経常利益率（1.65%）・販管費比率（24.24%）、効率性の有形固定資産回転率（5.30回、同13.60回）・固定資産回転率（4.63回）も正解。総資本経常利益率（1.95%、同4.49%）は総合の指標で、原因を示せない。",
+    "i3": "負債比率（532.24%）・当座比率（28.74%）・流動比率（110.64%）・固定比率（161.84%）も正解。固定長期適合率（78.16%、同16.12%）は劣るが100%を下回り、課題とまでは言えない。"
+   },
+   "basis": [
+    [
+     2,
+     "注文住宅の企画・設計・販売"
+    ],
+    [
+     3,
+     "手厚いアフターケアで評判（売上総利益率が高い）"
+    ],
+    [
+     4,
+     "顧客対応の費用が重い"
+    ],
+    [
+     5,
+     "飲食事業の5店（建物などの有形固定資産）"
+    ],
+    [
+     6,
+     "ステーキ店とレストランが営業赤字"
+    ],
+    [
+     10,
+     "指標の計算（借入金が多い）"
+    ]
+   ],
+   "shushi": "財務諸表から診断の土台となる財務比率を求める力（設問1）と、その比率から財政状態と経営成績を読み解いて説明する力（設問2）を問う。",
+   "e": "**題意**\n・同業他社と比べ、良い指標1つ・悪い指標2つと、財政状態と経営成績の特徴（60字）。貸借対照表は当期末の1期分。\n**指標の選び方**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 335\" role=\"img\" aria-label=\"D社と同業他社の主な指標\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"24.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">観点</text><text x=\"115.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">指標</text><text x=\"214.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">D社</text><text x=\"279.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">同業他社</text><text x=\"336.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">判定</text><rect x=\"1\" y=\"23.2\" width=\"358\" height=\"22.2\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><text x=\"24.0\" y=\"38.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">収益性</text><text x=\"54\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">売上高総利益率</text><text x=\"240\" y=\"38.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">26.39%</text><text x=\"306\" y=\"38.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">16.32%</text><text x=\"336.0\" y=\"38.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">優れる</text><path d=\"M1 45.4L359 45.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">売上高販管費比率</text><text x=\"240\" y=\"60.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">24.24%</text><text x=\"306\" y=\"60.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">12.37%</text><text x=\"336.0\" y=\"60.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">劣る</text><rect x=\"1\" y=\"67.6\" width=\"358\" height=\"22.2\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 67.6L359 67.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"82.7\" font-size=\"11\" style=\"fill:currentColor\">売上高営業利益率</text><text x=\"240\" y=\"82.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">2.15%</text><text x=\"306\" y=\"82.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3.95%</text><text x=\"336.0\" y=\"82.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">劣る</text><path d=\"M1 89.8L359 89.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"104.9\" font-size=\"11\" style=\"fill:currentColor\">売上高経常利益率</text><text x=\"240\" y=\"104.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">1.65%</text><text x=\"306\" y=\"104.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">4.53%</text><text x=\"336.0\" y=\"104.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">劣る</text><path d=\"M1 112.0L359 112.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"24.0\" y=\"127.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">効率性</text><text x=\"54\" y=\"127.1\" font-size=\"11\" style=\"fill:currentColor\">棚卸資産回転率</text><text x=\"240\" y=\"127.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3.91回</text><text x=\"306\" y=\"127.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">2.99回</text><text x=\"336.0\" y=\"127.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">優れる</text><path d=\"M1 134.2L359 134.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"149.3\" font-size=\"11\" style=\"fill:currentColor\">総資本回転率</text><text x=\"240\" y=\"149.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">1.18回</text><text x=\"306\" y=\"149.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">0.99回</text><text x=\"336.0\" y=\"149.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">優れる</text><path d=\"M1 156.4L359 156.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"171.5\" font-size=\"11\" style=\"fill:currentColor\">有形固定資産回転率</text><text x=\"240\" y=\"171.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">5.30回</text><text x=\"306\" y=\"171.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">13.60回</text><text x=\"336.0\" y=\"171.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">劣る</text><path d=\"M1 178.6L359 178.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"193.7\" font-size=\"11\" style=\"fill:currentColor\">売上債権回転率</text><text x=\"240\" y=\"193.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">126.53回</text><text x=\"306\" y=\"193.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">28.66回</text><text x=\"336.0\" y=\"193.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">優れる</text><rect x=\"1\" y=\"200.8\" width=\"358\" height=\"22.2\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 200.8L359 200.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"24.0\" y=\"215.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">安全性</text><text x=\"54\" y=\"215.9\" font-size=\"11\" style=\"fill:currentColor\">自己資本比率</text><text x=\"240\" y=\"215.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">15.82%</text><text x=\"306\" y=\"215.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">66.12%</text><text x=\"336.0\" y=\"215.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">劣る</text><path d=\"M1 223.0L359 223.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"238.1\" font-size=\"11\" style=\"fill:currentColor\">負債比率</text><text x=\"240\" y=\"238.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">532.24%</text><text x=\"306\" y=\"238.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">51.23%</text><text x=\"336.0\" y=\"238.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">劣る</text><path d=\"M1 245.2L359 245.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"260.3\" font-size=\"11\" style=\"fill:currentColor\">流動比率</text><text x=\"240\" y=\"260.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">110.64%</text><text x=\"306\" y=\"260.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">290.36%</text><text x=\"336.0\" y=\"260.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">劣る</text><path d=\"M1 267.4L359 267.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"282.5\" font-size=\"11\" style=\"fill:currentColor\">当座比率</text><text x=\"240\" y=\"282.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">28.74%</text><text x=\"306\" y=\"282.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">127.60%</text><text x=\"336.0\" y=\"282.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">劣る</text><path d=\"M1 289.6L359 289.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"304.7\" font-size=\"11\" style=\"fill:currentColor\">固定比率</text><text x=\"240\" y=\"304.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">161.84%</text><text x=\"306\" y=\"304.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">16.92%</text><text x=\"336.0\" y=\"304.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">劣る</text><path d=\"M1 311.8L359 311.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"54\" y=\"326.9\" font-size=\"11\" style=\"fill:currentColor\">固定長期適合率</text><text x=\"240\" y=\"326.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">78.16%</text><text x=\"306\" y=\"326.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">16.12%</text><text x=\"336.0\" y=\"326.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">劣る</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M48 0L48 333.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M182 0L182 333.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M246 0L246 333.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M312 0L312 333.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"333.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】主な指標（網掛けは解答例）。総合の指標（総資本経常利益率など）は原因を示せないので候補にしない。\n・優れる（収益性）：売上高総利益率26.39%（同業他社16.32%）。顧客志向の注文住宅と、引渡し後の手厚いケアの評判に結びつく。\n・劣る（収益性）：売上高営業利益率2.15%（同3.95%）。総利益では上回るのに、販管費で逆転される（下の図）。丁寧な顧客対応の費用と、ステーキ店・レストランの赤字に結びつく。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 154\" role=\"img\" aria-label=\"売上高営業利益率の差の内訳\" font-size=\"12\"><rect x=\"150.0\" y=\"16.0\" width=\"42.3\" height=\"16\" style=\"fill:var(--ink-3);fill-opacity:0.22;stroke:var(--ink-3)\" stroke-width=\"1\"/><text x=\"142\" y=\"20.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">同業他社の</text><text x=\"142\" y=\"35.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">売上高営業利益率</text><text x=\"356\" y=\"28.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">3.95%</text><rect x=\"192.3\" y=\"56.0\" width=\"107.7\" height=\"16\" style=\"fill:var(--good);fill-opacity:0.3;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"142\" y=\"60.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">売上高総利益率の差</text><text x=\"142\" y=\"75.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">（D社が高い）</text><text x=\"356\" y=\"68.0\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">＋10.07%</text><path d=\"M192.3 32.0L192.3 56.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\" fill=\"none\"/><rect x=\"173.0\" y=\"96.0\" width=\"127.0\" height=\"16\" style=\"fill:var(--drop);fill-opacity:0.3;stroke:var(--drop)\" stroke-width=\"1\"/><text x=\"142\" y=\"100.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">販管費比率の差</text><text x=\"142\" y=\"115.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">（D社が高い）</text><text x=\"356\" y=\"108.0\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">－11.87%</text><path d=\"M300.0 72.0L300.0 96.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\" fill=\"none\"/><rect x=\"150.0\" y=\"129.0\" width=\"23.0\" height=\"16\" style=\"fill:var(--ink-3);fill-opacity:0.22;stroke:var(--ink-3)\" stroke-width=\"1\"/><text x=\"142\" y=\"141.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">D社の売上高営業利益率</text><text x=\"356\" y=\"141.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">2.15%</text><path d=\"M173.0 112.0L173.0 129.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.8\" stroke-dasharray=\"2 2\" fill=\"none\"/></svg>\n・劣る（安全性）：自己資本比率15.82%（同66.12%）。借入金1,810百万円（短期1,249・社債と長期561）に頼る。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"貸借対照表の構成（各社の総資本を同じ高さにした）\" font-size=\"12\"><text x=\"83.5\" y=\"15\" text-anchor=\"middle\" font-weight=\"bold\" style=\"fill:currentColor\">D社</text><rect x=\"1.0\" y=\"22\" width=\"81.5\" height=\"148.8\" style=\"fill:var(--good);fill-opacity:0.2;stroke:var(--good)\" stroke-width=\"1.2\"/><text x=\"41.8\" y=\"93.4\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">流動資産</text><text x=\"41.8\" y=\"108.4\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">2,860</text><rect x=\"1.0\" y=\"170.8\" width=\"81.5\" height=\"51.2\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:var(--ink-3)\" stroke-width=\"1.2\"/><text x=\"41.8\" y=\"193.4\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">固定資産</text><text x=\"41.8\" y=\"208.4\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">984</text><rect x=\"84.5\" y=\"22\" width=\"81.5\" height=\"94.2\" style=\"fill:var(--drop);fill-opacity:0.2;stroke:var(--drop)\" stroke-width=\"1.2\"/><text x=\"125.2\" y=\"66.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">借入金</text><text x=\"125.2\" y=\"81.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">1,810</text><rect x=\"84.5\" y=\"116.2\" width=\"81.5\" height=\"74.2\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:var(--ink-3)\" stroke-width=\"1.2\"/><text x=\"125.2\" y=\"150.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">その他の負債</text><text x=\"125.2\" y=\"165.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">1,426</text><rect x=\"84.5\" y=\"190.4\" width=\"81.5\" height=\"31.6\" style=\"fill:var(--warn);fill-opacity:0.2;stroke:var(--warn)\" stroke-width=\"1.2\"/><text x=\"125.2\" y=\"203.2\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">純資産</text><text x=\"125.2\" y=\"218.2\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">608</text><text x=\"276.5\" y=\"15\" text-anchor=\"middle\" font-weight=\"bold\" style=\"fill:currentColor\">同業他社</text><rect x=\"194.0\" y=\"22\" width=\"81.5\" height=\"177.6\" style=\"fill:var(--good);fill-opacity:0.2;stroke:var(--good)\" stroke-width=\"1.2\"/><text x=\"234.8\" y=\"107.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">流動資産</text><text x=\"234.8\" y=\"122.8\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">3,104</text><rect x=\"194.0\" y=\"199.6\" width=\"81.5\" height=\"22.4\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:var(--ink-3)\" stroke-width=\"1.2\"/><text x=\"234.8\" y=\"214.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">固定資産 391</text><rect x=\"277.5\" y=\"22\" width=\"81.5\" height=\"32.9\" style=\"fill:var(--drop);fill-opacity:0.2;stroke:var(--drop)\" stroke-width=\"1.2\"/><text x=\"318.2\" y=\"35.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">借入金</text><text x=\"318.2\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">575</text><rect x=\"277.5\" y=\"54.9\" width=\"81.5\" height=\"34.8\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:var(--ink-3)\" stroke-width=\"1.2\"/><text x=\"318.2\" y=\"69.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">その他の負債</text><text x=\"318.2\" y=\"84.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">609</text><rect x=\"277.5\" y=\"89.8\" width=\"81.5\" height=\"132.2\" style=\"fill:var(--warn);fill-opacity:0.2;stroke:var(--warn)\" stroke-width=\"1.2\"/><text x=\"318.2\" y=\"152.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">純資産</text><text x=\"318.2\" y=\"167.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">2,311</text></svg>\n**別の答え方**\n・優れる：売上原価比率、棚卸資産回転率3.91回（同2.99回。販売用不動産は同業他社とほぼ同じ1,165百万円で、売上高が大きい）、総資本回転率1.18回（同0.99回）。\n・劣る（収益性）：経常利益率1.65%（借入金の利息などで営業外費用53百万円が重い）・販管費比率。劣る（効率性）：有形固定資産回転率5.30回（同13.60回。建物・構築物622百万円が同業他社の129百万円より多い。飲食事業は資産394百万円で売上高182百万円）・固定資産回転率。\n・劣る（安全性）：負債比率532.24%・当座比率28.74%・流動比率110.64%・固定比率161.84%。\n・アプリの答え合わせは、②の2つを「収益性か効率性」と「安全性」から1つずつとして見る。設問2で財政状態を書くには、安全性が欠かせないため。\n・取らないもの：売上債権回転率126.53回（同28.66回）は上回るが、売上債権は36百万円と小さく、与件に根拠がない。固定長期適合率78.16%（同16.12%）は劣るが100%を下回る。\n・同業他社の従業員数や人件費がないので、労働生産性などは比べられない。支払利息も分けて示されていないので、インタレスト・カバレッジ・レシオも取らない。\n・設問2は「強み→弱み」の順に、指標ごとに与件の原因を付ける。\n【2次】j4.anal.mgmt|経営分析\n【1次】zaimu.1.5.1|経営比率分析（収益性・安全性・生産性・成長性）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 30,
+   "ask": "2期連続で営業損失のステーキ店。設問1は売上高のうち70百万円を上回る分の変動費率が60%に下がるときの損益分岐点売上高（計算過程も）、設問2は①広告をして続ける・②改装して業態を転換・③すぐ閉店して売却の3案を割引率8%の正味現在価値で比べ、①②の値（小数第3位を四捨五入、計算過程も）と最も良い案の番号。配点は第2問で計30点（設問ごとの内訳は示されていない。アプリは設問ごとに均等に分ける目安）。",
+   "parts": [
+    {
+     "h": "設問1",
+     "q": "売上高のうち70百万円を上回る分だけ変動費率が60%に下がり、70百万円までは当期と同じ（固定費は一定）とするとき、ステーキ店の損益分岐点売上高を求めよ。計算過程も示す。単位と端数の指示はないので、アプリは百万円で答え合わせをする（割り切れる）。",
+     "fields": [
+      {
+       "k": "p21",
+       "type": "proc",
+       "label": "（a）計算過程"
+      },
+      {
+       "k": "bep",
+       "type": "num",
+       "label": "（b）損益分岐点売上高",
+       "unit": "百万円",
+       "dp": 2,
+       "ans": 78.75
+      }
+     ],
+     "steps": [
+      "当期の変動費率＝39÷60＝0.65 → 限界利益率0.35（売上高70百万円まで）",
+      "70百万円までの限界利益＝70×0.35＝24.5＜固定費28 → 損益分岐点は70百万円を超える",
+      "70百万円を超えた部分の限界利益率＝1−0.6＝0.4",
+      "損益分岐点売上高＝70＋（28−24.5）÷0.4＝70＋8.75＝78.75百万円"
+     ]
+    },
+    {
+     "h": "設問2",
+     "q": "①広告を3年の契約で行い営業を続ける（効果があれば2年延長）、②改装して業態を転換する、③次期期首に閉店して店舗の資産を売却する、の3案を、割引率8%の正味現在価値で比べる。①と②の正味現在価値を計算過程を示して求め（小数第3位を四捨五入）、最も良い案の番号を答えよ。\nアプリは百万円で答え合わせをする。①②は確率で重み付けした値（期待値）。営業CFの時点の指示はないので年度末とした（係数は1〜5年）。③の売却収入30を機会原価として①②から引いた値も正解にする（解説）。",
+     "fields": [
+      {
+       "k": "p22a",
+       "type": "proc",
+       "label": "（a）ⅰ ①の計算過程"
+      },
+      {
+       "k": "npv1",
+       "type": "num",
+       "label": "（a）ⅱ ①の正味現在価値",
+       "unit": "百万円",
+       "dp": 2,
+       "ans": 92.81,
+       "alt": [
+        62.81
+       ]
+      },
+      {
+       "k": "p22b",
+       "type": "proc",
+       "label": "（b）ⅰ ②の計算過程"
+      },
+      {
+       "k": "npv2",
+       "type": "num",
+       "label": "（b）ⅱ ②の正味現在価値",
+       "unit": "百万円",
+       "dp": 2,
+       "ans": 55.46,
+       "alt": [
+        25.46
+       ]
+      },
+      {
+       "k": "best",
+       "type": "choice",
+       "label": "（c）最も良い案",
+       "opts": [
+        "①",
+        "②",
+        "③"
+       ],
+       "ans": "①"
+      }
+     ],
+     "steps": [
+      "①効果あり（70%）：時点0は広告料△5。1〜4年後は営業CF35−翌年度の広告料5＝30、5年後は35＋処分24＝59",
+      "　正味現在価値＝△5＋30×（0.926＋0.857＋0.794＋0.735）＋59×0.681＝134.539",
+      "①効果なし（30%）：時点0は△5。1・2年後は△5−5＝△10、3年後は△5＋処分28＝23",
+      "　正味現在価値＝△5＋（△10）×（0.926＋0.857）＋23×0.794＝△4.568",
+      "①＝134.539×0.7＋（△4.568）×0.3＝92.8069≒92.81百万円",
+      "②順調（40%）：時点0は改装費△30。1年後は25÷2＝12.5、2〜4年後は25、5年後は25＋処分27＝52 → 76.637",
+      "②順調でない（60%）：1年後は7.5、2〜4年後は15、5年後は15＋27＝42 → 41.337",
+      "　（例：順調＝△30＋12.5×0.926＋25×2.386＋52×0.681＝76.637）",
+      "②＝76.637×0.4＋41.337×0.6＝55.457≒55.46百万円",
+      "③＝時点0の売却収入30百万円 → ①92.81＞②55.46＞③30 なので①",
+      "（別の読み方）③の30を機会原価として①②の時点0から引くと、①62.81・②25.46・③0 → 判断は同じ①"
+     ]
+    }
+   ],
+   "ce": {
+    "bep": "よくある誤り：変動費率65%のまま28÷0.35＝80百万円（70百万円を超えた部分の変化を無視）。全体に60%を当てはめて28÷0.4＝70百万円。70百万円を足し忘れて8.75百万円。",
+    "npv1": "よくある誤り：広告料を年度末に払うとして割り引く（94.23百万円）。効果があった場合の延長分の広告料（3・4年後の期首）を入れない（98.16百万円）。効果ありの場合だけで出す（134.54百万円）。",
+    "npv2": "よくある誤り：改装で半年休む1年後を半額にしない（64.25百万円）。税率が示されていないので、改装費の償却の節税は足さない。",
+    "best": "③の30百万円は時点0の収入なので、割り引かない。①は効果がない場合（△4.57百万円）があっても、期待値で最も大きい。"
+   },
+   "basis": [
+    [
+     5,
+     "地元食材の5店の飲食事業"
+    ],
+    [
+     6,
+     "ステーキ店は2期連続の営業赤字、転換や閉店も検討"
+    ],
+    [
+     11,
+     "ステーキ店の損益と3つの案の条件"
+    ]
+   ],
+   "shushi": "変動費率が途中で変わる場合に損益分岐点売上高を応用して求める力（設問1）と、将来のCFから正味現在価値を求めて合理的に案を選ぶ力（設問2）を問う。",
+   "e": "**題意**\n・設問1：変動費率が売上高70百万円を境に変わるときの損益分岐点。設問2：3つの案を正味現在価値で比べる（①②は確率で重み付けした値）。\n**設問1**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"売上高と営業利益（70百万円を超えると傾きが大きくなる）\" font-size=\"12\"><text x=\"117.0\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">変動費率65%</text><text x=\"271.0\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">60%</text><path d=\"M194.0 18L194.0 200.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\" fill=\"none\"/><path d=\"M40.0 200.0L40.0 20\" style=\"stroke:currentColor\" stroke-width=\"1.3\" fill=\"none\"/><path d=\"M40.0 94.5L350.0 94.5\" style=\"stroke:currentColor\" stroke-width=\"1.3\" fill=\"none\"/><text x=\"36.0\" y=\"98.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0</text><text x=\"45.0\" y=\"36\" font-size=\"11\" style=\"fill:currentColor\">営業利益（百万円）</text><text x=\"348.0\" y=\"232.0\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">売上高（百万円）</text><text x=\"40.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">40</text><text x=\"91.3\" y=\"214.0\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">50</text><text x=\"142.7\" y=\"214.0\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">60</text><text x=\"194.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">70</text><text x=\"245.3\" y=\"214.0\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">80</text><text x=\"296.7\" y=\"214.0\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">90</text><text x=\"348.0\" y=\"214.0\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">100</text><text x=\"36.0\" y=\"190.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">△14</text><text x=\"36.0\" y=\"144.7\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">△7</text><text x=\"36.0\" y=\"52.4\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">7</text><path d=\"M40.0 186.8 L194.0 117.6 L348.0 38.5\" fill=\"none\" style=\"stroke:var(--good)\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M194.0 117.6 L348.0 48.4\" fill=\"none\" style=\"stroke:var(--ink-3)\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"238.9\" cy=\"94.5\" r=\"3.4\" style=\"fill:var(--good)\"/><circle cx=\"194.0\" cy=\"117.6\" r=\"3.4\" style=\"fill:currentColor\"/><text x=\"233.8\" y=\"84.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:var(--good)\">損益分岐点 78.75</text><text x=\"250.5\" y=\"115.7\" font-size=\"11.5\" style=\"fill:currentColor\">0.35のまま→80</text><text x=\"199.1\" y=\"141.4\" font-size=\"11.5\" style=\"fill:currentColor\">70で△3.5</text><text x=\"101.6\" y=\"187.5\" font-size=\"11.5\" style=\"fill:currentColor\">傾き0.35</text><text x=\"312.1\" y=\"39.2\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:var(--good)\">傾き0.4</text></svg>\n・まず70百万円までの限界利益24.5で、固定費28を回収できるかを見る。足りない3.5を、70百万円を超えた部分の限界利益率0.4で埋める。\n【ひっかけ注意】28÷0.35＝80や28÷0.4＝70で終えない。求めた売上高が、使った変動費率の区間の中にあるかを確かめる。\n**設問2**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 161\" role=\"img\" aria-label=\"①広告をして営業を続ける\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"36.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">（百万円）</text><text x=\"96.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">0</text><text x=\"144.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">1年後</text><text x=\"192.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">2年後</text><text x=\"240.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">3年後</text><text x=\"288.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">4年後</text><text x=\"336.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">5年後</text><text x=\"6\" y=\"37.5\" font-size=\"10.5\" style=\"fill:currentColor\">効果あり</text><text x=\"6\" y=\"52.0\" font-size=\"10.5\" style=\"fill:currentColor\">70%</text><text x=\"114\" y=\"44.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">△5</text><text x=\"162\" y=\"44.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">30</text><text x=\"210\" y=\"44.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">30</text><text x=\"258\" y=\"44.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">30</text><text x=\"306\" y=\"44.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">30</text><text x=\"354\" y=\"44.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">59</text><path d=\"M1 59.0L359 59.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"73.5\" font-size=\"10.5\" style=\"fill:currentColor\">効果なし</text><text x=\"6\" y=\"88.0\" font-size=\"10.5\" style=\"fill:currentColor\">30%</text><text x=\"114\" y=\"80.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">△5</text><text x=\"162\" y=\"80.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">△10</text><text x=\"210\" y=\"80.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">△10</text><text x=\"258\" y=\"80.8\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">23</text><path d=\"M1 95.0L359 95.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"109.5\" font-size=\"10.5\" style=\"fill:currentColor\">期待値</text><text x=\"114\" y=\"109.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">△5</text><text x=\"162\" y=\"109.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">18</text><text x=\"210\" y=\"109.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">18</text><text x=\"258\" y=\"109.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">27.9</text><text x=\"306\" y=\"109.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">21</text><text x=\"354\" y=\"109.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">41.3</text><path d=\"M1 116.5L359 116.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"131.0\" font-size=\"10.5\" style=\"fill:currentColor\">×係数</text><text x=\"114\" y=\"131.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">1</text><text x=\"162\" y=\"131.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0.926</text><text x=\"210\" y=\"131.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0.857</text><text x=\"258\" y=\"131.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0.794</text><text x=\"306\" y=\"131.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0.735</text><text x=\"354\" y=\"131.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0.681</text><path d=\"M1 138.0L359 138.0\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"152.5\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">現在価値</text><text x=\"114\" y=\"152.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">△5</text><text x=\"162\" y=\"152.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">16.668</text><text x=\"210\" y=\"152.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">15.426</text><text x=\"258\" y=\"152.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">22.1526</text><text x=\"306\" y=\"152.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">15.435</text><text x=\"354\" y=\"152.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">28.1253</text><path d=\"M1 23L359 23\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M72 0L72 158.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M120 0L120 158.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M168 0L168 158.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M216 0L216 158.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M264 0L264 158.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M312 0L312 158.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"158.5\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】現在価値の合計＝92.8069≒92.81。場合ごとの正味現在価値（効果あり134.539、なし△4.568）を確率で平均しても同じ。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 146\" role=\"img\" aria-label=\"②改装して業態を転換する\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"36.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">（百万円）</text><text x=\"96.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">0</text><text x=\"144.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">1年後</text><text x=\"192.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">2年後</text><text x=\"240.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">3年後</text><text x=\"288.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">4年後</text><text x=\"336.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">5年後</text><text x=\"6\" y=\"37.5\" font-size=\"10.5\" style=\"fill:currentColor\">順調 40%</text><text x=\"114\" y=\"37.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">△30</text><text x=\"162\" y=\"37.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">12.5</text><text x=\"210\" y=\"37.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">25</text><text x=\"258\" y=\"37.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">25</text><text x=\"306\" y=\"37.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">25</text><text x=\"354\" y=\"37.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">52</text><path d=\"M1 44.5L359 44.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"59.0\" font-size=\"10.5\" style=\"fill:currentColor\">順調でない</text><text x=\"6\" y=\"73.5\" font-size=\"10.5\" style=\"fill:currentColor\">60%</text><text x=\"114\" y=\"66.3\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">△30</text><text x=\"162\" y=\"66.3\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">7.5</text><text x=\"210\" y=\"66.3\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">15</text><text x=\"258\" y=\"66.3\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">15</text><text x=\"306\" y=\"66.3\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">15</text><text x=\"354\" y=\"66.3\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">42</text><path d=\"M1 80.5L359 80.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"95.0\" font-size=\"10.5\" style=\"fill:currentColor\">期待値</text><text x=\"114\" y=\"95.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">△30</text><text x=\"162\" y=\"95.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">9.5</text><text x=\"210\" y=\"95.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">19</text><text x=\"258\" y=\"95.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">19</text><text x=\"306\" y=\"95.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">19</text><text x=\"354\" y=\"95.0\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">46</text><path d=\"M1 102.0L359 102.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"116.5\" font-size=\"10.5\" style=\"fill:currentColor\">×係数</text><text x=\"114\" y=\"116.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">1</text><text x=\"162\" y=\"116.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0.926</text><text x=\"210\" y=\"116.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0.857</text><text x=\"258\" y=\"116.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0.794</text><text x=\"306\" y=\"116.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0.735</text><text x=\"354\" y=\"116.5\" text-anchor=\"end\" font-size=\"10.5\" style=\"fill:currentColor\">0.681</text><path d=\"M1 123.5L359 123.5\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"138.0\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">現在価値</text><text x=\"114\" y=\"138.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">△30</text><text x=\"162\" y=\"138.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">8.797</text><text x=\"210\" y=\"138.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">16.283</text><text x=\"258\" y=\"138.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">15.086</text><text x=\"306\" y=\"138.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">13.965</text><text x=\"354\" y=\"138.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">31.326</text><path d=\"M1 23L359 23\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M72 0L72 144.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M120 0L120 144.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M168 0L168 144.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M216 0L216 144.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M264 0L264 144.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M312 0L312 144.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"144.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】現在価値の合計＝55.457≒55.46（順調76.637、順調でない41.337）。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"3つの案の正味現在価値（百万円）\" font-size=\"12\"><path d=\"M40 188L350 188\" style=\"stroke:currentColor\" stroke-width=\"1.3\" fill=\"none\"/><path d=\"M40 188L40 8\" style=\"stroke:currentColor\" stroke-width=\"1.3\" fill=\"none\"/><text x=\"44\" y=\"12\" font-size=\"10\" style=\"fill:currentColor\">百万円</text><rect x=\"56.5\" y=\"32.6\" width=\"70.3\" height=\"155.4\" style=\"fill:var(--good);fill-opacity:0.3;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"91.7\" y=\"28.6\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">92.81</text><text x=\"91.7\" y=\"201\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">①広告をして続ける</text><rect x=\"159.9\" y=\"95.2\" width=\"70.3\" height=\"92.8\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"195.0\" y=\"91.2\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">55.46</text><text x=\"195.0\" y=\"201\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">②業態を転換</text><rect x=\"263.2\" y=\"137.8\" width=\"70.3\" height=\"50.2\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"298.3\" y=\"133.8\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">30.00</text><text x=\"298.3\" y=\"201\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">③すぐ閉店して売却</text></svg>\n・時点：広告料は毎年4月1日（各年度の期首）、改装費は時点0、閉店と処分は年度末。営業CFの時点の指示はないので、係数が1〜5年で与えられていることから年度末とした。\n・①は効果がなければ3年後に閉店。効果があれば2年延長し、延長分の広告料も3・4年後の期首に払う。\n・税率が示されていないので、広告料や改装費の償却の節税、処分の損益にかかる税金は入れない（営業CFは税引後で与えられている）。帳簿価額35百万円と償却の15年は使わない。\n・③の正味現在価値は、時点0の売却収入30百万円（割り引かない）。\n・別の読み方：③の30を、売らずに続けることの機会原価として①②の時点0から引くと、①62.81・②25.46（③は0）になる。問題は比べる基準を決めておらず、どの案が良いかも同じなので、アプリはこの値も正解にする（③を独立の案として30と比べる上の解き方が、問題の形に沿う）。\n【ひっかけ注意】②の1年後は、改装で半年休むので半額。広告料は期首払いなので、1回目は割り引かない。\n【2次】j4.anal.cvp|CVP分析\n【2次】j4.inv.npv|投資の経済性計算\n【1次】zaimu.1.5.2|CVP分析\n【1次】zaimu.1.8.3|不確実性下の投資決定"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 20,
+   "ask": "E社（D社がリフォームの作業補助を任せていた会社）を、借入（年4%・10年）で用意する50百万円で買収する案。設問1は買収価格が純資産額を下回る差額についての会計処理（40字以内）、設問2は買収の前に相談された場合の、この買収のリスクについての助言（60字以内）。配点は第3問で計20点（設問ごとの内訳は示されていない。アプリは設問ごとに均等に分ける目安）。",
+   "parts": [
+    {
+     "h": "設問1",
+     "q": "E社を買収するとき、買収価格が純資産額を下回る差額について、D社がすべき会計処理を述べよ（40字以内）。",
+     "fields": [
+      {
+       "k": "t31",
+       "type": "text",
+       "label": "解答",
+       "limit": 40,
+       "model": "時価純資産との差額100百万円を負ののれん発生益として特別利益に一括計上する。",
+       "points": [
+        "時価の純資産150（500−350）と買収価格50の差額100百万円",
+        "負ののれん（負ののれん発生益）として扱う",
+        "生じた期の特別利益として一括で計上する"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "設問2",
+     "q": "買収の前に相談されたとして、この買収に伴うリスクについて助言せよ（60字以内）。",
+     "fields": [
+      {
+       "k": "t32",
+       "type": "text",
+       "label": "解答",
+       "limit": 60,
+       "model": "赤字で資産の時価も簿価を下回るE社の収益力や簿外債務を事前に精査し、借入による安全性の更なる低下にも備えるべきだ。",
+       "points": [
+        "E社は赤字（純損失16百万円）で、買収後も損失が続くおそれ",
+        "資産の時価が簿価を下回る（価値の低下・簿外債務）→事前に精査する",
+        "借入で買収し、D社の低い安全性が更に下がる"
+       ]
+      }
+     ]
+    }
+   ],
+   "basis": [
+    [
+     9,
+     "リフォーム事業の拡充を検討"
+    ],
+    [
+     12,
+     "E社の帳簿と時価、純損失、借入による買収"
+    ],
+    [
+     10,
+     "D社の自己資本比率が低い（借入依存）"
+    ]
+   ],
+   "shushi": "買収価格が純資産額を下回り、負ののれんが生じる買収の会計処理の理解（設問1）と、その買収に伴うリスクを適切に助言する力（設問2）を問う。",
+   "e": "**題意**\n・設問1：買収価格が純資産額を下回るときの会計処理（40字）。設問2：その買収のリスクの助言（60字）。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" role=\"img\" aria-label=\"時価の純資産と買収価格の差（百万円。2つの図は高さの尺度が違う）\" font-size=\"12\"><text x=\"83.5\" y=\"15\" text-anchor=\"middle\" font-weight=\"bold\" style=\"fill:currentColor\">E社（時価で評価）</text><rect x=\"1.0\" y=\"22\" width=\"81.5\" height=\"180.0\" style=\"fill:var(--good);fill-opacity:0.2;stroke:var(--good)\" stroke-width=\"1.2\"/><text x=\"41.8\" y=\"109.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">資産</text><text x=\"41.8\" y=\"124.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">500</text><rect x=\"84.5\" y=\"22\" width=\"81.5\" height=\"126.0\" style=\"fill:var(--ink-3);fill-opacity:0.2;stroke:var(--ink-3)\" stroke-width=\"1.2\"/><text x=\"125.2\" y=\"82.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">負債</text><text x=\"125.2\" y=\"97.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">350</text><rect x=\"84.5\" y=\"148.0\" width=\"81.5\" height=\"54.0\" style=\"fill:var(--warn);fill-opacity:0.2;stroke:var(--warn)\" stroke-width=\"1.2\"/><text x=\"125.2\" y=\"172.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">純資産</text><text x=\"125.2\" y=\"187.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">150</text><text x=\"276.5\" y=\"15\" text-anchor=\"middle\" font-weight=\"bold\" style=\"fill:currentColor\">買収</text><rect x=\"194.0\" y=\"22\" width=\"81.5\" height=\"180.0\" style=\"fill:var(--warn);fill-opacity:0.2;stroke:var(--warn)\" stroke-width=\"1.2\"/><text x=\"234.8\" y=\"109.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">時価の純資産</text><text x=\"234.8\" y=\"124.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">150</text><rect x=\"277.5\" y=\"22\" width=\"81.5\" height=\"60.0\" style=\"fill:var(--drop);fill-opacity:0.2;stroke:var(--drop)\" stroke-width=\"1.2\"/><text x=\"318.2\" y=\"49.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">買収価格</text><text x=\"318.2\" y=\"64.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">50</text><rect x=\"277.5\" y=\"82.0\" width=\"81.5\" height=\"120.0\" style=\"fill:var(--good);fill-opacity:0.2;stroke:var(--good)\" stroke-width=\"1.2\"/><text x=\"318.2\" y=\"139.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">負ののれん</text><text x=\"318.2\" y=\"154.0\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">100</text></svg>\n**設問1**\n・差額は、時価で評価した純資産と買収価格の差で決まる：時価の純資産150（500−350）−買収価格50＝100百万円（負ののれん）。\n・負ののれんが出るときは、まず資産・負債をもれなく把握し、時価への配分が正しいかを見直す。それでも残る額を、生じた期の利益（特別利益の負ののれん発生益）にする。資産に計上して償却する正ののれんとは扱いが違う。\n・買収の形は問題に示されていない。合併や事業の譲受けならD社の財務諸表に、株式を取得して子会社にするなら連結の財務諸表に計上する（D社の個別の財務諸表では、株式を取得原価50百万円で計上する）。\n【ひっかけ注意】帳簿の純資産200（550−350）で差を出すと150百万円になる。のれんは時価の純資産で考える。\n**設問2**\n・リスクの種：E社は当期純損失16百万円の赤字、資産の時価が帳簿を50百万円下回る、対価は借入50百万円（年4%・10年）、D社の自己資本比率は15.82%と低い。\n・助言の型：何が起きるか（損失の継続、資産の価値の低下や簿外の債務、安全性の低下）→どう備えるか（買収の前の精査、返済の計画）。\n**別の答え方**\n・負ののれんの利益は一度きりで、現金の流入を伴わない。買収した期の利益を実力と見誤らない。\n・リフォームの作業補助を社内に取り込む効果（相乗効果）が本当に出るかを、買収の前に確かめる。\n【2次】j4.inv.value|企業価値・資本コスト\n【2次】j4.adv.desc|事例Ⅳの記述の型\n【1次】zaimu.1.2.4|企業結合（合併・分割、連結決算）\n【1次】zaimu.1.10.3|M&Aにおける企業評価（収益還元・純資産・市場株価比較・マルチプル）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 25,
+   "ask": "取締役は事業ごとのROI（営業利益÷期末のセグメント資産）で評価される。設問1は戸建住宅事業とD社全体の当期のROI、設問2はVRのソフトウェアを次期期首に入れた場合の次期の戸建住宅事業のROI（いずれも%、小数第3位を四捨五入）、設問3は今の評価の方法の問題点と改善案（各20字以内）。配点は第4問で計25点（設問ごとの内訳は示されていない。アプリは設問ごとに均等に分ける目安）。",
+   "parts": [
+    {
+     "h": "設問1",
+     "q": "（a）戸建住宅事業と（b）D社全体について、当期の投下資本営業利益率（ROI）を求めよ（%。小数第3位を四捨五入）。",
+     "fields": [
+      {
+       "k": "roih",
+       "type": "num",
+       "label": "（a）戸建住宅事業のROI",
+       "unit": "%",
+       "dp": 2,
+       "ans": 4.31
+      },
+      {
+       "k": "roit",
+       "type": "num",
+       "label": "（b）D社全体のROI",
+       "unit": "%",
+       "dp": 2,
+       "ans": 2.55
+      }
+     ],
+     "steps": [
+      "（a）セグメント利益146÷セグメント資産3,385×100＝4.313…≒4.31%",
+      "（b）営業利益98÷総資産3,844×100＝2.549…≒2.55%（セグメントの合計は財務諸表の営業利益・総資産と一致）"
+     ]
+    },
+    {
+     "h": "設問2",
+     "q": "VRのソフトウェア（400百万円、5年の定額法）を次期期首に入れると、戸建住宅事業では売上高が年に92百万円ずつ増える。導入に関係しない部分は次期も変わらないとして、次期の戸建住宅事業のROIを求めよ（%。小数第3位を四捨五入）。",
+     "fields": [
+      {
+       "k": "roin",
+       "type": "num",
+       "label": "次期の戸建住宅事業のROI",
+       "unit": "%",
+       "dp": 2,
+       "ans": 4.26
+      }
+     ],
+     "steps": [
+      "減価償却費＝400÷5年＝80",
+      "次期の営業利益＝146＋売上高の増加92−減価償却費80＝158（費用の増加は示されていないので、92はそのまま利益に加える）",
+      "次期末の資産＝3,385＋ソフトウェアの期末の帳簿価額（400−80＝320）＝3,705",
+      "ROI＝158÷3,705×100＝4.264…≒4.26%（借入金の利息は営業外費用なので入れない）",
+      "（参考）D社全体＝（98＋12）÷（3,844＋320）×100＝2.641…≒2.64% → 全社は上がる"
+     ]
+    },
+    {
+     "h": "設問3",
+     "q": "取締役の今の業績評価のやり方の、（a）問題点と（b）改善案を答えよ（各20字以内）。",
+     "fields": [
+      {
+       "k": "t43a",
+       "type": "text",
+       "label": "（a）問題点",
+       "limit": 20,
+       "model": "全社に有益でもROIが下がる投資を避ける",
+       "points": [
+        "事業のROIを下げる投資を避ける",
+        "全社に有益な投資を見送る（部分最適）"
+       ]
+      },
+      {
+       "k": "t43b",
+       "type": "text",
+       "label": "（b）改善案",
+       "limit": 20,
+       "model": "資本コストを引いた残余利益で評価する。",
+       "points": [
+        "資本コストを引いた残余利益（金額）で評価する"
+       ]
+      }
+     ]
+    }
+   ],
+   "ce": {
+    "roit": "よくある誤り：経常利益75で出す（1.95%。総資本経常利益率）。ROIの分子は営業利益。",
+    "roin": "よくある誤り：ソフトウェアを取得原価400のまま資産に入れる（4.17%）。減価償却費を引かない（6.42%）。借入金の利息16も引く（3.83%）。"
+   },
+   "basis": [
+    [
+     7,
+     "取締役は事業ごとの期末の資産によるROIで評価"
+    ],
+    [
+     13,
+     "VRソフトの購入・償却・売上高の増加"
+    ],
+    [
+     3,
+     "顧客志向（VRで完成の姿を見せる）"
+    ]
+   ],
+   "shushi": "投下資本営業利益率を求める力と、営業利益と投下資本の両方が増える投資での変化を求める力、その評価が部分最適を招くことの理解と改善策を問う。",
+   "e": "**題意**\n・設問1：事業と全社のROI（営業利益÷期末の資産）。設問2：VRを入れた次期の戸建住宅事業のROI。設問3：ROIで取締役を評価することの問題点と改善案（各20字）。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 113\" role=\"img\" aria-label=\"当期のセグメント別のROI\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"55.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">セグメント</text><text x=\"145.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">営業利益</text><text x=\"225.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">資産（期末）</text><text x=\"315.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">ROI</text><rect x=\"1\" y=\"23.2\" width=\"358\" height=\"22.2\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">戸建住宅事業</text><text x=\"174\" y=\"38.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">146</text><text x=\"264\" y=\"38.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3,385</text><text x=\"354\" y=\"38.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">4.31%</text><path d=\"M1 45.4L359 45.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">飲食事業</text><text x=\"174\" y=\"60.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">△23</text><text x=\"264\" y=\"60.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">394</text><text x=\"354\" y=\"60.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">△5.84%</text><path d=\"M1 67.6L359 67.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"82.7\" font-size=\"11\" style=\"fill:currentColor\">その他事業</text><text x=\"174\" y=\"82.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">△25</text><text x=\"264\" y=\"82.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">65</text><text x=\"354\" y=\"82.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">△38.46%</text><rect x=\"1\" y=\"89.8\" width=\"358\" height=\"22.2\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 89.8L359 89.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"104.9\" font-size=\"11\" style=\"fill:currentColor\">D社全体</text><text x=\"174\" y=\"104.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">98</text><text x=\"264\" y=\"104.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3,844</text><text x=\"354\" y=\"104.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">2.55%</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M110 0L110 111.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M180 0L180 111.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M270 0L270 111.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"111.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n**設問2**\n・営業利益は、売上高の増加92から減価償却費80（400÷5年）を引いた12だけ増える。費用の増加は示されていないので、92はそのまま利益に加える（出題の趣旨も、営業利益と投下資本がともに増える投資としている）。\n・資産は、期末のソフトウェアの帳簿価額320（400−80）だけ増える。借入金の利息16（年4%）は営業外費用なので、営業利益に入れない。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 158\" role=\"img\" aria-label=\"VRの導入の前と後（百万円）\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"75.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"190.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">当期</text><text x=\"295.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">次期（VRを導入）</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">戸建住宅事業の営業利益</text><text x=\"224\" y=\"38.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">146</text><text x=\"354\" y=\"38.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">158（＋92−80）</text><path d=\"M1 45.4L359 45.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">戸建住宅事業の資産</text><text x=\"224\" y=\"60.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3,385</text><text x=\"354\" y=\"60.5\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3,705（＋320）</text><rect x=\"1\" y=\"67.6\" width=\"358\" height=\"22.2\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 67.6L359 67.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"82.7\" font-size=\"11\" style=\"fill:currentColor\">戸建住宅事業のROI</text><text x=\"224\" y=\"82.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">4.31%</text><text x=\"354\" y=\"82.7\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">4.26%（下がる）</text><path d=\"M1 89.8L359 89.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"104.9\" font-size=\"11\" style=\"fill:currentColor\">D社全体の営業利益</text><text x=\"224\" y=\"104.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">98</text><text x=\"354\" y=\"104.9\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">110</text><path d=\"M1 112.0L359 112.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"127.1\" font-size=\"11\" style=\"fill:currentColor\">D社全体の資産</text><text x=\"224\" y=\"127.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">3,844</text><text x=\"354\" y=\"127.1\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">4,164</text><rect x=\"1\" y=\"134.2\" width=\"358\" height=\"22.2\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 134.2L359 134.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"149.3\" font-size=\"11\" style=\"fill:currentColor\">D社全体のROI</text><text x=\"224\" y=\"149.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">2.55%</text><text x=\"354\" y=\"149.3\" text-anchor=\"end\" font-size=\"11\" style=\"fill:currentColor\">2.64%（上がる）</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M150 0L150 155.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M230 0L230 155.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"155.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】投資の部分のROIは12÷320＝3.75%。全社の2.55%より高く、戸建住宅事業の4.31%より低い。だから事業のROIは下がり、全社のROIは上がる。\n**設問3**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 118\" role=\"img\" aria-label=\"評価の物差しと投資の判断\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"55.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">評価の物差し</text><text x=\"180.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">VRを入れると</text><text x=\"305.0\" y=\"14.8\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10.5\" style=\"fill:currentColor\">取締役の判断</text><rect x=\"1\" y=\"23\" width=\"358\" height=\"21.5\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><text x=\"6\" y=\"37.5\" font-size=\"10.5\" style=\"fill:currentColor\">事業のROI</text><text x=\"180.0\" y=\"37.5\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">4.31%→4.26%（下がる）</text><text x=\"305.0\" y=\"37.5\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">入れたくない</text><path d=\"M1 44.5L359 44.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"59.0\" font-size=\"10.5\" style=\"fill:currentColor\">全社のROI</text><text x=\"180.0\" y=\"59.0\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">2.55%→2.64%（上がる）</text><text x=\"305.0\" y=\"59.0\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">全社には有益</text><path d=\"M1 66.0L359 66.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"80.5\" font-size=\"10.5\" style=\"fill:currentColor\">残余利益</text><text x=\"6\" y=\"95.0\" font-size=\"10.5\" style=\"fill:currentColor\">（営業利益−資本</text><text x=\"6\" y=\"109.5\" font-size=\"10.5\" style=\"fill:currentColor\">コスト×資産）</text><text x=\"180.0\" y=\"87.8\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">資本コストを上回る</text><text x=\"180.0\" y=\"102.3\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">利益なら増える</text><text x=\"305.0\" y=\"87.8\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">利益の額で</text><text x=\"305.0\" y=\"102.3\" text-anchor=\"middle\" font-size=\"10.5\" style=\"fill:currentColor\">判断できる</text><path d=\"M1 23L359 23\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M110 0L110 115.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M250 0L250 115.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"115.5\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n・ROIで評価される取締役は、自分の事業のROIを下げる投資を避ける。全社に有益な投資が見送られる（部分最適）。\n・改善案：資本コストを引いた残余利益（営業利益−資本コスト×投下資本）で評価する。資本コストを上回る利益を生む投資なら、ROIを下げても評価が上がる（資本コストの率は問題に示されていないので、この投資で残余利益が増えるかまでは決まらない）。\n**別の答え方**\n・問題点：期末の資産で測るので、償却が進んだ古い設備ほどROIが高く出て、更新を控える。短期の数値に偏る。\n・改善案：全社の業績への貢献も評価に加える。投資の採否は正味現在価値など長期の視点で決める。\n【ひっかけ注意】ソフトウェアを取得原価400で資産に入れる（4.17%）。借入金の利息を営業利益から引く（3.83%）。\n【2次】j4.dec.seg|セグメント別の損益と業績評価\n【1次】zaimu.1.10.2|企業価値評価モデル（残余利益モデル・DCFモデル）"
+  }
+ ]
+}
