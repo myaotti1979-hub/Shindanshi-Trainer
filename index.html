@@ -863,7 +863,7 @@ figure.tts-on,div.tts-on{box-shadow:0 0 0 3px var(--warn)}
 <script>
 (function(){
 'use strict';
-var APP_VER='v100';   // sw.js の VER と同じ値にする
+var APP_VER='v101';   // sw.js の VER と同じ値にする
 var STORE='shindan1';
 
 /* ---------- 定数 ---------- */
@@ -1276,6 +1276,7 @@ function render(){
     } else if(UI.tab2==='jex'){
       v.innerHTML=DATA2.ex?viewJEx():'<p class="fine">読み込んでいます…</p>';
       if(!DATA2.ex)loadJEx().then(function(){render();});
+      else if(!DATA2._textLoaded&&!DATA2._textLoading){DATA2._textLoading=1;loadJText().then(function(){render();});}   // 解説の【2次】をテキストの節へのボタンにする
     } else if(UI.tab2==='jtoday'||UI.tab2==='jrec'){
       v.innerHTML=n2Ready()?(UI.tab2==='jtoday'?viewJToday():viewJRec()):'<p class="fine">読み込んでいます…</p>';
       if(!n2Ready())n2Load().then(function(){render();},function(){if(UI.stage==='s2'&&(UI.tab2==='jtoday'||UI.tab2==='jrec'))v.innerHTML='<p class="err">記録をまとめるのに要るデータを読み込めませんでした。つながる所で開き直してください</p>';});
@@ -2207,7 +2208,7 @@ function viewJEx(){
       var len=val.length;
       h+='<label class="field">'+esc(label)+'（'+q.limit+'字以内）'
         +'<textarea class="ex-ta" data-ex="'+esc(c.id)+'" data-qno="'+q.no+'" data-k="'+k+'" rows="3" maxlength="'+(q.limit+10)+'">'+esc(val)+'</textarea></label>'
-        +'<div class="ex-count'+(len>q.limit?' over':'')+'">'+len+' / '+q.limit+'字</div>';
+        +'<div class="ex-count'+(len>q.limit?' over':'')+'">'+len+' / '+q.limit+'字</div>'+k2Grid(val,q.limit);
     }
     // AI採点結果
     var gk=c.id+'-'+q.no,gr=UI.exGrade[gk];
@@ -2229,8 +2230,12 @@ function viewJEx(){
         h+='<p>'+(lab?'<b style="color:var(--ink)">'+esc(lab)+'：</b>':'')+esc(m)+'</p>';
       });
       h+='<b>採点ポイント</b><div class="ex-pts">';
-      q.points.forEach(function(pt){h+='<span>'+esc(pt)+'</span>';});
-      h+='</div></div>';
+      q.points.forEach(function(pt,pi){h+='<span>'+esc(pt)+(q.w&&q.w[pi]?'（'+q.w[pi]+'点）':'')+'</span>';});   // 配分が0の観点（「〜も可」：ほかの観点の代わりに数える）は点を出さない
+      h+='</div>';
+      if(q.w)h+='<p class="fine">配分は目安（このアプリが作ったもの）。</p>';
+      h+='</div>';
+      // 出題の意図と解説は、模試と同じ形（.k2-why）で解答例の箱の下に出す。解説の SVG の行（ビルドで [[図:名前]] を置き換えたもの）は、renderContent が図（.tx-fig）として出す
+      if(q.aim||q.e)h+='<div class="k2-why">'+(q.aim?'<b class="k2-sub">出題の意図</b><p class="k2-p">'+esc(q.aim)+'</p>':'')+(q.e?'<b class="k2-sub">解説</b><div class="tx-sec k2-e">'+renderJ2(q.e)+'</div>':'')+'</div>';
     }
     h+='</div></section>';
   });
@@ -2282,7 +2287,7 @@ function viewJText(){
     order.forEach(function(fk){var d=DATA2.text[fk];if(!d)return;d.chapters.forEach(function(ch){ch.sections.forEach(function(sec){if(sec.id===UI.jtSec)found={sec:sec,ch:ch,fk:fk};});});});
     if(found){
       h+='<section class="sec"><div class="sec-h"><span>'+esc(found.ch.title)+'</span></div>';
-      if(UI.jtFrom)h+='<button class="linkbtn back" type="button" data-act="jt-ret">← 過去問に戻る</button>';
+      if(UI.jtFrom)h+='<button class="linkbtn back" type="button" data-act="jt-ret">← '+(UI.jtFrom.tab==='jex'?'演習':'過去問')+'に戻る</button>';
       h+='<div class="rt-row"><span class="tx-tm" id="jttm"></span></div>';   // 読んだ時間（自動で記録）
       h+='<div class="sheet"><div class="tx-sec"><h3>'+esc(found.sec.title)+'</h3>'+renderJ2(found.sec.content)+'</div>';
       // Prev/Next nav
@@ -3249,7 +3254,7 @@ document.addEventListener('click',function(ev){
     case 'jt-sec':UI.jtSec=b.dataset.sec;$('#main').scrollTop=0;render();break;
     case 'jt-back':UI.jtSec=null;$('#main').scrollTop=0;render();break;
     case 'jt-1ji':openText(b.dataset.s,null,b.dataset.sec,2);break;   // 2次のテキストから、1次のテキストの節を開く
-    case 'k2-jt':if(UI.tab2==='jkako')UI.jtFrom={tab:'jkako',top:$('#main').scrollTop};UI.tab2='jtext';UI.jtSec=b.dataset.sec;$('#main').scrollTop=0;render();break;   // 解説から2次のテキストの節を開く
+    case 'k2-jt':if(UI.tab2==='jkako'||UI.tab2==='jex')UI.jtFrom={tab:UI.tab2,top:$('#main').scrollTop};UI.tab2='jtext';UI.jtSec=b.dataset.sec;$('#main').scrollTop=0;render();break;   // 解説から2次のテキストの節を開く
     case 'jt-ret':{var jf=UI.jtFrom;UI.jtFrom=null;UI.jtSec=null;UI.tab2=(jf&&jf.tab)||'jtext';render();$('#main').scrollTop=(jf&&jf.top)||0;break;}
     /* 過去問 */
     case 'k2-open':k2Open(b.dataset.id);break;
@@ -3369,7 +3374,7 @@ document.addEventListener('input',function(ev){
     save2();
     // 文字数カウント更新
     var cnt=t.parentElement&&t.parentElement.nextElementSibling;
-    if(cnt&&cnt.classList.contains('ex-count')){var lim=+t.getAttribute('maxlength')-10;cnt.textContent=t.value.length+' / '+lim+'字';cnt.classList.toggle('over',t.value.length>lim);}
+    if(cnt&&cnt.classList.contains('ex-count')){var lim=+t.getAttribute('maxlength')-10;cnt.textContent=t.value.length+' / '+lim+'字';cnt.classList.toggle('over',t.value.length>lim);var eg=cnt.nextElementSibling;if(eg&&eg.classList.contains('k2-grid'))eg.outerHTML=k2Grid(t.value,lim);}
   }
 });
 document.addEventListener('focusout',function(){setTimeout(function(){if(UI.dirty)render();},0);});

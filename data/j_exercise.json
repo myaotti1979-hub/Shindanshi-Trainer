@@ -5,7 +5,7 @@
    "id": "ex1-01",
    "jirei": 1,
    "title": "事例Ⅰ 短い演習1：老舗菓子メーカーA社（3問・60点）",
-   "yoken": "A社は、創業60年の和菓子メーカーである。従業員は85名で、製造部・営業部・総務部の3部体制をとっている。\n\n創業者の長男である現社長（55歳）が15年前に事業を承継した。A社の強みは、熟練職人による手作り製法と、地元で長年築いてきたブランド力である。主力商品の「銘菓○○」は県内の土産物として高い知名度を持つ。\n\nしかし近年、以下の課題が顕在化している。\n①熟練職人5名のうち3名が60歳を超えており、技術承継が進んでいない。製造のノウハウは各職人の頭の中にあり、マニュアル等は整備されていない。\n②営業部は既存の卸先への対応が中心で、新規開拓はほとんど行われていない。EC販売の要望が顧客から寄せられているが、対応できていない。\n③5年前に洋菓子部門を新設したが、和菓子部門との連携がなく、開発・販売とも独立して動いている。洋菓子部門の売上は伸び悩んでいる。\n④社長が製造・営業・経理のすべてに目を通しており、部門長に判断を任せることが少ない。意思決定に時間がかかるとの声が社員から出ている。",
+   "yoken": "A社は、創業60年の和菓子メーカーである。従業員は85名で、製造部・営業部・総務部の3部体制をとり、製造部と営業部の中は和菓子と洋菓子の部門に分かれている。\n\n創業者の長男である現社長（55歳）が15年前に事業を承継した。A社の強みは、熟練職人による手作り製法と、地元で長年築いてきたブランド力である。主力商品の「銘菓○○」は県内の土産物として高い知名度を持つ。\n\nしかし近年、以下の課題が顕在化している。\n①熟練職人5名のうち3名が60歳を超えており、技術承継が進んでいない。製造のノウハウは各職人の頭の中にあり、マニュアル等は整備されていない。\n②営業部は既存の卸先への対応が中心で、新規開拓はほとんど行われていない。EC販売の要望が顧客から寄せられているが、対応できていない。\n③5年前に洋菓子部門を新設したが、和菓子部門との連携がなく、開発・販売とも独立して動いている。洋菓子部門の売上は伸び悩んでいる。\n④社長が製造・営業・経理のすべてに目を通しており、部門長に判断を任せることが少ない。意思決定に時間がかかるとの声が社員から出ている。",
    "questions": [
     {
      "no": 1,
@@ -26,7 +26,15 @@
       "技術承継の遅れ/属人化",
       "権限集中/意思決定の遅さ"
      ],
-     "score": 20
+     "w": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "score": 20,
+     "aim": "A社の強みと弱みを与件の事実から選び、後の設問の土台になる要素を40字の中に収める力をみる。",
+     "e": "・**題意**：A社の強みと弱みを、それぞれ40字以内で。1つの欄に要素を2つずつ入れると、点を取りこぼしにくい。\n・**組み立て**：強み＝第2段落の「熟練職人による手作り製法」と「地元で長年築いてきたブランド力」（主力商品の「銘菓○○」は県内の土産物として高い知名度を持つ）。弱み＝第3段落の課題①〜④から選ぶ。解答例は、①技術承継が進まない（熟練職人5名のうち3名が60歳超、ノウハウは各職人の頭の中）と、④社長への権限集中による意思決定の遅さ。①は第2問、④は第3問の土台になる。\n**与件の事実を設問に割り振る**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 310\" role=\"img\" aria-label=\"与件の事実を3つの設問に割り振る\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"84.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"200.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第1問</text><text x=\"264.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><text x=\"328.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">熟練職人による手作り製法</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">（第2段落）</text><text x=\"200.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"264.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><text x=\"328.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">地元で築いたブランド力、</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">「銘菓○○」の知名度</text><text x=\"6\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">（第2段落）</text><text x=\"200.0\" y=\"90.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"264.0\" y=\"90.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><text x=\"328.0\" y=\"90.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><path d=\"M1 113.2L359 113.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">①熟練職人の高齢化。</text><text x=\"6\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">ノウハウが頭の中にあり、</text><text x=\"6\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">技術承継が進まない</text><text x=\"200.0\" y=\"143.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">弱み</text><text x=\"264.0\" y=\"143.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><text x=\"328.0\" y=\"143.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><path d=\"M1 165.8L359 165.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">②既存の卸先が中心で、</text><text x=\"6\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">新規開拓はほとんどない。</text><text x=\"6\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">ECの要望に応えられない</text><text x=\"200.0\" y=\"196.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--warn)\">候補</text><text x=\"264.0\" y=\"196.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><text x=\"328.0\" y=\"196.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><path d=\"M1 218.4L359 218.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"233.5\" font-size=\"11\" style=\"fill:currentColor\">③和菓子と洋菓子の</text><text x=\"6\" y=\"248.7\" font-size=\"11\" style=\"fill:currentColor\">部門が連携せず、</text><text x=\"6\" y=\"263.9\" font-size=\"11\" style=\"fill:currentColor\">洋菓子の売上は伸び悩む</text><text x=\"200.0\" y=\"248.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--warn)\">候補</text><text x=\"264.0\" y=\"248.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><text x=\"328.0\" y=\"248.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 271.0L359 271.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"286.1\" font-size=\"11\" style=\"fill:currentColor\">④社長がすべてに目を通し、</text><text x=\"6\" y=\"301.3\" font-size=\"11\" style=\"fill:currentColor\">意思決定に時間がかかる</text><text x=\"200.0\" y=\"293.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">弱み</text><text x=\"264.0\" y=\"293.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><text x=\"328.0\" y=\"293.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M168 0L168 307.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M232 0L232 307.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M296 0L296 307.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"307.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】第2段落の強みと、第3段落の課題①〜④を、3つの設問のどこで使うかで分けた。「候補」は弱みとして書けるが、解答例では選ばなかった事実。\n・**別の答え方**：強みを「熟練職人の手作りの技術と、県内の土産物として知られる銘菓のブランド」と書いてもよい。弱みに③（和菓子と洋菓子の部門の連携がない）や②（新規開拓とECの要望への対応ができていない）を書く答え方もあるが、採点ポイントは①と④。\n【ひっかけ注意】「洋菓子部門の売上が伸び悩んでいる」は結果で、弱みの中身は、和菓子部門と連携せず、開発・販売とも独立して動いていること（③）。現社長が15年前に事業を承継したことは経緯で、強みでも弱みでもない。\n【試験のポイント】強み・弱みの設問は、後の設問（対応策・助言）の根拠になる要素を選ぶ。与件の言葉を使い、1つの欄に2つの要素を入れて字数を使い切る。\n【2次】jc.solve.map|根拠と設問の対応づけ\n【1次】kigyo.1.1.5|内部環境分析（VRIO）"
     },
     {
      "no": 2,
@@ -42,7 +50,15 @@
       "評価基準への組込み",
       "多能工化"
      ],
-     "score": 20
+     "w": [
+      7,
+      5,
+      4,
+      4
+     ],
+     "score": 20,
+     "aim": "技術承継の問題に対して、組織・人事面の対応策を、形式知化から定着までの流れで組み立てる力をみる。",
+     "e": "・**題意**：技術承継の問題への対応策を、組織・人事面から100字以内で。設備や商品ではなく、人の育て方と仕組みで答える。\n・**組み立て**：問題の中身は課題①：熟練職人5名のうち3名が60歳を超え、製造のノウハウは各職人の頭の中にあり、マニュアル等がない。→①頭の中のノウハウを、マニュアル化・動画化で形式知にする。→②それを使って、若手へのOJTの体制をつくる。→③技術の習得度を評価の基準に組み込み、習得を後押しする。→④多能工化を進め、特定の個人への依存をなくす。\n**技術承継の対応策の流れ**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 148\" role=\"img\" aria-label=\"技術承継の対応策の流れ\" font-size=\"12\"><rect x=\"2.0\" y=\"2\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.0\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">頭の中のノウハウ</text><text x=\"54.0\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">職人5名のうち</text><text x=\"54.0\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">3名が60歳超</text><rect x=\"128.0\" y=\"2\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">形式知にする</text><text x=\"180.0\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">マニュアル化・</text><text x=\"180.0\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">動画化</text><rect x=\"254.0\" y=\"2\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"306.0\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">OJTで若手へ</text><text x=\"306.0\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">教える</text><text x=\"306.0\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">体制をつくる</text><rect x=\"2.0\" y=\"87\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.0\" y=\"113.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">評価に組み込む</text><text x=\"54.0\" y=\"128.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">技術の習得度</text><rect x=\"128.0\" y=\"87\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"105.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">多能工化</text><text x=\"180.0\" y=\"120.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">1人が複数の</text><text x=\"180.0\" y=\"135.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">作業を担う</text><rect x=\"254.0\" y=\"87\" width=\"104.0\" height=\"59\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"306.0\" y=\"105.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">技術承継が進む</text><text x=\"306.0\" y=\"120.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">特定の個人に</text><text x=\"306.0\" y=\"135.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">頼らない</text><path d=\"M108.0 31.5 L126.0 31.5\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M126.0 31.5L120.5 33.9L120.5 29.1Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.0 31.5 L252.0 31.5\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M252.0 31.5L246.5 33.9L246.5 29.1Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M306.0 62 L306.0 74.0 L54.0 74.0 L54.0 85\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M54.0 85L51.6 79.5L56.4 79.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M108.0 116.5 L126.0 116.5\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M126.0 116.5L120.5 118.9L120.5 114.1Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.0 116.5 L252.0 116.5\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M252.0 116.5L246.5 118.9L246.5 114.1Z\" style=\"fill:currentColor;stroke:none\"/></svg>\n【図】課題①（左上）から、解答例の要素を順につないだ。ノウハウを形式知にしてから、OJTと評価で根づかせる。\n・**別の答え方**：「熟練職人を指導役に任じ、若手と組ませて製造の場で教える」「教えたことを職人の評価にも入れる」と、教える側の役割と評価から書いてもよい。\n【ひっかけ注意】「機械化して手作りをやめる」は、強みの手作り製法（第2段落）を手放す案になる。「若手を新しく採る」だけでは、頭の中のノウハウは移らない。マニュアルを作って終わりにせず、教える仕組み（OJT）と評価までつなげる。\n【試験のポイント】技術承継の対応策は、①知識を見える形にする（形式知化）、②教える仕組み（OJT・指導役）、③続ける仕組み（評価・処遇）の3段で組み立てると、組織・人事面の答えになる。与件に評価の記述はないので、③は一般的な施策として添える要素。\n【2次】j1.hr.reward|評価・報酬・能力開発と士気\n【2次】j1.ans.elements|助言の設問の解答の要素\n【1次】kigyo.2.8.4|人材育成（能力開発・キャリア開発・メンタリング）\n【1次】kigyo.2.8.3|評価・処遇（人事評価・昇進・賃金体系）"
     },
     {
      "no": 3,
@@ -58,7 +74,15 @@
       "部門横断チーム/プロジェクト",
       "和洋の連携/シナジー"
      ],
-     "score": 20
+     "w": [
+      6,
+      4,
+      6,
+      4
+     ],
+     "score": 20,
+     "aim": "社長への権限集中と部門間の連携の不足という2つの課題に、それぞれ合う組織改革を助言する力をみる。",
+     "e": "・**題意**：2つの課題（④社長への権限集中、③部門間の連携の不足）を解消する組織改革を、100字以内で助言する。課題ごとに策を1つずつ合わせる。\n・**組み立て**：④社長が製造・営業・経理のすべてに目を通し、部門長に判断を任せることが少なく、意思決定に時間がかかるとの声が出ている。→部門長に業務上の意思決定の権限を委譲し、社長は経営戦略に専念する。③5年前に新設した洋菓子部門は、和菓子部門との連携がなく、開発・販売とも独立して動き、売上が伸び悩んでいる。→和菓子と洋菓子の部門を横断するプロジェクトチームをつくり、商品開発や販路開拓で互いの強みを生かす。\n・**別の答え方**：「部門長に権限を委譲し、部門長が集まる会議で方針と情報を共有する」「和洋の部門の間で人を兼務させ、開発の情報を行き来させる」。\n【ひっかけ注意】「洋菓子部門をやめて和菓子に絞る」は、連携の不足を解消する組織改革ではない（事業を選ぶ話になる）。「部門長に任せる」だけでは、社長が何に力を注ぐかが抜ける。委譲する中身（業務上の判断）と社長の役割（経営戦略）を対で書く。\n【試験のポイント】2つの課題を挙げた設問は、課題の順に策を書き、それぞれの策がどの課題に効くかを明らかにする。委譲には、任された側が判断できる支え（情報・基準）も要る。\n【2次】j1.org.structure|組織構造と権限\n【1次】kigyo.2.1.4|権限と責任\n【1次】kigyo.2.1.5|横断的関係"
     }
    ]
   },
@@ -82,7 +106,15 @@
       "高品質な茶の価値提供",
       "ティーペアリング（食事に合う茶）の提案"
      ],
-     "score": 20
+     "w": [
+      6,
+      5,
+      4,
+      5
+     ],
+     "score": 20,
+     "aim": "環境の変化と自社の強みから、新たに狙う顧客層と、その顧客層に提供する価値を結びつける力をみる。",
+     "e": "・**題意**：新たなターゲット（誰に）と、その顧客層に提供する価値（何を）の2つを80字以内で。今の主な客（60代以上の常連）とは別の層を選ぶ。\n・**組み立て**：誰に＝②市の子育て支援策が充実し、若年ファミリー層の転入が増え、30～40代の人口が5年で15%増えた。何を＝強み（茶葉の目利き力と自社焙煎による独自のブレンド技術：第1段落）と、③高品質な日本茶やティーペアリングへの関心の高まりを掛け合わせる。→30～40代の子育てファミリー層に、強みを生かした高品質な茶と、食事に合わせるティーペアリングの楽しみ方を提供する。\n**誰に・何をの根拠**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" role=\"img\" aria-label=\"誰に・何をの根拠\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"32.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">要素</text><text x=\"144.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の根拠</text><text x=\"292.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">解答例</text><text x=\"6\" y=\"53.5\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">誰に</text><text x=\"70\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">②若年ファミリー層の</text><text x=\"70\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">転入が増え、30～40代の</text><text x=\"70\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">人口が5年で15%増</text><text x=\"230\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">30～40代の子育て</text><text x=\"230\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">ファミリー層</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"98.5\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">何を</text><text x=\"6\" y=\"113.7\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">（強み）</text><text x=\"70\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">第1段落：茶葉の目利き力、</text><text x=\"70\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">自社焙煎の独自の</text><text x=\"70\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">ブレンド技術</text><text x=\"230\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">目利き力と自社焙煎を</text><text x=\"230\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">生かした高品質な茶</text><path d=\"M1 128.4L359 128.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"151.1\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">何を</text><text x=\"6\" y=\"166.3\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">（関心）</text><text x=\"70\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">③高品質な日本茶、</text><text x=\"70\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">ティーペアリングへの</text><text x=\"70\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">関心の高まり</text><text x=\"230\" y=\"151.1\" font-size=\"11\" style=\"fill:currentColor\">食事に合わせるティー</text><text x=\"230\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">ペアリングの楽しみ方</text><path d=\"M1 181.0L359 181.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"211.3\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">使わない</text><text x=\"70\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">今の主な客は60代以上</text><text x=\"70\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">（第2段落）。①商店街の</text><text x=\"70\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">来客数が10年で3割減</text><text x=\"230\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">新たな</text><text x=\"230\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">ターゲットではない。</text><text x=\"230\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">背景にとどめる</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M64 0L64 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M224 0L224 232.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"232.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】解答例の「誰に」と「何を」を、与件の根拠と並べた。何をは、強み（売り手の側）と関心（買い手の側）の両方から作る。\n・**別の答え方**：何をを「家族の食事に合う茶の選び方と淹れ方の提案」と、ペアリングを家庭の食卓の場面に言い換えてもよい。\n【ひっかけ注意】③の前半「日本茶の消費量は減少傾向」だけを見て、安さや量で勝負する案にしない。関心が高まっているのは高品質な茶とペアリング。①の来客数の減少は、新しい顧客層が要る背景で、ターゲットではない。\n【試験のポイント】ターゲットは「増えている」「関心が高まっている」と書かれた層から選び、価値は強み×ニーズで作る。強みを使わない価値は、どの店でも言える答えになる。\n【2次】j2.mix.target|ターゲット（誰に）\n【2次】j2.mix.product|商品・サービス（何を）\n【1次】kigyo.3.2.2|マーケティング・マネジメント（STPと4P）"
     },
     {
      "no": 2,
@@ -98,7 +130,15 @@
       "試飲/カフェ",
       "来店→購買の導線"
      ],
-     "score": 20
+     "w": [
+      6,
+      5,
+      4,
+      5
+     ],
+     "score": 20,
+     "aim": "空きスペースという経営資源を、ターゲットのニーズに合う具体的な施策と、購買への導線に結びつける力をみる。",
+     "e": "・**題意**：店舗2階の空きスペース（⑤：20畳）を使う具体的な施策を、ターゲット（第1問の子育てファミリー層）のニーズを踏まえて100字以内で。\n・**組み立て**：①誰の場か＝第1問の30～40代の子育てファミリー層。親子で参加でき、子連れでもゆっくり過ごせる場にする。②何をする場か＝日本茶のワークショップ（茶葉の選び方・淹れ方の体験）と、試飲のカフェスペース。③効果＝体験で日本茶の魅力を伝え、店舗での購買につなげる。\n・**別の答え方**：「食事に合う茶の淹れ方を学ぶペアリングの教室」と、第1問の価値に寄せた体験にしてもよい。\n・**飲み物を出すときの注意**：2階で淹れた茶を有料で出すなら、食品衛生法の飲食店営業の許可が要る（窓口は保健所）。\n【ひっかけ注意】「貸しスペースにする」は、ターゲットのニーズにも自店の購買にもつながりにくい。今の常連客（60代以上）の集いの場だけにすると、第1問で選んだ新しい層から外れる。体験で終わらせず、購買への導線まで書く。\n【試験のポイント】施策の設問は「誰に・何を・どのように・効果」で組み立てる。空きスペースは体験の場にして、来店から購買までの流れをつくると、効果まで書ける。\n【2次】j2.mix.product|商品・サービス（何を）\n【2次】j2.ans.form|解答の要素と効果の書き方\n【1次】kigyo.3.4.2|サービス・マーケティング"
     },
     {
      "no": 3,
@@ -106,15 +146,23 @@
      "limit": 100,
      "count": 1,
      "model": [
-      "InstagramなどのSNSを開設し、自社焙煎の様子や季節のおすすめ茶、ワークショップの告知を発信する。参加した子育て世帯に体験の投稿を促して口コミを広げ、新規顧客層への認知拡大と来店促進を図る。"
+      "SNSのアカウントを開設し、自社焙煎の様子や季節のおすすめ茶、ワークショップの告知を発信する。参加した子育て世帯に体験の投稿を促して口コミを広げ、新規顧客層への認知拡大と来店促進を図る。"
      ],
      "points": [
-      "SNS活用（Instagram等）",
+      "SNSの開設・活用",
       "コンテンツ（焙煎・商品紹介）",
       "体験者の口コミ投稿の促進",
       "新規顧客への認知拡大"
      ],
-     "score": 20
+     "w": [
+      5,
+      5,
+      6,
+      4
+     ],
+     "score": 20,
+     "aim": "情報発信の弱さを補うコミュニケーション戦略を、媒体・中身・口コミの広げ方と効果まで含めて助言する力をみる。",
+     "e": "・**題意**：情報発信力を強化するコミュニケーション戦略を、100字以内で助言する。媒体・発信の中身・広げ方・効果の順に組み立てる。\n・**組み立て**：今は④SNSやWebサイトを持たず、情報発信はチラシと口コミのみ。→①媒体：SNSを開設する。②中身：自社焙煎の様子（強み）、季節のおすすめ茶、第2問のワークショップの告知。③広げ方：参加した子育て世帯に体験の投稿を促し、口コミを広げる。④効果：新規顧客層への認知の拡大と来店の促進。\n**3つの設問のつながり**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 178\" role=\"img\" aria-label=\"3つの設問のつながり\" font-size=\"12\"><rect x=\"2.0\" y=\"2\" width=\"167.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"85.5\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">第1問 誰に・何を</text><text x=\"85.5\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">30～40代の子育て</text><text x=\"85.5\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">ファミリーに、</text><text x=\"85.5\" y=\"65.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">高品質な茶とペアリング</text><rect x=\"191.0\" y=\"2\" width=\"167.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"274.5\" y=\"28.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">第2問 体験の場</text><text x=\"274.5\" y=\"43.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">2階で親子の</text><text x=\"274.5\" y=\"58.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">ワークショップと試飲</text><rect x=\"2.0\" y=\"102\" width=\"167.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"85.5\" y=\"128.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">第3問 知らせる</text><text x=\"85.5\" y=\"143.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">SNSで発信し、体験者の</text><text x=\"85.5\" y=\"158.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">投稿で口コミを広げる</text><rect x=\"191.0\" y=\"102\" width=\"167.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"274.5\" y=\"135.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">効果</text><text x=\"274.5\" y=\"150.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">新しい客層の来店と購買</text><path d=\"M171.0 39.0 L189.0 39.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M189.0 39.0L183.5 41.4L183.5 36.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M274.5 77 L274.5 89.0 L85.5 89.0 L85.5 100\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M85.5 100L83.1 94.5L87.9 94.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M171.0 139.0 L189.0 139.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M189.0 139.0L183.5 141.4L183.5 136.6Z\" style=\"fill:currentColor;stroke:none\"/></svg>\n【図】第1問で決めた相手（誰に）と価値（何を）を、第2問の体験の場と第3問の発信で、同じ相手に届ける流れ。\n・**別の答え方**：「Webサイトを開設し、茶葉の選び方やペアリングの楽しみ方を紹介する」と、媒体と中身を変えてもよい。効果は同じく、新しい顧客層への認知と来店。\n【ひっかけ注意】「チラシを増やす」だけでは、発信の手段は今と変わらない。発信の中身に強み（自社焙煎・目利き）や第2問の体験を入れないと、どの店でも言える答えになる。口コミは、体験した人が投稿したくなる場（第2問）と結びつける。\n【試験のポイント】コミュニケーションの設問は、媒体・中身・双方向（投稿・口コミ）・効果の4つで組み立てる。前の設問の施策を発信の中身に使うと、答案全体の筋がそろう。\n【2次】j2.mix.promo|販促とコミュニケーション\n【2次】j2.rel.digital|デジタルの活用\n【1次】kigyo.3.4.3|デジタル・マーケティング"
     }
    ]
   },
@@ -134,7 +182,7 @@
       "問題点②"
      ],
      "model": [
-      "生産計画が工場長個人の経験頼みで、体系的な計画策定と工程間調整ができていない点。",
+      "生産計画が工場長個人の経験頼みで、全体の計画書がなく工程間の調整も口頭である点。",
       "プレス機の段取り替えで内段取りが30分と長く、多品種化で稼働率が低下している点。"
      ],
      "points": [
@@ -142,7 +190,14 @@
       "段取り替え時間が長い/内段取り",
       "溶接の属人化も可"
      ],
-     "score": 20
+     "w": [
+      10,
+      10,
+      0
+     ],
+     "score": 20,
+     "aim": "C社の生産面の問題点を与件から2つ選び、それぞれ中身と影響が分かるように書き分ける力をみる。",
+     "e": "・**題意**：生産面の問題点を2つ、それぞれ40字以内で。文末は「〜点」で結び、1つの欄には1つの問題点を書く。配分は1つの欄に10点。\n・**組み立て**：与件の問題点①〜⑤のうち、今の生産の進め方の問題を選ぶ。解答例は、①生産計画：X社から週次で届く注文書をもとに、工場長が個人の経験で立てている。全体の生産計画書はなく、工程間の調整は口頭。②段取り替え：平均40分のうち、機械を止めて行う内段取りが30分。多品種化で回数が増え、稼働率が下がっている。③溶接の属人化（ベテラン2名に依存し、作業手順書がない）を、①か②の代わりに書いてもよい（採点ポイントの3つ目）。\n**問題点①〜⑤の使い道**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 288\" role=\"img\" aria-label=\"問題点①〜⑤を3つの設問に割り振る\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"84.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の問題点（要約）</text><text x=\"200.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第1問</text><text x=\"264.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><text x=\"328.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">①生産計画は</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">工場長の経験頼み。</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">全体の計画書がなく、</text><text x=\"6\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">工程間の調整は口頭</text><text x=\"200.0\" y=\"61.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><text x=\"264.0\" y=\"61.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><text x=\"328.0\" y=\"61.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><path d=\"M1 91.0L359 91.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">②段取り替え平均40分のうち</text><text x=\"6\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">内段取りが30分。</text><text x=\"6\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">回数が増え稼働率が低下</text><text x=\"200.0\" y=\"121.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><text x=\"264.0\" y=\"121.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><text x=\"328.0\" y=\"121.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><path d=\"M1 143.6L359 143.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">③溶接はベテラン2名に依存し、</text><text x=\"6\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">手順書がない。</text><text x=\"6\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">若手の習得が進まない</text><text x=\"200.0\" y=\"173.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--warn)\">候補</text><text x=\"264.0\" y=\"173.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><text x=\"328.0\" y=\"173.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><path d=\"M1 196.2L359 196.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">④新規顧客の品質基準と</text><text x=\"6\" y=\"226.5\" font-size=\"11\" style=\"fill:currentColor\">短納期への対応に不安</text><text x=\"200.0\" y=\"218.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><text x=\"264.0\" y=\"218.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><text x=\"328.0\" y=\"218.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 233.6L359 233.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"248.7\" font-size=\"11\" style=\"fill:currentColor\">⑤受注・生産・</text><text x=\"6\" y=\"263.9\" font-size=\"11\" style=\"fill:currentColor\">在庫が別々の紙台帳。</text><text x=\"6\" y=\"279.1\" font-size=\"11\" style=\"fill:currentColor\">リアルタイムに共有できない</text><text x=\"200.0\" y=\"263.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><text x=\"264.0\" y=\"263.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">—</text><text x=\"328.0\" y=\"263.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M168 0L168 285.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M232 0L232 285.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M296 0L296 285.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"285.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の問題点①〜⑤を、3つの設問のどこで使うかで分けた。第2問は②と③、第3問は④と⑤が中心になる。\n・**別の答え方**：②を「多品種化で段取り替えが増え、内段取り30分の間は機械が止まり稼働率が下がる点」と、影響から書いてもよい。⑤（受注・生産・在庫の紙台帳が別々）も生産管理の問題点だが、採点ポイントにはなく、第3問で使う。\n【ひっかけ注意】④は新規顧客に向けた不安で、今の生産の問題点そのものではない（第3問の前提）。X社向けが売上の85%を占めることは取引先の偏りで、生産面の問題点ではない。1つの欄に2つの問題点を詰めると、もう1つの欄と重なり、字数も足りなくなる。\n【試験のポイント】「2つ挙げ」の設問は、欄ごとに別の問題点を書き、それぞれ「何が・どうなっていて・どんな影響があるか」をそろえる。与件の数字（40分・30分）を入れると具体的になる。\n【2次】j3.prod.plan|生産計画と生産統制\n【2次】j3.over.company|与件のC社の姿と生産の形\n【1次】unei.1.2.9|スケジューリング（日程計画・PERT・負荷計画）"
     },
     {
      "no": 2,
@@ -158,7 +213,15 @@
       "標準化/マニュアル化",
       "OJT/多能工化"
      ],
-     "score": 20
+     "w": [
+      6,
+      4,
+      5,
+      5
+     ],
+     "score": 20,
+     "aim": "段取り替えと溶接工程の属人化という2つの問題に、それぞれ生産管理の定石で対応策を示す力をみる。",
+     "e": "・**題意**：2つの問題（②段取り替え、③溶接工程の属人化）の対応策を100字以内で。前半を段取り、後半を溶接に分けて書く。\n・**組み立て**：段取り＝②平均40分のうち、機械を止めて行う内段取りが30分。→内段取りを外段取りに移し、金型や治具の準備を機械の稼働中に済ませて、段取りの時間を短くする。溶接＝③ベテラン2名に依存し、作業手順書がない。若手3名の技能習得が進まない。→ベテランの作業手順を標準化・マニュアル化し、OJTで若手へ計画的に技能を移して、多能工化を図る。\n**問題と対応策の対応**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 145\" role=\"img\" aria-label=\"問題と対応策の対応\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"63.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">問題（与件）</text><text x=\"201.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">対応策（解答例）</text><text x=\"318.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">ねらい</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">②段取り替え</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">平均40分。機械を</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">止める内段取りが30分</text><text x=\"132\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">内段取りを外段取りに</text><text x=\"132\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">移す。金型や治具の</text><text x=\"132\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">準備を稼働中に済ませる</text><text x=\"282\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">段取りの時</text><text x=\"282\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">間を短くする</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">③溶接はベテラン2名に</text><text x=\"6\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">依存。手順書がなく、</text><text x=\"6\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">若手3名の</text><text x=\"6\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">習得が進まない</text><text x=\"132\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">作業手順を標準化・</text><text x=\"132\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">マニュアル化し、</text><text x=\"132\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">OJTで若手へ計画的に移す</text><text x=\"282\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">多能工化。</text><text x=\"282\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">2名に</text><text x=\"282\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">頼らない</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M126 0L126 142.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M276 0L276 142.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"142.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の2つの問題（左）に、解答例の対応策（中）とねらい（右）を1つずつ合わせた。\n・**別の答え方**：段取り＝「段取りの手順を標準化し、残る内段取りも短くする」。溶接＝「ベテランを指導役にして若手と組ませ、習得の進み具合を管理する」。\n【ひっかけ注意】「段取り替えを減らすため、まとめて作る」は、多品種化（②）に逆らい、在庫が増えやすい。「プレス機を増やす」「溶接の人を増やす」は与件に根拠がなく、手順書がない問題も残る。\n【試験のポイント】段取りの改善は「外段取り化→内段取りの短縮→小ロット化」、技能の承継は「標準化（手順書）→OJT→多能工化」が定石。2つの問題を問う設問は、問題ごとに策を書き分ける。\n【2次】j3.prod.flow|ボトルネック・段取りと納期\n【2次】j3.prod.skill|作業の標準化と技能の継承\n【1次】unei.1.2.1|JITシステム（平準化・かんばん方式）\n【1次】unei.1.3.1|作業管理（標準作業・標準時間・多能工化）"
     },
     {
      "no": 3,
@@ -174,7 +237,265 @@
       "生産統制/納期管理",
       "品質基準の明文化"
      ],
-     "score": 20
+     "w": [
+      6,
+      4,
+      5,
+      5
+     ],
+     "score": 20,
+     "aim": "新規顧客の要求（品質と短納期）に応えるために、生産管理面で整える仕組みを与件の弱点から助言する力をみる。",
+     "e": "・**題意**：新規顧客の開拓に向けて、生産管理面で整備すべきことを100字以内で助言する。営業のやり方ではなく、生産管理の仕組みを答える。\n・**組み立て**：新規顧客の要求は④の2つ（品質基準と短納期）。短納期＝⑤受注・生産・在庫の情報が別々の紙台帳で、リアルタイムに共有できない。→情報を一元管理し、生産の進み具合と在庫をリアルタイムでつかみ、短納期に応える生産統制をする。品質＝④新規顧客の品質基準への対応に不安がある。→品質基準と検査の手順を明文化し、新規顧客の信頼を得る。\n・**別の答え方**：「工場長の経験で立てている生産計画（①）を、全体の計画書にして工程間で共有する」を加えてもよい。短納期に応える土台になる。\n【ひっかけ注意】「営業担当を増やす」「展示会に出る」は営業面の策で、設問の「生産管理面」から外れる。「品質を高める」だけでは何を整えるかが伝わらない。基準と検査の手順のように、仕組みの名前で書く。\n【試験のポイント】新しい取引先の要求（品質・納期など）を与件から確かめ、要求ごとに生産管理の仕組みを1つずつ合わせる。情報の一元管理は、何の情報を（受注・生産・在庫）、何に使うか（進み具合の把握・生産統制）まで書く。\n【2次】j3.prod.plan|生産計画と生産統制\n【2次】j3.link.it|ITとデータの活用\n【1次】unei.1.2.10|生産統制（現品・余力・進捗管理）\n【1次】unei.1.5.5|品質管理（QC七つ道具・新QC七つ道具・TQM・ISO9000）"
+    }
+   ]
+  },
+  {
+   "id": "ex1-02",
+   "jirei": 1,
+   "title": "事例Ⅰ 短い演習2：地方の学習塾A社（3問・60点）",
+   "yoken": "A社は、地方都市とその周辺で、小中学生向けの学習塾を6教室運営している。従業員は、社長、本部の事務員3名、教室長6名、講師8名の正社員18名と、大学生のアルバイト講師約50名である。\n\n創業者である社長（62歳）は、自ら授業を受け持ちながら、1教室から少しずつ教室を増やしてきた。今も、各教室の時間割、季節講習の内容と料金、アルバイト講師の採用と各教室への配置は、すべて社長が決めている。教室長は授業を受け持つほか、生徒や保護者との面談と、アルバイト講師の勤務表づくりを担っている。\n\n正社員の給与は、年齢と勤続年数で決まる基本給と、全社の業績に応じた賞与からなり、賞与の月数は全員同じである。教室ごとの生徒数や退塾者の数は本部が毎月集計して社長に報告しているが、教室長には知らせていない。\n\n3年前、市内に大手の個別指導塾が開校し、A社全体の生徒数は2割減った。その中で、北教室だけは生徒数を伸ばした。北教室の教室長（34歳）は、地域の中学校ごとに定期テストの日程を調べてテスト前の補習を組み、補習のたびに社長の承認を得て実施した。アルバイト講師を集めて、教え方の勉強会も自ら開いていた。この教室長は、昨年、他の塾に移った。\n\n別の教室では、保護者から補習を頼まれた教室長が社長の承認を待つ間に、その生徒が他の塾に移ったことがある。\n\n社長は、来年度から各教室の運営を教室長に任せ、自らは新しい教室を開くことに力を注ぎたいと考えている。",
+   "questions": [
+    {
+     "no": 1,
+     "q": "昨年、北教室の教室長が他の塾に移った要因として考えられることを、A社の評価と報酬の仕組みの観点から、80字以内で述べよ。",
+     "limit": 80,
+     "count": 1,
+     "model": [
+      "基本給は年齢と勤続年数、賞与は全社の業績で一律に決まり、生徒数を伸ばした成果や補習・勉強会の取組みが評価にも報酬にも表れず、教室の数字も知らされなかったため。"
+     ],
+     "points": [
+      "年功的な基本給と一律の賞与",
+      "生徒数を伸ばした成果が報われない",
+      "補習・勉強会の取組みが評価されない",
+      "教室の数字が知らされない"
+     ],
+     "w": [
+      8,
+      5,
+      4,
+      3
+     ],
+     "score": 20,
+     "aim": "教室長が他の塾に移った要因を、評価と報酬の仕組みの観点に絞って、与件の事実から読み取る力をみる。",
+     "e": "・**題意**：昨年の教室長の転職の要因を、「評価と報酬の仕組み」に絞って答える。文末は「〜ため」で結ぶ。\n・**組み立て**：①給与の決まり方（第3段落：基本給は年齢と勤続年数、賞与は全社の業績に応じ、月数は全員同じ）→②北教室の成果と取組み（第4段落：全体が2割減る中で生徒数を伸ばし、テスト前の補習と講師の勉強会を自ら行った）→③それが評価にも報酬にも表れない。④教室ごとの数字は教室長に知らされない（第3段落）ので、自分の成果を確かめる手立てもない。\n**時点と観点で仕分ける**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 309\" role=\"img\" aria-label=\"教室長が移った要因に使う事実\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"31.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">時点</text><text x=\"175.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"324.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第1問</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">今の</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">仕組み</text><text x=\"68\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">基本給は年齢と勤続年数で決まる</text><text x=\"68\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">（第3段落）</text><text x=\"324.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">今の</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">仕組み</text><text x=\"68\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">賞与は全社の業績に応じ、</text><text x=\"68\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">月数は全員同じ（第3段落）</text><text x=\"324.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">今の</text><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">仕組み</text><text x=\"68\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">教室ごとの生徒数・退塾者の数を</text><text x=\"68\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">教室長に知らせない（第3段落）</text><text x=\"324.0\" y=\"120.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"158.1\" font-size=\"11\" style=\"fill:currentColor\">3年前〜</text><text x=\"68\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">大手の個別指導塾が開校し、</text><text x=\"68\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">全体の生徒数が2割減（第4段落）</text><text x=\"324.0\" y=\"158.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">背景</text><path d=\"M1 172.8L359 172.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"195.5\" font-size=\"11\" style=\"fill:currentColor\">3年前〜</text><text x=\"68\" y=\"187.9\" font-size=\"11\" style=\"fill:currentColor\">北教室だけ生徒数を伸ばす。テスト前の</text><text x=\"68\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">補習、講師の勉強会（第4段落）</text><text x=\"324.0\" y=\"195.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 210.2L359 210.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"232.9\" font-size=\"11\" style=\"fill:currentColor\">3年前〜</text><text x=\"68\" y=\"225.3\" font-size=\"11\" style=\"fill:currentColor\">補習のたびに社長の承認を得る</text><text x=\"68\" y=\"240.5\" font-size=\"11\" style=\"fill:currentColor\">（第4段落）</text><text x=\"324.0\" y=\"232.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">観点の外</text><path d=\"M1 247.6L359 247.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"262.7\" font-size=\"11\" style=\"fill:currentColor\">昨年</text><text x=\"68\" y=\"262.7\" font-size=\"11\" style=\"fill:currentColor\">北教室の教室長が他の塾に移る</text><text x=\"324.0\" y=\"262.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">問われる</text><path d=\"M1 269.8L359 269.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"292.5\" font-size=\"11\" style=\"fill:currentColor\">来年度</text><text x=\"68\" y=\"284.9\" font-size=\"11\" style=\"fill:currentColor\">各教室の運営を教室長に任せたい</text><text x=\"68\" y=\"300.1\" font-size=\"11\" style=\"fill:currentColor\">（第6段落）</text><text x=\"324.0\" y=\"292.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">時点が後</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M62 0L62 306.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M288 0L288 306.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"306.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の事実を時点の順に並べ、評価と報酬の観点で使う事実と、観点の外・時点が後の事実を分けた。「背景」の生徒数の減少は、賞与の決まり方と結べば使える（別の答え方）。\n・**別の答え方**：「全社の生徒数が減る中、賞与は全社の業績に応じて全員同じ月数のため、生徒数を伸ばした教室長も他の教室長と同じ扱いになった」と、外部の変化と賞与の決まり方を結んでもよい。賞与が実際に下がったかは与件にないので、「下がった」とは書かない。\n【ひっかけ注意】補習のたびに社長の承認が要ったこと（第4・5段落）は権限の問題で、設問の観点（評価と報酬）の外。大手の個別指導塾の開校も外部の環境で、人事の仕組みではない（承認の件は第2問で使う）。第6段落の来年度の考えは、昨年の転職より後の話なので要因にしない。\n【試験のポイント】「〜の観点から」と指定された設問は、その観点に入る事実だけを選ぶ。与件の事実を観点ごとに仕分けてから書く。\n【2次】j1.hr.reward|評価・報酬・能力開発と士気\n【1次】kigyo.2.8.3|評価・処遇（人事評価・昇進・賃金体系）\n【1次】kigyo.2.4.2|モチベーション（欲求段階論・期待理論・内発的動機付け・目標設定理論）"
+    },
+    {
+     "no": 2,
+     "q": "社長は来年度から、各教室の運営を教室長に任せたいと考えている。どのような権限を教室長に委譲し、本部はどのような役割を担うべきか。100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "時間割や補習の実施、季節講習の内容の権限を委譲し、保護者の要望に速く応えて退塾を防ぐ。本部は教室ごとの生徒数と退塾者の数を毎月教室長に知らせ、北教室の補習や勉強会のやり方を全教室に広める。"
+     ],
+     "points": [
+      "時間割・補習の実施を委譲",
+      "季節講習の内容を委譲",
+      "保護者の要望に速く応え退塾を防ぐ",
+      "本部が教室の数字を毎月共有",
+      "北教室のやり方を全教室に広める"
+     ],
+     "w": [
+      6,
+      3,
+      3,
+      5,
+      3
+     ],
+     "score": 20,
+     "aim": "教室の運営を任せる際に、委譲する権限と本部が担う役割の両方を、与件の事実に基づいて助言する力をみる。",
+     "e": "・**題意**：来年度から教室の運営を任せるときの、①教室長に委譲する権限と、②本部の役割の2つを答える。片方だけでは半分の点にとどまる。\n・**組み立て**：①は、今は社長が決めている判断（第2段落）と補習の承認（第4段落）のうち、教室の運営に要るものを選ぶ。保護者に頼まれた補習が承認待ちの間に、生徒が他の塾に移った（第5段落）ので、時間割と補習の実施は教室で決められるようにする。季節講習の内容も、北教室のように地域の中学校の日程に合わせやすい。②は、本部が集計して社長には報告しているが教室長には知らせていない生徒数と退塾者の数（第3段落）を、毎月教室長に返して判断の材料にする。北教室で成果を上げた補習と勉強会（第4段落）を、全教室のやり方として広める。\n**今は社長が決めている判断の行き先**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" role=\"img\" aria-label=\"任せる権限と本部の役割\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"66.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">判断・情報</text><text x=\"183.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今</text><text x=\"297.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">来年度から（解答例）</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">時間割</text><text x=\"138\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">社長が決める</text><text x=\"297.0\" y=\"38.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">教室長へ</text><path d=\"M1 45.4L359 45.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">補習の実施</text><text x=\"138\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">社長の承認が要る</text><text x=\"297.0\" y=\"60.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">教室長へ</text><path d=\"M1 67.6L359 67.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"82.7\" font-size=\"11\" style=\"fill:currentColor\">季節講習の内容</text><text x=\"138\" y=\"82.7\" font-size=\"11\" style=\"fill:currentColor\">社長が決める</text><text x=\"297.0\" y=\"82.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">教室長へ</text><path d=\"M1 89.8L359 89.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"104.9\" font-size=\"11\" style=\"fill:currentColor\">季節講習の料金</text><text x=\"138\" y=\"104.9\" font-size=\"11\" style=\"fill:currentColor\">社長が決める</text><text x=\"297.0\" y=\"104.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">本部に残す案も</text><path d=\"M1 112.0L359 112.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"127.1\" font-size=\"11\" style=\"fill:currentColor\">アルバイト講師の</text><text x=\"6\" y=\"142.3\" font-size=\"11\" style=\"fill:currentColor\">採用・配置</text><text x=\"138\" y=\"134.7\" font-size=\"11\" style=\"fill:currentColor\">社長が決める</text><text x=\"297.0\" y=\"134.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">本部に残す案も</text><path d=\"M1 149.4L359 149.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"164.5\" font-size=\"11\" style=\"fill:currentColor\">教室の生徒数・</text><text x=\"6\" y=\"179.7\" font-size=\"11\" style=\"fill:currentColor\">退塾者の数</text><text x=\"138\" y=\"164.5\" font-size=\"11\" style=\"fill:currentColor\">教室長に</text><text x=\"138\" y=\"179.7\" font-size=\"11\" style=\"fill:currentColor\">知らせない</text><text x=\"297.0\" y=\"172.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">本部が毎月教室長へ</text><path d=\"M1 186.8L359 186.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"201.9\" font-size=\"11\" style=\"fill:currentColor\">北教室の補習・勉強会</text><text x=\"138\" y=\"201.9\" font-size=\"11\" style=\"fill:currentColor\">北教室だけ</text><text x=\"297.0\" y=\"201.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">本部が全教室へ</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M132 0L132 208.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M234 0L234 208.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"208.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】今は社長が決めている判断を、教室長に任せるものと本部に残すものに分け、本部が担う役割を加えた。\n・**別の答え方**：本部の役割として「任せる範囲と報告のルールを決め、毎月の数字をもとに教室長と話し合う」「教室長に研修を行い、教室を運営する力を育てる」。効果として「社長は新しい教室を開くことに力を注げる」（第6段落）を添えてもよい。\n【ひっかけ注意】「権限を委譲する」とだけ書くと、何を任せるかが伝わらない。与件にある判断の名前（時間割・補習・季節講習の内容）で書く。季節講習の料金や、アルバイト講師の採用と各教室への配置は、複数の教室にかかわる判断なので、本部に残す考え方もある。任せると書くなら理由を添える。\n【試験のポイント】権限の委譲は、任せる中身・任せるための支え（情報・ルール・育成）・効果の3つで組み立てる。委譲しても、社長の監督の責任は残る。\n【2次】j1.org.structure|組織構造と権限\n【1次】kigyo.2.1.4|権限と責任"
+    },
+    {
+     "no": 3,
+     "q": "A社は、教室長の評価と報酬の仕組みを見直すことにした。生徒数以外にどのような項目で評価し、それをどのように報酬に反映させるべきか。100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "保護者の要望に応える補習など教室運営の取組みと、アルバイト講師の育成を評価に加える。年度の初めに面談で目標を決めて結果と理由を伝え、全員同じだった賞与に評価を反映させ、教室長の意欲と定着を高める。"
+     ],
+     "points": [
+      "補習など教室運営の取組みを評価",
+      "アルバイト講師の育成を評価",
+      "面談で目標を決め結果を伝える",
+      "一律だった賞与に反映",
+      "意欲と定着を高める"
+     ],
+     "w": [
+      5,
+      5,
+      4,
+      4,
+      2
+     ],
+     "score": 20,
+     "aim": "教室長の評価と報酬の見直しで、生徒数以外の評価項目と、報酬への反映のさせ方の両方を助言する力をみる。",
+     "e": "・**題意**：教室長の評価と報酬の見直しで、①生徒数以外の評価項目と、②報酬への反映のさせ方の2つを答える。\n・**組み立て**：①は、北教室の教室長が行っていたのに報われなかった取組み（第4段落）を評価の項目にする。保護者の要望に応える補習など教室の運営の取組みと、アルバイト講師の育成（勉強会）。②は、全員同じ月数だった賞与（第3段落）に評価を反映させる。何が評価されるかが見えるよう、年度の初めに面談で目標を決め、結果と理由を伝える。効果は、取組みが報われる見通しによる意欲の向上と、教室長の定着（第1問の裏返し）。\n・**別の答え方**：評価の項目に「退塾者の数（続けて通う生徒の割合）」を入れる。ただし生徒数と同じく結果の数字なので、取組みの項目と組み合わせる。反映のさせ方は「教室ごとの評価に応じた手当」でもよい。\n【ひっかけ注意】「生徒数の増加」「売上」は設問が除いている。講師やアルバイト講師の評価を書くのも、設問の対象（教室長）から外れる。\n【試験のポイント】成果の数字だけで評価すると、短い期間の数字に偏る、協力が減るといった短所がある。取組み（行動）と人の育成を評価に入れると、委譲した後の教室の運営（第2問）とも筋がそろう。\n【2次】j1.hr.reward|評価・報酬・能力開発と士気\n【1次】kigyo.2.8.3|評価・処遇（人事評価・昇進・賃金体系）\n【1次】kigyo.2.8.4|人材育成（能力開発・キャリア開発・メンタリング）"
+    }
+   ]
+  },
+  {
+   "id": "ex2-02",
+   "jirei": 2,
+   "title": "事例Ⅱ 短い演習2：住宅地の写真館B社（3問・60点）",
+   "yoken": "B社は、人口約10万人のX市の住宅地にある写真館で、創業から50年になる。従業員は、2代目の社長とその妻、撮影の担当2名、受付と衣装の担当のパート2名である。スタジオで七五三や入学、成人式などの記念写真を撮り、台紙に貼ったプリントで納めている。\n\n社長は、光の当て方を工夫した撮影に定評がある。撮影の担当は、子どもに声をかけて緊張をほぐし、自然な表情を引き出すことを心がけている。\n\n撮影した家族の氏名、住所、子どもの生年月日、撮影の内容は、紙の台帳に20年分残っている。台帳は、毎年の年賀状の宛名書きに使う程度である。\n\n5年前、郊外の大型商業施設に全国チェーンの写真スタジオが出店した。衣装は数百着あり、撮影データをすべて渡す料金のプランで若い家族を集めている。B社の衣装は約50着で、撮影データは渡していない。B社の七五三の撮影件数は、この5年で3割減った。\n\nB社で七五三を撮った家族のうち、その後の小学校の入学の撮影にも来る家族は2割ほどである。一方、子どもの誕生日に毎年家族写真を撮りに来る家族が約30組あり、B社で七五三を撮った人が親になり、自分の子どもの撮影に来ることもある。\n\n七五三の撮影には、祖父母が同行することが多い。撮影の後、「孫の写真を手元に置きたい」と追加のプリントを頼む祖父母もいる。最近は、還暦や古希の祝いに家族で写真を撮りたいという問い合わせが増えている。",
+   "questions": [
+    {
+     "no": 1,
+     "q": "全国チェーンの写真スタジオと比べたB社の強みを、60字以内で述べよ。",
+     "limit": 60,
+     "count": 1,
+     "model": [
+      "光の当て方を工夫した社長の撮影技術、子どもの緊張をほぐし自然な表情を引き出す接客、20年分の顧客台帳と毎年通う固定客。"
+     ],
+     "points": [
+      "社長の撮影技術（光の当て方）",
+      "自然な表情を引き出す接客",
+      "20年分の顧客台帳",
+      "毎年通う固定客"
+     ],
+     "w": [
+      6,
+      6,
+      4,
+      4
+     ],
+     "score": 20,
+     "aim": "全国チェーンの写真スタジオと比べたB社の強みを、与件から選び出す力をみる。",
+     "e": "・**題意**：全国チェーンの写真スタジオと比べた強み。チェーン店にない点、上回る点だけを選ぶ。\n・**組み立て**：①社長の、光の当て方を工夫した撮影（第2段落）。②子どもの緊張をほぐし、自然な表情を引き出す接客（第2段落）。③20年分の顧客台帳（第3段落）と、誕生日に毎年来る家族約30組や、親になって再び来る客（第5段落）。チェーン店の出店は5年前なので、20年分の地元の家族の記録は持ちえない。①②は撮影の質、③は顧客との関係の資源。\n**どちらの強みかで分ける**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 293\" role=\"img\" aria-label=\"どちらの強みかで分ける\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"125.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"305.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">どちらの強みか</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">光の当て方を工夫した社長の撮影（第2段落）</text><text x=\"305.0\" y=\"38.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">B社</text><path d=\"M1 45.4L359 45.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"60.5\" font-size=\"11\" style=\"fill:currentColor\">子どもの緊張をほぐし、</text><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">自然な表情を引き出す接客（第2段落）</text><text x=\"305.0\" y=\"68.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">B社</text><path d=\"M1 82.8L359 82.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"97.9\" font-size=\"11\" style=\"fill:currentColor\">20年分の顧客台帳（第3段落）。</text><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">チェーン店の出店は5年前</text><text x=\"305.0\" y=\"105.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">B社</text><path d=\"M1 120.2L359 120.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"135.3\" font-size=\"11\" style=\"fill:currentColor\">誕生日に毎年来る約30組、</text><text x=\"6\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">親になって再び来る客（第5段落）</text><text x=\"305.0\" y=\"142.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">B社</text><path d=\"M1 157.6L359 157.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"172.7\" font-size=\"11\" style=\"fill:currentColor\">チェーン店の衣装は数百着、</text><text x=\"6\" y=\"187.9\" font-size=\"11\" style=\"fill:currentColor\">B社は約50着（第4段落）</text><text x=\"305.0\" y=\"180.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">チェーン店</text><path d=\"M1 195.0L359 195.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"210.1\" font-size=\"11\" style=\"fill:currentColor\">撮影データをすべて渡すプラン</text><text x=\"6\" y=\"225.3\" font-size=\"11\" style=\"fill:currentColor\">（B社は渡していない）</text><text x=\"305.0\" y=\"217.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">チェーン店</text><path d=\"M1 232.4L359 232.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"247.5\" font-size=\"11\" style=\"fill:currentColor\">七五三の撮影件数が5年で3割減（第4段落）</text><text x=\"305.0\" y=\"247.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">B社の弱み</text><path d=\"M1 254.6L359 254.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"277.3\" font-size=\"11\" style=\"fill:currentColor\">台帳は年賀状の宛名書きに使う程度（第3段落）</text><text x=\"305.0\" y=\"269.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">まだ</text><text x=\"305.0\" y=\"284.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">生かせていない</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M250 0L250 291.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"291.0\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の事実を、B社とチェーン店のどちらの強みかで分けた。台帳は資源としては強みだが、案内などにはまだ生かしていない（第2問）。\n・**別の答え方**：③を「七五三を撮った人が親になって再び来るほどの、長年の顧客との信頼関係」と書いてもよい。\n【ひっかけ注意】衣装の多さと、撮影データをすべて渡すプランはチェーン店の強み（B社の衣装は約50着で、データは渡していない）。台帳は年賀状の宛名書きに使う程度（第3段落）なので、「台帳を生かした案内」はまだ強みではない（第2問の施策になる）。七五三の件数の3割減は弱み。\n【試験のポイント】強みは「誰と比べて」を確かめる。強みは、後の設問の施策（何を・どのように）の根拠になる。\n【2次】j2.base.anal|現状分析の設問（SWOT・3C）"
+    },
+    {
+     "no": 2,
+     "q": "B社は、七五三の撮影を終えた家族に、その後も繰り返し来店してもらいたいと考えている。どのような施策をとるべきか。100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "台帳をデータにし、子どもの生年月日をもとに、誕生日や入学の前に前回の写真を添えた案内を家族ごとに送る。毎年同じ時期に撮って成長を残す撮影を勧め、来店の頻度を高め、親子2代で通う長い関係につなげる。"
+     ],
+     "points": [
+      "台帳の生年月日を生かす",
+      "誕生日・入学の前に個別に案内",
+      "毎年撮って成長を残す撮影を提案",
+      "来店の頻度を高める",
+      "親子2代の長い関係"
+     ],
+     "w": [
+      5,
+      5,
+      4,
+      3,
+      3
+     ],
+     "score": 20,
+     "aim": "七五三の撮影を終えた家族に繰り返し来店してもらう施策を、顧客の情報を使って助言する力をみる。",
+     "e": "・**題意**：七五三の撮影を終えた家族（既存の客）に、繰り返し来てもらう施策。新しい客を集める施策は問われていない。\n・**組み立て**：①使える資源：台帳に子どもの生年月日がある（第3段落）が、年賀状の宛名書きに使う程度である。②問題：七五三の後、入学の撮影にも来る家族は2割ほど（第5段落）。③手本：誕生日に毎年家族写真を撮りに来る家族が約30組いる（第5段落）。→台帳をもとに、誕生日や入学の前に家族ごとに案内を送り、前回の写真を添えて、毎年撮って成長を残す撮影を勧める。効果は来店の頻度と、親子2代につながる長い関係。\n・**別の答え方**：「撮影のたびに、次の節目の撮影の予約を受け付ける」「年賀状に、次の撮影の時期の案内を添える」。\n・**個人情報の扱い**：台帳の氏名・住所・子どもの生年月日は個人情報。案内に使うことが、特定した利用目的に入っていなければ、原則として本人の同意が要る（個人情報保護法）。\n【ひっかけ注意】チェーン店に合わせて衣装を増やす・データを渡すのは、「繰り返し来てもらう」とは筋が別。SNSでの発信は、新しい客を集める施策になりやすい。設問の相手（七五三を終えた家族）を確かめる。\n【試験のポイント】既存の客との関係は、顧客の情報（台帳・記録）を使った一人ひとりへの働きかけと、その効果（来店の頻度・長い関係）で書く。\n【2次】j2.rel.crm|顧客との関係づくり\n【1次】kigyo.3.4.1|リレーションシップ・マーケティング（CRM）"
+    },
+    {
+     "no": 3,
+     "q": "B社が、七五三以外の撮影の需要を新たに取り込むには、誰に、何を、どのように提案すべきか。100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "七五三に同行する祖父母の世代に、還暦や古希などの祝いに家族で撮る記念写真を提案する。七五三の撮影の場で案内を渡し、緊張をほぐす接客と撮影技術を生かして、チェーン店と競わない需要を取り込む。"
+     ],
+     "points": [
+      "誰に：七五三に同行する祖父母の世代",
+      "何を：長寿の祝いの家族写真",
+      "どのように：七五三の撮影の場で案内",
+      "接客と撮影技術を生かす",
+      "チェーン店と競わない需要"
+     ],
+     "w": [
+      5,
+      5,
+      5,
+      2,
+      3
+     ],
+     "score": 20,
+     "aim": "七五三以外の撮影の需要を新たに取り込む施策を、誰に・何を・どのようにの要素で助言する力をみる。",
+     "e": "・**題意**：七五三以外の撮影で、新しい需要を取り込む。誰に・何を・どのように、の3つは必ず入れ、字数が残れば強みと効果を足す。\n・**組み立て**：誰に＝七五三に同行する祖父母の世代（第6段落）。何を＝還暦や古希などの祝いに家族で撮る記念写真（第6段落：問い合わせが増えている）。どのように＝七五三の撮影の場で案内を渡す（祖父母と会える接点）。強み＝緊張をほぐす接客と撮影技術（第2段落）は、大人の記念写真にも生かせる。効果＝若い家族をチェーン店と奪い合わない需要で、減った撮影件数を補う（第4段落）。\n**誰に・何を・どのようにの根拠**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 227\" role=\"img\" aria-label=\"誰に・何を・どのようにの根拠\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"35.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">要素</text><text x=\"140.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">解答例</text><text x=\"285.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の根拠</text><text x=\"6\" y=\"45.9\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">誰に</text><text x=\"76\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">七五三に同行する</text><text x=\"76\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">祖父母の世代</text><text x=\"216\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">第6段落：七五三には</text><text x=\"216\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">祖父母の同行が多い</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"83.3\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">何を</text><text x=\"76\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">還暦や古希の祝いに</text><text x=\"76\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">家族で撮る記念写真</text><text x=\"216\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">第6段落：</text><text x=\"216\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">問い合わせが増えている</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"120.7\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">どのように</text><text x=\"76\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">七五三の撮影の</text><text x=\"76\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">場で案内を渡す</text><text x=\"216\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">祖父母と会える接点</text><text x=\"216\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">（第6段落）</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"158.1\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">強み</text><text x=\"76\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">緊張をほぐす</text><text x=\"76\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">接客と撮影技術</text><text x=\"216\" y=\"158.1\" font-size=\"11\" style=\"fill:currentColor\">第2段落（第1問の強み）</text><path d=\"M1 172.8L359 172.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"203.1\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">効果</text><text x=\"76\" y=\"195.5\" font-size=\"11\" style=\"fill:currentColor\">チェーン店と</text><text x=\"76\" y=\"210.7\" font-size=\"11\" style=\"fill:currentColor\">競わない需要</text><text x=\"216\" y=\"187.9\" font-size=\"11\" style=\"fill:currentColor\">第4段落：チェーン店が</text><text x=\"216\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">若い家族を集め、</text><text x=\"216\" y=\"218.3\" font-size=\"11\" style=\"fill:currentColor\">七五三は3割減</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M70 0L70 224.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M210 0L210 224.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"224.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】設問が指定した3つの要素（誰に・何を・どのように）と、字数に合わせて足す強みと効果を、与件の根拠と並べた。\n・**別の答え方**：どのように＝「追加のプリントを頼む祖父母に、受け渡しの際に案内する」「年賀状に長寿の祝いの撮影の案内を添え、親の世代から祖父母に勧めてもらう」。\n【ひっかけ注意】七五三の撮影そのものを増やす策（衣装を増やす、データを渡す）は「七五三以外」に当たらない。入学や誕生日の撮影は、既存の家族との関係（第2問）。孫の写真の追加のプリントは撮影の需要ではないので、「何を」の中心にしない。\n【試験のポイント】設問が要素（誰に・何を・どのように）を指定したら、その順に書くと、要素の数が採点者に伝わる。指定がない効果は、字数に合わせて足す。\n【2次】j2.ans.form|解答の要素と効果の書き方\n【2次】j2.mix.target|ターゲット（誰に）\n【1次】kigyo.3.2.2|マーケティング・マネジメント（STPと4P）"
+    }
+   ]
+  },
+  {
+   "id": "ex3-02",
+   "jirei": 3,
+   "title": "事例Ⅲ 短い演習2：タオルメーカーC社（3問・60点）",
+   "yoken": "C社は、従業員40名のタオルメーカーである。工程は、糸の準備、製織、洗い、縫製、検品・包装の順で、洗いは近くの協力会社に出している。製織には、ジャカード織機を10台使っている。\n\n売上の7割は、量販店向けの無地のタオルである。翌月の数量が前月の20日ごろに示され、1回の数量は数千枚になる。残りの3割は、企業や学校が記念品や販促品として注文する名入れタオルで、社名やロゴを織り込む。1件の数量は30〜300枚で、注文の件数は5年前の2倍に増えた。顧客が希望する納期は、注文から3週間以内が多い。\n\n生産計画は、工場長が毎月末に、量販店向けの数量をもとに翌月の製織の計画を作っている。名入れタオルの注文は、月の途中に営業担当から紙の注文票で届き、工場長が計画の空いている日に割り込ませる。縫製と検品・包装は、洗いから戻った生地を、戻った順に作業している。\n\n名入れタオルを織る前には、図柄のデータを作って織機に読み込ませ、糸を掛け替える段取りが要る。段取りは1回平均90分で、担当者によって60分から120分までばらつく。データの作成と糸の準備も、織機を止めてから行っている。工場長は段取りの回数を減らすため、名入れタオルの注文を2週間分ためてから、まとめて織っている。\n\n昨年度は、名入れタオルの約2割が、顧客が希望する納期に間に合わなかった。進み具合は工場長が工場を回って確かめており、営業担当は顧客から問い合わせを受けるたびに、工場長に電話で尋ねている。また、量販店向けの生地がまとめて戻る週は縫製工程で残業が続き、戻らない週は手が空く。\n\n社長は、織機を増やさずに名入れタオルの納期を短くし、受注をさらに増やしたいと考えている。",
+   "questions": [
+    {
+     "no": 1,
+     "q": "名入れタオルの納期の遅れについて、製織工程以外に見られる生産管理上の問題点を、80字以内で述べよ。",
+     "limit": 80,
+     "count": 1,
+     "model": [
+      "縫製と検品・包装が納期を見ずに戻った順で進み、量販店向けの生地が重なる週は名入れが待たされる点。進み具合の把握が工場長の巡回頼みで、営業と共有されない点。"
+     ],
+     "points": [
+      "縫製・検品が戻った順で納期順でない",
+      "量販店向けの生地が重なり名入れが待つ",
+      "進捗の把握が工場長の巡回頼み",
+      "営業と進捗が共有されない"
+     ],
+     "w": [
+      8,
+      4,
+      5,
+      3
+     ],
+     "score": 20,
+     "aim": "名入れタオルの納期の遅れについて、製織工程以外に見られる生産管理上の問題点を読み取る力をみる。",
+     "e": "・**題意**：名入れタオルの納期の遅れのうち、製織工程の外にある生産管理上の問題点。製織の計画（月1回・割り込み）、段取り、注文をためてまとめて織ることは、製織工程の中の要因なので除く。\n・**組み立て**：①工場長が作る計画は製織の計画で、縫製と検品・包装は、生地が戻った順に作業している（第3段落）。納期を見た順番になっていない。②量販店向けの生地がまとめて戻る週は、縫製で残業が続く（第5段落）。①と合わせると、名入れの生地はその後ろで待つことになる（与件からの推論）。③進み具合は工場長の巡回だけで確かめ、営業担当は問い合わせのたびに電話で尋ねている（第5段落）。遅れに早く気づけず、情報が共有されていない。\n**工程ごとに仕分ける**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 324\" role=\"img\" aria-label=\"工程ごとに仕分ける\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"33.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">工程</text><text x=\"178.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"325.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第1問</text><text x=\"6\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">受注</text><text x=\"72\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">名入れの注文は月の途中に</text><text x=\"72\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">紙の注文票で届く（第3段落）</text><text x=\"325.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--warn)\">候補</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"83.3\" font-size=\"11\" style=\"fill:currentColor\">製織</text><text x=\"72\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">月1回の計画の、</text><text x=\"72\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">空いている日に割り込ませる（第3段落）</text><text x=\"325.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">除く</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">製織</text><text x=\"72\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">段取り平均90分（60〜120分）。</text><text x=\"72\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">データ作成と糸の準備も織機を止めて行う</text><text x=\"72\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">（第4段落）</text><text x=\"325.0\" y=\"128.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">除く</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"173.3\" font-size=\"11\" style=\"fill:currentColor\">製織</text><text x=\"72\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">注文を2週間分ためて、</text><text x=\"72\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">まとめて織る（第4段落）</text><text x=\"325.0\" y=\"173.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">除く</text><path d=\"M1 188.0L359 188.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">洗い</text><text x=\"72\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">協力会社に出す（遅れの記述はない）</text><text x=\"325.0\" y=\"203.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">使わない</text><path d=\"M1 210.2L359 210.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"225.3\" font-size=\"11\" style=\"fill:currentColor\">縫製・</text><text x=\"6\" y=\"240.5\" font-size=\"11\" style=\"fill:currentColor\">検品</text><text x=\"72\" y=\"232.9\" font-size=\"11\" style=\"fill:currentColor\">洗いから戻った順に作業する（第3段落）</text><text x=\"325.0\" y=\"232.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 247.6L359 247.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"270.3\" font-size=\"11\" style=\"fill:currentColor\">縫製</text><text x=\"72\" y=\"262.7\" font-size=\"11\" style=\"fill:currentColor\">量販店向けの生地がまとめて</text><text x=\"72\" y=\"277.9\" font-size=\"11\" style=\"fill:currentColor\">戻る週は残業が続く（第5段落）</text><text x=\"325.0\" y=\"270.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 285.0L359 285.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"307.7\" font-size=\"11\" style=\"fill:currentColor\">全体</text><text x=\"72\" y=\"300.1\" font-size=\"11\" style=\"fill:currentColor\">進み具合は工場長の巡回で確かめ、</text><text x=\"72\" y=\"315.3\" font-size=\"11\" style=\"fill:currentColor\">営業は電話で尋ねる（第5段落）</text><text x=\"325.0\" y=\"307.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M66 0L66 321.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M290 0L290 321.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"321.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の事実を工程ごとに並べ、「製織工程以外」の条件で使う事実と除く事実を分けた。\n・**別の答え方**：「名入れの注文が紙の注文票で届き、受注の情報がすぐに工場で共有されない点」（第3段落）。\n【ひっかけ注意】「段取りに90分かかる」「2週間分ためて織る」「月1回の製織の計画に割り込ませる」は製織工程の中の要因で、条件に合わない（第2問・第3問で使う）。洗いの協力会社に遅れがあるとは書かれていないので、要因にしない。\n【試験のポイント】「〜以外」の条件は、与件の事実を工程ごとに仕分け、条件から外れるものを先に消すと間違えにくい。\n【2次】j3.prod.plan|生産計画と生産統制\n【1次】unei.1.2.10|生産統制（現品・余力・進捗管理）"
+    },
+    {
+     "no": 2,
+     "q": "社長は、織機を増やさずに名入れタオルの納期を短くしたいと考えている。生産計画と生産統制の面から、どのような対応策をとるべきか。100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "製織の計画を週ごとに見直して名入れの注文をためずに組み込み、縫製と検品・包装も含めた全工程の計画を納期順に作る。進み具合を工程ごとに毎日記録して営業とも共有し、遅れを早くつかんで順番を入れ替える。"
+     ],
+     "points": [
+      "製織の計画を週ごとに見直す",
+      "名入れをためずに毎週組み込む",
+      "縫製・検品まで納期順に計画",
+      "進捗を毎日記録し営業と共有",
+      "遅れを早くつかみ順番を入れ替える"
+     ],
+     "w": [
+      4,
+      3,
+      4,
+      5,
+      4
+     ],
+     "score": 20,
+     "aim": "織機を増やさずに納期を短くする対応策を、生産計画と生産統制の両面から助言する力をみる。",
+     "e": "・**題意**：織機を増やさずに（設備を増やす案は除く）、生産計画と生産統制の両面から、名入れの納期を短くする対応策。計画だけ、統制だけでは半分の点にとどまる。\n・**組み立て**：計画＝①期間：月1回の製織の計画（第3段落）を週ごとに見直し、名入れの注文を2週間ためずに毎週組み込む（第4段落）。②範囲：縫製と検品・包装も計画に入れ、納期の順に並べる（第3段落：戻った順）。統制＝③進み具合を工程ごとに記録し、営業担当も見られるようにする（第5段落：巡回と電話）。④遅れが見えたら、順番を入れ替える。\n**今と対応策（計画と統制）**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"今と対応策（計画と統制）\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"39.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"146.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今（与件）</text><text x=\"287.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">対応策（解答例）</text><text x=\"6\" y=\"45.9\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">計画：期間</text><text x=\"84\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">製織の計画を</text><text x=\"84\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">毎月末に1回つくる</text><text x=\"220\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">週ごとに見直す</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"90.9\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">計画：名入れ</text><text x=\"84\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">2週間分ためて、</text><text x=\"84\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">計画の空いている</text><text x=\"84\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">日に割り込ませる</text><text x=\"220\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">ためずに毎週組み込む</text><path d=\"M1 113.2L359 113.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"135.9\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">計画：範囲</text><text x=\"84\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">縫製と検品・包装は、</text><text x=\"84\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">戻った順に作業する</text><text x=\"220\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">全工程の計画を</text><text x=\"220\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">納期順に作る</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"188.5\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--warn)\">統制</text><text x=\"84\" y=\"173.3\" font-size=\"11\" style=\"fill:currentColor\">進み具合は工場長の</text><text x=\"84\" y=\"188.5\" font-size=\"11\" style=\"fill:currentColor\">巡回で確かめ、</text><text x=\"84\" y=\"203.7\" font-size=\"11\" style=\"fill:currentColor\">営業は電話で尋ねる</text><text x=\"220\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">工程ごとに毎日記録して</text><text x=\"220\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">営業と共有し、</text><text x=\"220\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">遅れをつかんで</text><text x=\"220\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">順番を入れ替える</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M78 0L78 217.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M214 0L214 217.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"217.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】今のやり方（与件）と対応策（解答例）を、計画と統制に分けて並べた。計画だけ、統制だけでは半分の答えになる。\n・**別の答え方**：「量販店向けの製織を週ごとに分けて生地の戻りをならし、縫製の負荷を平準化する」（第5段落：残業と手空き）。「受注の情報をデータで共有し、受注の時に計画の空きを見て納期を答える」。\n【ひっかけ注意】ためずに織ると、段取りの回数が増える。段取りを短くする策（第3問）と合わせて成り立つので、第2問の答えに「まとめて織る」を残さない。織機を増やす案は設問の条件に反する。外注で織る案は与件に根拠がない。\n【試験のポイント】生産計画の問題は、期間・範囲・作り方・伝え方・統制の5つで与件を見る。対応策は、計画（作る）と統制（実績と比べて直す）を対にする。\n【2次】j3.prod.plan|生産計画と生産統制\n【2次】j3.prod.flow|ボトルネック・段取りと納期\n【1次】unei.1.2.9|スケジューリング（日程計画・PERT・負荷計画）\n【1次】unei.1.2.10|生産統制（現品・余力・進捗管理）"
+    },
+    {
+     "no": 3,
+     "q": "名入れタオルの1件あたりの数量は、今後さらに小さくなると見込まれている。製織工程の段取りについて、どのような改善を行うべきか。80字以内で助言せよ。",
+     "limit": 80,
+     "count": 1,
+     "model": [
+      "図柄のデータ作成と次の糸の準備を、前の注文を織る間に済ませる外段取りにし、掛け替えの手順を標準化して段取りを短くする。小さな注文もためずに織れるようにする。"
+     ],
+     "points": [
+      "データ作成・糸の準備を外段取りに",
+      "掛け替えの手順を標準化",
+      "段取り時間の短縮",
+      "小さな注文もためずに織る"
+     ],
+     "w": [
+      8,
+      5,
+      3,
+      4
+     ],
+     "score": 20,
+     "aim": "1件の数量が小さくなる今後を見越して、製織工程の段取りの改善を助言する力をみる。",
+     "e": "・**題意**：今後、1件の数量がさらに小さくなる（段取りの回数が増える）ことを見越した、製織工程の段取りの改善。\n・**組み立て**：①データの作成と糸の準備は、織機を止めてから行っている（第4段落）→前の注文を織っている間に済ませる（内段取りを外段取りに移す）。②段取りの時間が担当者によって60〜120分とばらつく（第4段落）→手順をそろえて標準化する。③効果：段取りが短くなれば、小さな注文もためずに織れて、待ちの時間が減る。\n・**別の答え方**：「図柄のデータを受注の時点で作っておく」「速い担当者のやり方を手順書にして教える」。\n【ひっかけ注意】「注文をためて段取りの回数を減らす」は今のやり方で、数量が小さくなるほど待ちが長くなる（設問の「今後」と逆の向き）。「織機を増やす」は社長の考え（第6段落）に反する。\n【試験のポイント】段取りの改善は、①内段取りを外段取りに移す、②残る内段取りを短くする（手順の標準化・道具）、③短くなった分で小ロットに分けて作る、の順に考える。\n【2次】j3.prod.flow|ボトルネック・段取りと納期\n【1次】unei.1.2.1|JITシステム（平準化・かんばん方式）\n【1次】unei.1.3.1|作業管理（標準作業・標準時間・多能工化）"
     }
    ]
   }
