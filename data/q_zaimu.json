@@ -531,7 +531,7 @@
 "× 原則として純資産に直接計上する（全部純資産直入法）",
 "× 取得原価（金利の調整の差額は償却原価法）で評価する",
 "× 取得原価で評価する（時価が著しく下落したときは減損処理）",
-"○"
+"○ 時価の変動で利益を得る目的で持つので、時価が成果を表し、時価との評価差額をそのまま当期の損益とする"
 ],
 "x": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 136\" role=\"img\" aria-label=\"有価証券の区分と評価\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"50.0\" y=\"14.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">保有目的</text><text x=\"143.0\" y=\"14.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">評価</text><text x=\"225.0\" y=\"14.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">評価差額</text><text x=\"312.0\" y=\"14.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">表示</text><text x=\"6\" y=\"37.1\" font-size=\"10\" style=\"fill:currentColor\">売買目的</text><text x=\"106\" y=\"37.1\" font-size=\"10\" style=\"fill:currentColor\">時価</text><text x=\"192\" y=\"37.1\" font-size=\"10\" style=\"fill:currentColor\">当期の損益</text><text x=\"270\" y=\"37.1\" font-size=\"10\" style=\"fill:currentColor\">流動資産</text><path d=\"M1 44L359 44\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"58.0\" font-size=\"10\" style=\"fill:currentColor\">満期保有目的の</text><text x=\"6\" y=\"71.8\" font-size=\"10\" style=\"fill:currentColor\">債券</text><text x=\"106\" y=\"58.0\" font-size=\"10\" style=\"fill:currentColor\">取得原価</text><text x=\"106\" y=\"71.8\" font-size=\"10\" style=\"fill:currentColor\">（償却原価法）</text><text x=\"192\" y=\"64.9\" font-size=\"10\" style=\"fill:currentColor\">―</text><text x=\"270\" y=\"64.9\" font-size=\"10\" style=\"fill:currentColor\">1年内満期は流動</text><path d=\"M1 78.6L359 78.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"92.6\" font-size=\"10\" style=\"fill:currentColor\">子会社・</text><text x=\"6\" y=\"106.4\" font-size=\"10\" style=\"fill:currentColor\">関連会社株式</text><text x=\"106\" y=\"99.5\" font-size=\"10\" style=\"fill:currentColor\">取得原価</text><text x=\"192\" y=\"99.5\" font-size=\"10\" style=\"fill:currentColor\">―</text><text x=\"270\" y=\"99.5\" font-size=\"10\" style=\"fill:currentColor\">投資その他の資産</text><rect x=\"1\" y=\"113.2\" width=\"358\" height=\"21\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><path d=\"M1 113.2L359 113.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"127.3\" font-size=\"10\" style=\"fill:currentColor\">その他有価証券</text><text x=\"106\" y=\"127.3\" font-size=\"10\" style=\"fill:currentColor\">時価</text><text x=\"192\" y=\"127.3\" font-size=\"10\" style=\"fill:currentColor\">純資産に計上</text><text x=\"270\" y=\"127.3\" font-size=\"10\" style=\"fill:currentColor\">投資その他の資産</text><path d=\"M1 23L359 23\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M100 0L100 133.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M186 0L186 133.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M264 0L264 133.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"133.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】時価で評価するのは売買目的とその他有価証券。評価差額を当期の損益とするのは売買目的で、その他有価証券の評価差額は原則として純資産に計上する"
 },
@@ -720,7 +720,7 @@
 "財務や営業の方針の決定に重要な影響を与えることができる関連会社は、連結財務諸表で資産・負債を全部合算する。"
 ],
 "ce": [
-"○",
+"○ 純資産（時価）より安く取得できた差額で、20年以内に償却するのれんとは逆に、発生した期の特別利益とする",
 "× 自己創設のれんは資産に計上しない",
 "× 20年以内",
 "× 関連会社には持分法を適用する。全部合算（連結）するのは子会社"
@@ -1308,7 +1308,7 @@
 ],
 "ce": [
 "× 制約となる資源1単位当たりの限界利益で比べる",
-"○",
+"○ 事業部長が増減できない費用を含めずに測るので、事業部長の業績の評価に使う（例：限界利益400－100＝300）",
 "× 廃止しても共通固定費は減らないので、貢献利益で判断する",
 "× 本人が管理できない費用まで含めると、努力を正しく評価できない。事業部長の評価は管理可能利益で行う"
 ],
@@ -1661,7 +1661,7 @@
 ],
 "ce": [
 "× 株主の負うリスクが高まるので、株主資本コストは上がる",
-"○",
+"○ 負債を増やすと節税効果で企業価値が上がるが、倒産のコストも増えるので、両者のつり合う点が最適な資本構成になる",
 "× 株主資本コストの上昇で打ち消され、WACCも企業価値も変わらない",
 "× 順番が逆。内部資金→負債→株式の発行の順"
 ],
@@ -2155,7 +2155,7 @@
 "ドル建てで輸入代金を支払う企業は、円高になると損失が生じる。"
 ],
 "ce": [
-"○",
+"○ 受け取るドルの額は決まっているので、円高で1ドルが少ない円にしか換わらなくなると、円での受取額が減る",
 "× ヘッジや保険は、リスクを他に移す「移転」にあたる",
 "× 株主は出資額を限度とする有限責任",
 "× 輸入企業は円安で支払額が増えて損失。円高では支払額が減る"
