@@ -783,6 +783,49 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 .n2-dr-h b{font-size:15px;color:var(--ink)}
 .n2-steps{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:8px;font-size:13.5px}
 .n2-steps li span{display:block;font-size:12.5px;color:var(--ink-2)}
+/* ---------- ○×カード・5分だけ・読み上げ ---------- */
+.g5btn{appearance:none;width:100%;border:none;border-radius:16px;background:var(--mark);color:var(--on-mark);font:inherit;padding:14px 18px;min-height:80px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;cursor:pointer;text-align:left}
+.g5btn .g5-t{font-size:26px;font-weight:900;line-height:1.15;letter-spacing:.04em}
+.g5btn .g5-d{font-size:12.5px;font-weight:500;line-height:1.5;opacity:.88}
+.g5btn:focus-visible,.oxb:focus-visible{outline:3px solid var(--guide);outline-offset:2px}
+.oxsec .ox-top{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 14px}
+.ox-sub{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--ink-2);font-weight:700;flex:0 1 12em;min-width:0}
+.ox-st{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:12.5px;color:var(--ink-2);padding-bottom:10px;min-width:0}
+.ox-st b{font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums;margin:0 1px}
+.ox-xl summary{cursor:pointer;color:var(--drop);font-weight:700;font-size:12.5px;padding-block:6px}
+.ox-xl .fl span{overflow-wrap:anywhere}
+.oxc{background:var(--sheet);border:1.5px solid var(--guide);border-radius:16px;padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px;position:relative;touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:transform .2s ease;min-width:0}
+.oxc.drag{transition:none}
+.ox-h{margin:0;font-size:13px;font-weight:700;color:var(--drop);line-height:1.5;padding-right:4px}
+.ox-pre{margin:0;font-size:12.5px;color:var(--ink-2);line-height:1.6}
+.ox-x{margin:0;font-size:18px;line-height:1.8;font-weight:500;text-wrap:pretty;overflow-wrap:anywhere}
+.ox-stamp{position:absolute;top:10px;font-size:14px;font-weight:900;border:2.5px solid currentColor;border-radius:10px;padding:2px 10px;opacity:0;pointer-events:none;background:var(--sheet)}
+.ox-stamp.o{left:12px;color:var(--good)}
+.ox-stamp.x{right:12px;color:var(--bad)}
+.ox-hint{margin-top:-6px}
+.ox-rl{margin:0;font-size:12px!important;font-weight:700;color:var(--ink-2)}
+.res.ox-ans{background:var(--guide-soft)}
+.res.ox-ans .res-h{color:var(--ink)}
+.ox-say{display:flex;justify-content:center}
+.ox-foot{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ox-foot .btn.wide{grid-column:1/-1;min-height:76px;font-size:18px;border-radius:18px}
+.oxb{appearance:none;border:2.5px solid currentColor;background:var(--sheet);border-radius:18px;min-height:76px;font:inherit;font-size:18px;font-weight:900;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;padding:6px 8px;min-width:0}
+.oxb svg{width:32px;height:32px;flex:none}
+.oxb.o{color:var(--good)}
+.oxb.x{color:var(--bad)}
+.oxb:active{background:var(--guide-soft)}
+.ox-lfoot{display:flex;flex-direction:column;gap:8px}
+.ox-lrow{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ox-lrow .btn:not(.small){min-height:60px;font-size:16px;border-radius:16px}
+.g5c{margin-left:auto;font-size:15px;white-space:nowrap}
+.g5note{color:var(--bad);font-weight:700}
+.g5sum li{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:baseline;padding-block:10px;border-bottom:1px dashed var(--guide);font-size:14px}
+.g5sum b{font-size:18px;font-variant-numeric:tabular-nums}
+.g5sum li span:last-child{font-size:12.5px;color:var(--ink-2)}
+.tts-bar{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-block:8px;border-top:1px solid var(--guide);background:var(--paper)}
+.tts-bar .tts-note{flex:1 1 12em;min-width:0;font-size:11.5px;line-height:1.5}
+.tts-on{background:var(--warn-soft);box-shadow:0 0 0 6px var(--warn-soft);border-radius:2px;transition:background-color .2s}
+figure.tts-on,div.tts-on{box-shadow:0 0 0 3px var(--warn)}
 </style>
 </head>
 <body>
@@ -812,6 +855,7 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 <section class="panel" id="sess" aria-label="演習" hidden></section>
 <section class="panel" id="msheet" aria-label="過去問の採点" hidden></section>
 <section class="panel" id="mock" aria-label="模擬試験" hidden></section>
+<section class="panel" id="oxp" aria-label="○×カード" hidden></section>
 <section class="panel" id="reader" aria-label="テキスト" hidden></section>
 <div id="toast" role="status" aria-live="polite" hidden></div>
 <input type="file" id="importFile" accept="application/json,.json" hidden>
@@ -819,7 +863,7 @@ nav.tabs{flex:none;display:grid;grid-template-columns:repeat(5,1fr);border-top:1
 <script>
 (function(){
 'use strict';
-var APP_VER='v98';   // sw.js の VER と同じ値にする
+var APP_VER='v99';   // sw.js の VER と同じ値にする
 var STORE='shindan1';
 
 /* ---------- 定数 ---------- */
@@ -985,6 +1029,7 @@ function rdLand(){   // 開いたときの位置
   if(el)rdScrollTo(el,r.an?56:8);   // 問題の箇所は、少し前の文も見えるように上を空ける
 }
 function renderReader(){
+  ttsRdReset();
   var r=UI.reader,el=$('#reader');
   if(!r){el.hidden=true;el.innerHTML='';return;}
   var chs=DATA.text[r.s].chapters,i=-1;chs.forEach(function(c,j){if(c.id===r.ch)i=j;});var c=chs[i];
@@ -993,7 +1038,7 @@ function renderReader(){
   h+=c.sections.map(function(x){return '<section class="tx-sec'+(r.sec===x.id?' tx-hl':'')+'" id="sec-'+x.id.replace(/\./g,'-')+'" data-id="'+esc(x.id)+'"><h3>'+esc(x.title)+'</h3>'+renderContent(x.content)+'</section>';}).join('');
   h+='<div class="tx-nav">'+(i>0?'<button class="linkbtn" type="button" data-act="rd-go" data-ch="'+chs[i-1].id+'">← '+esc(chs[i-1].title)+'</button>':'<span></span>')+(i<chs.length-1?'<button class="linkbtn" type="button" data-act="rd-go" data-ch="'+chs[i+1].id+'">'+esc(chs[i+1].title)+' →</button>':'')+'</div>';
   h+='<p class="fine">公式の出題範囲にそって書き下ろしたテキストです。誤りに気づいたら、Claudeに節の名前を伝えてください。</p></div></div>';
-  h+='<div class="p-foot gut">'+(r.fromSess?'<button class="btn primary wide" type="button" data-act="rd-close">'+(r.from2?'2次のテキストに戻る':r.from===3?'模試の見直しに戻る':'演習に戻る')+'</button>':(nq?'<button class="btn primary wide" type="button" data-act="rd-drill" data-g="'+c.id+'">この章の演習（'+nq+'問）</button>':'<button class="btn ghost wide" type="button" data-act="rd-close">閉じる</button>'))+'</div>';
+  h+=ttsBarRd()+'<div class="p-foot gut">'+(r.fromSess?'<button class="btn primary wide" type="button" data-act="rd-close">'+(r.from2?'2次のテキストに戻る':r.from===3?'模試の見直しに戻る':r.from===4?'○×カードに戻る':'演習に戻る')+'</button>':(nq?'<button class="btn primary wide" type="button" data-act="rd-drill" data-g="'+c.id+'">この章の演習（'+nq+'問）</button>':'<button class="btn ghost wide" type="button" data-act="rd-close">閉じる</button>'))+'</div>';
   el.innerHTML=h;rdDecorate();rtShow();
 }
 function loadData(){
@@ -1302,13 +1347,14 @@ function markSec(){
 function viewToday(){
   var c=counts(),td=dayRec(todayKey()),total=c.due+c.newToday,weak=weakTopics(3);
   var act=ST.settings.active.map(function(k){return SN[k]?SN[k].sh:k;}).join('・')||'なし';
-  var h=mockAlert()+'<section class="sheet"><div class="sec-h"><span>今日の演習</span></div>'
+  var h=mockAlert()+g5Btn()+'<section class="sheet"><div class="sec-h"><span>今日の演習</span></div>'
    +'<div class="dueRow"><div class="stat"><span class="k">復習</span><span class="v">'+c.due+'<small>問</small></span></div><div class="stat"><span class="k">新しい問題</span><span class="v">'+c.newToday+'<small>問</small></span></div></div>';
   if(total)h+='<div class="go"><button class="btn primary" type="button" data-act="go" data-n="10">5分<small>10問</small></button><button class="btn" type="button" data-act="go" data-n="30">15分<small>30問</small></button><button class="btn" type="button" data-act="go" data-n="60">30分<small>60問</small></button></div>';
   else h+='<p class="note">今日の分は終わりました。</p>'+(c.avail?'':'<p class="fine">学習中の科目の新しい問題は、いまは残っていません。問題は版を重ねて追加していきます。</p>')+'<button class="btn ghost" type="button" data-act="ahead">先取りで10問</button>';
   var pa=progOf(allQ().filter(function(x){return ST.settings.active.indexOf(x.s)>=0;}));
   if(pa.tot)h+='<button class="plink" type="button" data-act="tab" data-tab="drill"><span class="plink-t">学習中の科目：解いた <b>'+pdone(pa)+'</b> / '+pa.tot+'問・未回答 '+pa.nw+'</span>'+pbar(pa)+'</button>';
   h+='<p class="fine">今日 '+(td.ans||0)+'問・正答率 '+(td.ans?Math.round((td.cor||0)/td.ans*100):0)+'%・学習中：'+esc(act)+'</p></section>';
+  h+=oxSec('today');
   var todo=nextTodos();
   if(todo.length)h+='<section class="sec"><div class="sec-h"><span>次にやること</span></div><ul class="list">'+todo.map(function(t){return '<li class="todo"><div class="todo-t"><b>'+esc(t.t)+'</b><span>'+esc(t.d)+'</span></div>'+(t.act?'<button class="btn small" type="button" '+t.act+'>'+esc(t.b)+'</button>':'')+'</li>';}).join('')+'</ul></section>';
   h+=bmSec();
@@ -1346,6 +1392,7 @@ function viewDrill(){
   SUBJ.forEach(function(x){var p=progIndex(x.k).sub;per[x.k]=p;Object.keys(all).forEach(function(f){all[f]+=p[f];});});
   var h='<section class="sheet"><div class="sec-h"><span>演習の進み具合</span></div>'+pblock(all)
    +'<p class="fine">「不正解」は、最後に解いたときに間違えた問題です。科目名を押すと、論点ごとの進み具合と問題の一覧を開き、未回答の問題だけを解けます。</p></section>';
+  h+=oxSec('drill');
   h+=markSec();
   h+=weakSec();
   h+='<section class="sec"><div class="sec-h"><span>科目と論点表</span></div><p class="fine">「学習中」の科目から、新しい問題が1日'+ST.settings.newPerDay+'問まで「今日」の演習に出ます。復習はすべての科目から出ます。</p><div class="subjs">';
@@ -1698,10 +1745,10 @@ function buildQueue(n,filter,ahead){
 function startSession(n,filter,ahead,opt){
   opt=opt||{};
   var first=opt.first&&DATA.qById[opt.first]&&!ST.flags[opt.first]?opt.first:null;
-  var q=first?[first].concat(buildQueue(n-1,function(x){return x.id!==first&&(!filter||filter(x));},ahead)):buildQueue(n,filter,ahead);
+  var q=opt.ids?opt.ids.filter(function(id){return DATA.qById[id]&&!ST.flags[id];}):first?[first].concat(buildQueue(n-1,function(x){return x.id!==first&&(!filter||filter(x));},ahead)):buildQueue(n,filter,ahead);   // opt.ids：5分だけの組の復習
   if(!q.length){toast(opt.scope&&opt.scope.mode==='new'?'未回答の問題は残っていません':opt.scope&&opt.scope.mode==='ng'?'解き直す問題はありません':'いま出せる問題がありません');return;}
   var st0={};q.forEach(function(id){st0[id]=qst(id);});
-  UI.sess={q:q,i:0,phase:'answer',pick:null,res:[],t0:Date.now(),requeued:{},newCount:0,confirmEnd:false,scope:opt.scope||null,st0:st0,n0:q.length};
+  UI.sess={q:q,i:0,phase:'answer',pick:null,res:[],t0:Date.now(),requeued:{},newCount:0,confirmEnd:false,scope:opt.scope||null,st0:st0,n0:q.length,g5:opt.g5||null};
   $('#sess').hidden=false;renderSession();
 }
 function isTF(q){return q.type==='tf';}
@@ -1714,7 +1761,7 @@ function renderSession(){
   if(!q){s.i++;if(s.i>=s.q.length)finishSession();else renderSession();return;}
   var rev=s.phase==='reveal',ok=rev&&correctOf(q,s.pick);
   var prog=s.q.length>24?'<div class="sbar" aria-hidden="true"><i style="width:'+Math.round(s.res.length/s.q.length*100)+'%"></i></div>':'<div class="dots" aria-hidden="true">'+s.q.map(function(_,i){return '<i class="'+(i<s.res.length?(s.res[i].ok?'ok':'ng'):(i===s.i?'cur':''))+'"></i>';}).join('')+'</div>';
-  var h='<div class="p-top gut"><button class="icon" type="button" data-act="s-close" aria-label="演習を終える">×</button>'+prog+'<span class="s-count">'+(s.i+1)+'<small>/'+s.q.length+'</small></span></div>';
+  var h='<div class="p-top gut"><button class="icon" type="button" data-act="s-close" aria-label="演習を終える">×</button>'+prog+'<span class="s-count">'+(s.i+1)+'<small>/'+s.q.length+'</small></span>'+(s.g5?g5ClockHTML(s.g5):'')+'</div>';
   if(s.confirmEnd)h+='<div class="endbar gut"><span>ここまでの結果を記録して終わりますか？</span><button class="btn small primary" type="button" data-act="s-end">終わる</button><button class="btn small ghost" type="button" data-act="s-continue">続ける</button></div>';
   var st0=s.i>=s.n0?'again':(s.st0&&s.st0[id])||'new';
   var stc=st0==='again'?'<span class="chip st ng">もう一度</span>':st0==='new'?'<span class="chip st new">初めて解く</span>':'<span class="chip st'+(st0==='ng'?' ng':'')+'">復習・前回は'+(st0==='ng'?'不正解':'正解')+'</span>';
@@ -1767,15 +1814,15 @@ function answerConf(conf){
   if(!prev)s.newCount++;
   ST.srs[id]=rec;bumpG(groupOf(q.t),ok,!!s.requeued[id]);save();
   s.res.push({id:id,ok:ok});
-  if(!ok&&!s.requeued[id]){s.requeued[id]=1;s.q.push(id);}
+  if(!ok&&!s.requeued[id]&&!s.g5){s.requeued[id]=1;s.q.push(id);}
   s.phase='reveal';renderSession();
 }
-function nextCard(){var s=UI.sess;if(!s)return;s.i++;s.pick=null;s.confirmEnd=false;if(s.i>=s.q.length)finishSession();else{s.phase='answer';renderSession();var sc=$('#sess .p-scroll');if(sc)sc.scrollTop=0;}}
+function nextCard(){var s=UI.sess;if(!s)return;s.i++;s.pick=null;s.confirmEnd=false;if(s.i>=s.q.length||(s.g5&&g5Over(s.g5)))finishSession();else{s.phase='answer';renderSession();var sc=$('#sess .p-scroll');if(sc)sc.scrollTop=0;}}
 function finishSession(){
   var s=UI.sess;if(!s)return;
   var n=s.res.length,cor=s.res.filter(function(r){return r.ok;}).length,mins=(n&&!ST.timer)?Math.max(1,Math.round((Date.now()-s.t0)/60000)):0;
   if(n)bumpDay({min:mins,ans:n,cor:cor,nw:s.newCount});
-  s.mins=mins;s.phase='done';renderSession();schedRender();
+  s.mins=mins;if(s.g5){g5AfterDrill(s,!!s.confirmEnd);schedRender();return;}s.phase='done';renderSession();schedRender();
 }
 function bumpDay(d){var k=todayKey(),cur=ST.days[k]||{};ST.days[k]=Object.assign({},cur,{min:Math.max(0,(cur.min||0)+(d.min||0)),ans:(cur.ans||0)+(d.ans||0),cor:(cur.cor||0)+(d.cor||0),nw:(cur.nw||0)+(d.nw||0)});save();}
 
@@ -2877,14 +2924,14 @@ function addManual(){
 }
 function doExport(){
   saveNow();
-  var blob=new Blob([JSON.stringify({app:'shindanshi-trainer',ver:APP_VER,exportedAt:new Date().toISOString(),state:ST},null,1)],{type:'application/json'});
+  var blob=new Blob([JSON.stringify({app:'shindanshi-trainer',ver:APP_VER,exportedAt:new Date().toISOString(),state:ST,ox:OXS},null,1)],{type:'application/json'});
   var name='shindanshi-1ji-'+todayKey()+'.json';
   try{var f=new File([blob],name,{type:'application/json'});if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'学習記録'}).catch(function(){});return;}}catch(e){}
   var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1000);
 }
 function onImportFile(file){
   var r=new FileReader();
-  r.onload=function(){try{var o=JSON.parse(r.result);if(!o||o.app!=='shindanshi-trainer'||!o.state||o.state.v!==1)throw new Error('format');UI.confirmImport={state:o.state,label:(o.exportedAt?o.exportedAt.slice(0,10):'')+'時点'};setTab('log');}catch(e){toast('このファイルは読み込めません');}};
+  r.onload=function(){try{var o=JSON.parse(r.result);if(!o||o.app!=='shindanshi-trainer'||!o.state||o.state.v!==1)throw new Error('format');UI.confirmImport={state:o.state,ox:o.ox&&o.ox.c?o.ox:null,label:(o.exportedAt?o.exportedAt.slice(0,10):'')+'時点'};var ci=UI.confirmImport;setTab('log');UI.confirmImport=ci;render();}catch(e){toast('このファイルは読み込めません');}};
   r.readAsText(file);
 }
 
@@ -3135,7 +3182,7 @@ document.addEventListener('click',function(ev){
     case 'pick':pick(isTF(DATA.qById[s.q[s.i]])?b.dataset.v==='1':Number(b.dataset.v));break;
     case 'conf':answerConf(b.dataset.c);break;
     case 'next':nextCard();break;
-    case 's-close':if(!s)break;if(s.phase==='done'||!s.res.length){UI.sess=null;renderSession();render();}else{s.confirmEnd=true;renderSession();}break;
+    case 's-close':if(!s)break;if(s.g5&&!s.res.length){g5AfterDrill(s,true);break;}if(s.phase==='done'||!s.res.length){UI.sess=null;renderSession();render();}else{s.confirmEnd=true;renderSession();}break;
     case 's-end':finishSession();break;
     case 's-continue':if(s){s.confirmEnd=false;renderSession();}break;
     case 's-done':UI.sess=null;renderSession();render();break;
@@ -3157,7 +3204,7 @@ document.addEventListener('click',function(ev){
     case 'sync-cloud':syncNow('cloud');break;
     case 'export':doExport();break;
     case 'import':$('#importFile').click();break;
-    case 'import-ok':if(UI.confirmImport){ST=Object.assign(blankState(),UI.confirmImport.state);ST.settings=Object.assign({},DEF,ST.settings||{});UI.confirmImport=null;saveNow();toast('読み込みました');render();}break;
+    case 'import-ok':if(UI.confirmImport){ST=Object.assign(blankState(),UI.confirmImport.state);if(UI.confirmImport.ox){putOx(UI.confirmImport.ox);oxSaveNow();}ST.settings=Object.assign({},DEF,ST.settings||{});UI.confirmImport=null;saveNow();toast('読み込みました');render();}break;
     case 'import-cancel':UI.confirmImport=null;render();break;
     case 'sw-update':if(UI.swWaiting){UI.swWaiting.postMessage&&UI.swWaiting.postMessage('skip');location.reload();}break;
     /* 記述式演習 */
@@ -3351,12 +3398,13 @@ function rtWhere(){   // 数える画面：'r'＝1次のテキスト、'j'＝2�
 function rtBlock(w){   // 数えない理由（ほかで計っている時間）
   if(ST.timer)return 'timer';
   if(w==='r'&&UI.reader.from===1)return 'sess';
+  if(w==='r'&&UI.reader.from===4)return 'ox';   // ○×カードから開いた
   if(ST.mockRun)return 'mock';
   var m=UI.sheet;if(m&&m.t0&&m.phase==='mark')return 'sheet';
   return '';
 }
 function rtMin(){return RT.sess+Math.floor(RT.acc/60000);}
-function rtLabel(){var st=RT.st;return st==='on'?'記録中 '+rtMin()+'分':st==='idle'?'休止中 '+rtMin()+'分':st==='timer'?'タイマーで計測中':st==='sess'?'演習の時間に含む':st==='mock'?'模試の時間に含む':st==='sheet'?'過去問の時間に含む':'';}
+function rtLabel(){var st=RT.st;return st==='on'?'記録中 '+rtMin()+'分':st==='idle'?'休止中 '+rtMin()+'分':st==='timer'?'タイマーで計測中':st==='sess'?'演習の時間に含む':st==='ox'?'○×カードの時間に含む':st==='mock'?'模試の時間に含む':st==='sheet'?'過去問の時間に含む':'';}
 function rtShow(){
   var t=rtLabel(),tip=RT.st==='idle'?'5分間操作がないため止めています。スクロールなどで再開します':RT.st==='on'?'テキストを読んだ時間を、自動で学習時間に記録しています':'';
   ['txtm','jttm'].forEach(function(id){var e=document.getElementById(id);if(!e)return;if(e.textContent!==t)e.textContent=t;e.classList.toggle('on',RT.st==='on');if(e.title!==tip)e.title=tip;});
@@ -3395,6 +3443,471 @@ setInterval(function(){
     var mm=UI.mock;if(left<=0&&mm&&mm.s===ST.mockRun.s&&mm.r===ST.mockRun.r&&(mm.phase==='exam'||mm.phase==='list'))submitMock(true);}
 },1000);
 setInterval(renderHeader,60000);
+
+/* ---------- ○×カード・5分だけ・読み上げ ----------
+   ○×カード：data/ox.json（build_ox.py が演習の問題の選択肢から作る。模試・過去問は使わない）。1枚＝1つの文に「正しい／誤り」で答える。
+     記録は OXS（保存と同期は「端末間の同期」の段の ○×カードの記録）。予定：正解なら1・3・7・14・30・60日後（OX_IV の段を1つずつ上がる）、間違えたら10分後（当日中）。
+     出す順：期限の来たカード（期限の早い順）→ 新しいカード（正答率の低い論点・学習中の論点・学習中の科目を少し先に。同じ問題の新しいカードは1回に1枚まで。正しい文を3枚に1枚ほど混ぜる）→ 足りなければ先取り
+     報告した問題（ST.flags）と、外したカード（x）は出さない
+   学習時間：カードの画面が出ていて、最後の操作から5分以内（聞き流しは読み上げ中）の時間を数え、終えたときに days の min にだけ足す（問題数・正答率には足さない）。学習タイマーで計測中は数えない。
+     カードからテキストを開いた間も、カードの時間に入れる（テキストの自動記録は「○×カードの時間に含む」で止める）
+   5分だけ（UI.g5）：期限の来た演習の復習を2問まで、既存の演習の画面で（opt.ids・opt.g5。間違えても同じ演習の中では出し直さない）→ 残りの時間は○×カード。
+     5分たったら、いま解いている1つを終えたところで止めてまとめ。学習時間は、演習の分（演習の画面が記録）と合わせて、組の時間を分に丸めた値になるよう○×の分を足す
+   読み上げ（TTS）：window.speechSynthesis の日本語（ja-JP）の声。テキストの節（見出し・本文・箇条書き。図は「図：説明の一文（なければ題）」、表は「表：題」だけ）、
+     カード1枚、聞き流し（見出しと文 →間（3・5・8秒）→「答えは、正しい／誤り」と理由 → 次のカード。答えず、予定も変えない）。速さと間はこの端末に保存（shindan1-tts）。
+     読んでいる間は画面を点けたままにする（navigator.wakeLock。使えるとき） */
+var OX_IV=[1,3,7,14,30,60],OX_SUBK='-oxsub',OX_RATES=[0.8,1,1.25,1.5],OX_GAPS=[3,5,8];
+UI.oxSub=(function(){var v=lsGet(OX_SUBK);return v==='all'||(v&&SN[v])?v:'all';})();
+UI.ox=null;UI.g5=null;
+function loadOx(){
+  if(DATA.ox)return Promise.resolve(DATA.ox);
+  if(!DATA.oxP)DATA.oxP=fetch('data/ox.json').then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}).then(function(j){
+    DATA.oxP=null;
+    if(j&&j.cards&&j.src){var by={};j.cards.forEach(function(c){var s=j.src[c.q]||{};c.s=s.s;c.t=s.t;by[c.id]=c;});DATA.ox={src:j.src,cards:j.cards,by:by,ver:j.ver||''};}
+    else DATA.ox={src:{},cards:[],by:{},ver:'',none:true};
+    schedRender();return DATA.ox;
+  });
+  return DATA.oxP;
+}
+function oxSeen(r){return !!(r&&r.n);}
+function oxOn(c){var r=OXS.c[c.id];return !(r&&r.x)&&!ST.flags[c.q];}
+function oxSrc(c){return (DATA.ox&&DATA.ox.src[c.q])||{};}
+function oxPool(sub){var D=DATA.ox;if(!D)return [];return D.cards.filter(function(c){return (!sub||sub==='all'||c.s===sub)&&oxOn(c);});}
+function oxStats(sub){var eod=endOfToday(),o={tot:0,due:0,nw:0,n:0,k:0};oxPool(sub).forEach(function(c){var r=OXS.c[c.id];o.tot++;if(!oxSeen(r))o.nw++;else{if(r.due<=eod)o.due++;o.n+=r.n;o.k+=r.k||0;}});return o;}
+function oxRand(id,salt){var s=id+'|'+salt,h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return ((h>>>0)%100000)/100000;}
+function oxGStat(){var g={};allQ().forEach(function(q){var r=ST.srs[q.id];if(!r||!r.att)return;var k=groupOf(q.t),o=g[k]||(g[k]={a:0,c:0});o.a+=r.att;o.c+=r.cor||0;});return g;}
+// 出す順に n 枚まで。skip：この回にもう出したカード
+function oxQueue(sub,n,skip){
+  var D=DATA.ox;if(!D)return [];
+  var eod=endOfToday(),pool=oxPool(sub),inQ={},usedQ={},out;
+  (skip||[]).forEach(function(id){inQ[id]=1;var c=D.by[id];if(c)usedQ[c.q]=1;});
+  out=pool.filter(function(c){var r=OXS.c[c.id];return !inQ[c.id]&&oxSeen(r)&&r.due<=eod;}).sort(function(a,b){return OXS.c[a.id].due-OXS.c[b.id].due;}).slice(0,n).map(function(c){usedQ[c.q]=1;return c.id;});
+  if(out.length<n){
+    var gs=oxGStat(),act=ST.settings.active||[],day=todayKey(),want=n-out.length,pick=[];
+    var fresh=pool.filter(function(c){return !inQ[c.id]&&!oxSeen(OXS.c[c.id]);}).map(function(c){
+      var g=groupOf(c.t),st=gs[g],m=mkOf(g),pr=0;
+      if(st&&st.a>=3&&st.c/st.a<0.6)pr+=3;          // 演習の正答率が低い論点
+      if(st||m.i||m.u||bmOf(g))pr+=2;                // 学習中の論点（演習で解いた・印・しおり）
+      if(act.indexOf(c.s)>=0)pr+=1;                  // 学習中の科目
+      return {c:c,sc:pr+3*oxRand(c.id,day)};}).sort(function(a,b){return b.sc-a.sc;});
+    var take=function(pred,lim,one){for(var i=0;i<fresh.length&&pick.length<lim;i++){var f=fresh[i];if(f.u||(one&&usedQ[f.c.q])||!pred(f.c))continue;f.u=1;usedQ[f.c.q]=1;pick.push(f);}};
+    take(function(c){return c.o;},Math.round(want/3),true);   // 正しい文を3枚に1枚ほど（全体では誤りの文が多いため）
+    take(function(){return true;},want,true);
+    take(function(){return true;},want,false);              // 残りが少ないときは、同じ問題からも
+    pick.sort(function(a,b){return b.sc-a.sc;});
+    out=out.concat(pick.map(function(f){return f.c.id;}));
+  }
+  if(out.length<n){   // 先取り：前に答えてから長くたったものから
+    var ahead=pool.filter(function(c){var r=OXS.c[c.id];return !inQ[c.id]&&out.indexOf(c.id)<0&&oxSeen(r)&&r.due>eod;}).sort(function(a,b){return (OXS.c[a.id].at||0)-(OXS.c[b.id].at||0);});
+    out=out.concat(ahead.slice(0,n-out.length).map(function(c){return c.id;}));
+  }
+  return out;
+}
+function oxSubName(k){return k==='all'||!SN[k]?'全科目':SN[k].n;}
+function oxReasonLabel(c){return c.re?'元の問題の解説':'理由';}
+
+/* ----- 今日・学習のタブ ----- */
+function g5Btn(){
+  var c=counts(),d=Math.min(2,c.due);
+  return '<button class="g5btn" type="button" data-act="g5-go"><span class="g5-t">5分だけ</span><span class="g5-d">'+(d?'期限の来た演習の復習 '+d+'問 → ○×カード':'○×カード（期限の来たカード → 新しいカード）')+'。5分たったら、解いている1つで止めます</span></button>';
+}
+function oxSec(where){
+  var D=DATA.ox,h='<section class="sec oxsec" id="oxsec-'+where+'"><div class="sec-h"><span>○×カード</span></div>';
+  if(!D){loadOx();return h+'<p class="fine">読み込んでいます…</p></section>';}
+  if(!D.cards.length)return h+'<p class="fine">○×カードのデータ（data/ox.json）を読み込めませんでした。通信できる場所で開き直してください。</p></section>';
+  var sub=UI.oxSub,st=oxStats(sub),acc=st.n?Math.round(st.k/st.n*100):null;
+  h+='<div class="ox-top"><label class="ox-sub">科目<select data-oxsub aria-label="○×カードの科目">'+['all'].concat(SUBJ.map(function(s){return s.k;})).map(function(k){return '<option value="'+k+'"'+(k===sub?' selected':'')+'>'+esc(oxSubName(k))+'</option>';}).join('')+'</select></label>'
+   +'<div class="ox-st"><span>期限 <b>'+st.due+'</b>枚</span><span>新しい <b>'+st.nw+'</b>枚</span><span>正答率 <b>'+(acc==null?'—':acc+'%')+'</b></span></div></div>'
+   +'<div class="go"><button class="btn primary" type="button" data-act="ox-go" data-n="10">10枚<small>'+(st.due?'期限から':'新しいカード')+'</small></button><button class="btn" type="button" data-act="ox-go" data-n="0">止めるまで<small>続けて出す</small></button>'
+   +(TTS.ok?'<button class="btn" type="button" data-act="ox-listen">聞き流し<small>耳だけで</small></button>':'<button class="btn" type="button" disabled>聞き流し<small>読み上げ不可</small></button>')+'</div>';
+  if(where==='drill'){
+    h+='<p class="fine">演習の問題（模試・過去問は使いません）の選択肢を1文ずつ、正しいか誤りかで答えます。全'+D.cards.length+'枚。間違えたカードは当日中に、正解したカードは1・3・7・14・30日…と間を広げて出します。記録は演習とは別に残し（同期もします）、学習時間には数えます。</p>';
+    var xs=D.cards.filter(function(c){var r=OXS.c[c.id];return r&&r.x;});
+    if(xs.length)h+='<details class="ox-xl"><summary>外したカード（'+xs.length+'枚）</summary><ul class="list">'+xs.map(function(c){return '<li class="fl"><span>'+esc(c.x)+'</span><div class="row-act"><span class="fine">'+esc(c.q)+'</span><button class="linkbtn" type="button" data-act="ox-unx" data-id="'+esc(c.id)+'">戻す</button></div></li>';}).join('')+'</ul></details>';
+  } else h+='<p class="fine">選択肢を1文ずつ「正しい／誤り」で答えます（演習の記録とは別）。'+(TTS.ok?'「聞き流し」は答えずに耳だけで聞けます。':'')+'</p>';
+  return h+'</section>';
+}
+
+/* ----- カードの画面（#oxp） ----- */
+function oxStart(opt){
+  opt=opt||{};
+  if(!DATA.ox||DATA.oxP){toast('○×カードを読み込んでいます…');loadOx().then(function(){if(UI.ox)return;if(DATA.ox.cards.length)oxStart(opt);else{toast('○×カードのデータを読み込めませんでした');if(opt.g5)g5Done(opt.g5);}});return;}
+  var sub=opt.sub||UI.oxSub,lim=opt.lim==null?10:opt.lim,q=oxQueue(sub,lim||10,[]);
+  if(!q.length){if(opt.g5){g5Done(opt.g5);return;}toast('いま出せるカードがありません');return;}
+  ttsStop();if(!opt.g5)UI.g5=null;
+  UI.ox={mode:'card',sub:sub,lim:lim,q:q,i:0,phase:'answer',res:[],ms:0,last:0,t0:Date.now(),g5:opt.g5||null,st0:{}};
+  oxRender();oxTop();
+}
+function oxTop(){var sc=$('#oxp .p-scroll');if(sc)sc.scrollTop=0;}
+function oxAnswer(v){
+  var o=UI.ox;if(!o||o.mode!=='card'||o.phase!=='answer')return;
+  var id=o.q[o.i],c=DATA.ox.by[id];if(!c)return;
+  if(TTS.mode==='ox1')ttsStop();
+  var ok=(v===!!c.o),r=OXS.c[id]||{},now=Date.now(),lv=ok?Math.min((oxSeen(r)&&typeof r.lv==='number'?r.lv:-1)+1,OX_IV.length-1):-1;
+  OXS.c[id]={lv:lv,due:ok?startOfDay(now)+OX_IV[lv]*DAY+4*3600000:now+10*60000,n:(r.n||0)+1,k:(r.k||0)+(ok?1:0),ok:ok?1:0,at:now};
+  o.res.push({id:id,ok:ok});o.phase='reveal';oxSave();oxRender();
+}
+function oxNext(){
+  var o=UI.ox;if(!o||o.mode!=='card'||o.phase!=='reveal')return;
+  if(TTS.mode==='ox1')ttsStop();
+  if(o.g5&&g5Over(o.g5)){oxFinish();return;}
+  o.i++;
+  if(o.i>=o.q.length&&(!o.lim||o.g5))o.q=o.q.concat(oxQueue(o.sub,10,o.q));
+  if(o.i>=o.q.length){oxFinish();return;}
+  o.phase='answer';oxRender();oxTop();
+}
+function oxFinish(){
+  var o=UI.ox;if(!o||o.mode!=='card'||o.phase==='done')return;
+  oxTick(Date.now());if(TTS.mode==='ox1')ttsStop();
+  var n=o.res.length,cor=o.res.filter(function(r){return r.ok;}).length,mins;
+  if(o.g5){var G=o.g5,tot=Math.round(((G.dms||0)+o.ms)/60000);if(G.dn+n>0)tot=Math.max(1,tot);mins=ST.timer?0:Math.max(0,tot-G.dmin);G.on=n;G.ook=cor;G.omin=mins;}
+  else mins=ST.timer?0:(n?Math.max(1,Math.round(o.ms/60000)):Math.round(o.ms/60000));
+  if(mins>0)bumpDay({min:mins});
+  o.mins=mins;o.phase='done';oxRender();oxTop();schedRender();
+}
+function oxClose(){
+  var o=UI.ox;if(!o)return;
+  if(o.mode==='listen'){oxlStop();return;}
+  if(o.phase==='done'){UI.ox=null;UI.g5=null;oxRender();render();return;}
+  if(!o.res.length&&!o.g5){oxTick(Date.now());ttsStop();var m=ST.timer?0:Math.round(o.ms/60000);if(m>0)bumpDay({min:m});UI.ox=null;oxRender();render();return;}
+  if(o.g5&&!g5Over(o.g5))o.g5.quit=true;
+  oxFinish();
+}
+function oxSayParts(c,ans){var s=oxSrc(c),p=[];if(s.h)p.push(s.h+'。');if(s.p)p.push('前提、'+s.p);p.push(c.x);if(ans){p.push('答えは、'+(c.o?'正しい':'誤り')+'。');p.push(c.r);}return p;}
+function oxCardHTML(c,showAns){
+  var s=oxSrc(c);
+  return '<div class="oxc" id="oxcard" data-id="'+esc(c.id)+'">'+(s.h?'<p class="ox-h">'+esc(s.h)+'</p>':'')+(s.p?'<p class="ox-pre">前提：'+esc(s.p)+'</p>':'')+'<p class="ox-x">'+esc(c.x)+'</p>'
+   +'<span class="ox-stamp o" aria-hidden="true">○ 正しい</span><span class="ox-stamp x" aria-hidden="true">× 誤り</span></div>';
+}
+function oxAnsHTML(c,ok,lis){
+  var a=c.o?'○ 正しい':'× 誤り';
+  return '<div class="res '+(lis?'ox-ans':ok?'ok':'ng')+'" aria-live="polite"><div class="res-h">'+(lis?'答え：'+a:(ok?'正解':'不正解')+'<span class="res-a">この文は '+a+'</span>')+'</div>'
+   +'<p class="ox-rl">'+oxReasonLabel(c)+'</p><p>'+esc(c.r)+'</p>'
+   +(lis?'':'<div class="row-act">'+(hasText(c.s,c.t)?'<button class="linkbtn" type="button" data-act="ox-text">テキストで確認</button>':'')+'<button class="linkbtn" type="button" data-act="ox-x">このカードを外す</button><span class="fine">元の問題 '+esc(c.q)+'</span></div>')+'</div>';
+}
+function g5Over(G){return Date.now()>=G.lim;}
+function g5ClockHTML(G){var left=G.lim-Date.now();return '<span class="ptimer g5c'+(left<=60000?' warn':'')+'" data-g5c role="timer" aria-label="5分の残り時間">'+(left>0?'残り '+fmtClock(left):'時間です')+'</span>';}
+function oxRender(){
+  var o=UI.ox,el=$('#oxp');
+  if(!o){el.hidden=true;el.innerHTML='';return;}
+  el.hidden=false;
+  if(o.mode==='listen'){el.innerHTML=oxlHTML(o);return;}
+  if(o.phase==='done'){el.innerHTML=oxDoneHTML(o);return;}
+  var id=o.q[o.i],c=DATA.ox.by[id];
+  if(!c){o.phase='reveal';oxNext();return;}
+  if(!(id in o.st0)){var r0=OXS.c[id];o.st0[id]=oxSeen(r0)?(r0.ok?'ok':'ng'):'new';}
+  var st0=o.st0[id],rev=o.phase==='reveal',res=rev?o.res[o.res.length-1]:null,G=o.g5,over=G&&g5Over(G);
+  var prog=o.lim&&o.q.length<=24?'<div class="dots" aria-hidden="true">'+o.q.map(function(_,i){return '<i class="'+(i<o.res.length?(o.res[i].ok?'ok':'ng'):(i===o.i?'cur':''))+'"></i>';}).join('')+'</div>':'<span class="p-title">'+(G?'5分だけ':'○×カード')+'<small>'+esc(oxSubName(o.sub))+'・正解 '+o.res.filter(function(r){return r.ok;}).length+'</small></span>';
+  var h='<div class="p-top gut"><button class="icon" type="button" data-act="ox-close" aria-label="'+(G?'5分の組を終える':'○×カードを終える')+'">×</button>'+prog
+   +'<span class="s-count">'+(o.i+1)+'<small>'+(o.lim&&!G?'/'+o.q.length:'枚目')+'</small></span>'+(G?g5ClockHTML(G):'')+'</div>';
+  h+='<div class="p-scroll"><div class="p-body gut"><div class="s-meta"><span class="chip">'+esc(SN[c.s]?SN[c.s].n:c.s)+'</span>'
+   +(st0==='new'?'<span class="chip st new">初めて</span>':'<span class="chip st'+(st0==='ng'?' ng':'')+'">復習・前回は'+(st0==='ng'?'不正解':'正解')+'</span>')
+   +'<span class="s-topic">'+esc(DATA.items[c.t]?topicName({t:c.t}):'')+'</span></div>';
+  h+=oxCardHTML(c);
+  if(rev)h+=oxAnsHTML(DATA.ox.by[res.id]||c,res.ok,false);
+  else h+='<p class="fine center ox-hint">右へ払うと ○ 正しい、左へ払うと × 誤り</p>';
+  if(G)h+='<p class="fine center g5note" data-g5n'+(over?'':' hidden')+'>時間です。'+(rev?'「まとめ」を押すと結果を出します':'この1枚で終わります')+'</p>';
+  if(TTS.ok)h+='<div class="ox-say"><button class="linkbtn" type="button" data-act="ox-say">'+(TTS.mode==='ox1'?'読み上げを止める':'このカードを読み上げる')+'</button></div>';
+  h+='</div></div><div class="p-foot gut ox-foot">'+(rev?'<button class="btn primary wide" type="button" data-act="ox-next" id="oxnext">'+(over?'まとめ':'次へ')+'</button>'
+   :'<button class="oxb o" type="button" data-act="ox-ans" data-v="1" aria-label="正しい（○）">'+ICON_O+'<span>正しい</span></button><button class="oxb x" type="button" data-act="ox-ans" data-v="0" aria-label="誤り（×）">'+ICON_X+'<span>誤り</span></button>')+'</div>';
+  el.innerHTML=h;
+}
+function oxDoneHTML(o){
+  var G=o.g5,n=o.res.length,cor=o.res.filter(function(r){return r.ok;}).length,h,tm=ST.timer?'学習タイマーで計測中のため、学習時間は別に記録していません。':'';
+  if(G){
+    var tn=G.dn+n,tc=G.dok+cor,mm=G.dmin+(o.mins||0);
+    h='<div class="p-top gut"><span class="p-title">5分の結果</span></div><div class="p-scroll"><div class="p-body gut">';
+    h+=tn?'<div class="score"><b>'+tc+'</b><span>/ '+tn+' 正解</span></div>':'<p class="lead">記録した解答はありません。</p>';
+    h+='<ul class="list g5sum"><li><span>演習の復習</span><b>'+G.dn+'問</b><span>正解 '+G.dok+'</span></li><li><span>○×カード</span><b>'+n+'枚</b><span>正解 '+cor+'</span></li><li><span>学習時間</span><b>'+mm+'分</b><span>'+(ST.timer?'タイマーで計測中':'記録しました')+'</span></li></ul>';
+    h+='<p class="fine">'+(G.quit?'途中で終えました。':'')+(tm||'演習の復習は演習の記録に、○×カードは○×カードの記録に残しました。')+'</p>';
+  } else {
+    h='<div class="p-top gut"><span class="p-title">○×カードの結果<small>'+esc(oxSubName(o.sub))+'</small></span></div><div class="p-scroll"><div class="p-body gut">';
+    h+=n?'<div class="score"><b>'+cor+'</b><span>/ '+n+'枚 正解（'+Math.round(cor/n*100)+'%）</span></div>':'<p class="lead">答えたカードはありません。</p>';
+    h+='<p class="fine">'+(tm||(o.mins?o.mins+'分を学習時間に記録しました。':''))+'</p>';
+  }
+  var wr=o.res.filter(function(r){return !r.ok;}).map(function(r){return DATA.ox.by[r.id];}).filter(Boolean);
+  if(wr.length)h+='<section class="sec"><div class="sec-h"><span>間違えたカード</span></div><ul class="list">'+wr.map(function(c){var a=c.o?'○':'×';return '<li class="wr"><span class="wr-a" aria-hidden="true">'+a+'</span><span class="wr-b">'+esc(c.x)+'<small>この文は'+(c.o?'正しい':'誤り')+'。'+esc(c.r)+'</small></span></li>';}).join('')+'</ul></section>';
+  else if(n)h+='<p class="lead">全部正解です。</p>';
+  h+='</div></div><div class="p-foot two gut"><button class="btn ghost" type="button" data-act="ox-done">閉じる</button>'+(G?'<button class="btn primary" type="button" data-act="g5-again">もう5分</button>':'<button class="btn primary" type="button" data-act="ox-more">続けて10枚</button>')+'</div>';
+  return h;
+}
+
+/* ----- 5分だけ ----- */
+function g5Start(){
+  if(UI.sess||UI.ox){toast('いまの演習を終えてから押してください');return;}
+  var now=Date.now(),G={t0:now,lim:now+5*60000,dn:0,dok:0,dmin:0,dms:0,on:0,ook:0,omin:0,quit:false};
+  UI.g5=G;loadOx();
+  var eod=endOfToday(),ids=allQ().filter(function(q){var r=ST.srs[q.id];return !ST.flags[q.id]&&r&&r.due<=eod;}).sort(function(a,b){return ST.srs[a.id].due-ST.srs[b.id].due;}).slice(0,2).map(function(q){return q.id;});
+  if(ids.length){startSession(ids.length,null,false,{ids:ids,g5:G});if(UI.sess&&UI.sess.g5===G)return;}
+  oxStart({lim:0,g5:G});
+}
+function g5AfterDrill(s,quit){   // 5分の組の演習の部分が終わった（finishSession・閉じる）
+  var G=s.g5;UI.sess=null;renderSession();
+  if(UI.g5!==G)return;
+  G.dn=s.res.length;G.dok=s.res.filter(function(r){return r.ok;}).length;G.dmin=s.mins||0;G.dms=Date.now()-s.t0;
+  if(quit||g5Over(G)){G.quit=!!quit;g5Done(G);return;}
+  oxStart({lim:0,g5:G});
+}
+function g5Done(G){UI.ox={mode:'card',sub:UI.oxSub,lim:0,q:[],i:0,phase:'answer',res:[],ms:0,last:0,t0:Date.now(),g5:G,st0:{}};oxFinish();}
+function g5Tick(now){
+  var G=UI.g5;if(!G)return;var left=G.lim-now;
+  document.querySelectorAll('[data-g5c]').forEach(function(e){var t=left>0?'残り '+fmtClock(left):'時間です';if(e.textContent!==t)e.textContent=t;e.classList.toggle('warn',left<=60000);});
+  if(left<=0){document.querySelectorAll('[data-g5n]').forEach(function(e){e.hidden=false;});var nb=document.getElementById('oxnext');if(nb&&nb.textContent!=='まとめ')nb.textContent='まとめ';}
+}
+// カードの画面を開いている間の学習時間（最後の操作から5分以内。聞き流しは読み上げている間）
+function oxTick(now){
+  var o=UI.ox;
+  if(o&&o.phase!=='done'&&!$('#oxp').hidden){
+    var on=document.visibilityState==='visible'&&!ST.timer&&(now-RT.act<=RT_IDLE||(o.mode==='listen'&&!o.paused));
+    if(on&&o.last)o.ms+=Math.min(Math.max(0,now-o.last),5000);
+    o.last=on?now:0;
+  }
+}
+setInterval(function(){var n=Date.now();oxTick(n);g5Tick(n);},1000);
+
+/* ----- 聞き流し ----- */
+function oxlStart(){
+  if(!TTS.ok){toast('この端末では読み上げを使えません');return;}
+  if(TTS.ja===false){toast('この端末には日本語の読み上げの声がありません');return;}
+  if(UI.sess||UI.ox){toast('いまの演習を終えてから押してください');return;}
+  if(!DATA.ox||DATA.oxP){toast('○×カードを読み込んでいます…');loadOx().then(function(){if(!UI.ox&&DATA.ox.cards.length)oxlStart();});return;}
+  var sub=UI.oxSub,q=oxQueue(sub,20,[]);
+  if(!q.length){toast('いま出せるカードがありません');return;}
+  ttsStop();UI.g5=null;
+  UI.ox={mode:'listen',sub:sub,q:q,i:0,ph:'q',gap:ttsPref().gap,ms:0,last:Date.now(),t0:Date.now(),heard:0,paused:false,tm:0};
+  TTS.mode='oxl';TTS.state='play';ttsWake(true);oxlGo();
+}
+function oxlGo(){   // いまの段（q＝見出しと文、gap＝間、a＝答えと理由、n＝次へ）を進める
+  var o=UI.ox;if(!o||o.mode!=='listen'||o.paused)return;
+  clearTimeout(o.tm);o.tm=0;
+  var c=DATA.ox.by[o.q[o.i]];if(!c){oxlStop(true);return;}
+  oxRender();
+  var still=function(){return UI.ox===o&&!o.paused&&TTS.mode==='oxl';};
+  if(o.ph==='q')ttsSay(oxSayParts(c,false),function(){if(!still())return;o.ph='gap';oxlGo();});
+  else if(o.ph==='gap')o.tm=setTimeout(function(){if(!still())return;o.ph='a';oxlGo();},o.gap*1000);
+  else if(o.ph==='a')ttsSay(['答えは、'+(c.o?'正しい':'誤り')+'。',c.r],function(){if(!still())return;o.heard++;o.ph='n';oxlGo();});
+  else o.tm=setTimeout(function(){if(!still())return;o.i++;o.ph='q';
+    if(o.i>=o.q.length)o.q=o.q.concat(oxQueue(o.sub,20,o.q));
+    if(o.i>=o.q.length){oxlStop(true);return;}oxlGo();},1200);
+}
+function oxlPause(){var o=UI.ox;if(!o||o.mode!=='listen'||o.paused)return;o.paused=true;clearTimeout(o.tm);o.tm=0;ttsHush();TTS.state='pause';ttsWake(false);oxRender();}
+function oxlResume(){var o=UI.ox;if(!o||o.mode!=='listen'||!o.paused)return;if(TTS.ja===false){toast('この端末には日本語の読み上げの声がありません');return;}o.paused=false;TTS.state='play';ttsWake(true);if(o.ph==='n'){o.ph='q';o.i++;if(o.i>=o.q.length)o.q=o.q.concat(oxQueue(o.sub,20,o.q));}oxlGo();}
+function oxlStop(end){
+  var o=UI.ox;if(!o||o.mode!=='listen')return;
+  clearTimeout(o.tm);oxTick(Date.now());ttsStop();
+  var m=ST.timer?0:Math.round(o.ms/60000);if(m>0)bumpDay({min:m});
+  UI.ox=null;oxRender();render();
+  toast((end?'出せるカードを読み終えました。':'')+'聞き流し '+o.heard+'枚'+(m?'・'+m+'分を学習時間に記録しました':''),false,4000);
+}
+function oxlHTML(o){
+  var c=DATA.ox.by[o.q[o.i]],sh=o.ph==='a'||o.ph==='n',ph=o.paused?'一時停止中':o.ph==='q'?'読んでいます':o.ph==='gap'?'考える時間（'+o.gap+'秒）':o.ph==='a'?'答えを読んでいます':'次のカードへ';
+  var h='<div class="p-top gut"><button class="icon" type="button" data-act="ox-close" aria-label="聞き流しを終える">×</button><span class="p-title">聞き流し<small>'+esc(oxSubName(o.sub))+'・答えずに聞くだけ（予定は変わりません）</small></span><span class="s-count">'+(o.i+1)+'<small>枚目</small></span></div>';
+  h+='<div class="p-scroll"><div class="p-body gut"><div class="s-meta"><span class="chip">'+esc(c&&SN[c.s]?SN[c.s].n:'')+'</span><span class="chip st'+(o.paused?'':' new')+'" id="oxlph">'+ph+'</span></div>';
+  if(c){h+=oxCardHTML(c);if(sh)h+=oxAnsHTML(c,true,true);}
+  h+='<p class="fine">読んでいる間は、画面を点けたままにします。画面を消すと読み上げが止まる端末があります。</p></div></div>';
+  h+='<div class="p-foot gut ox-lfoot"><div class="ox-lrow">'+(o.paused?'<button class="btn primary" type="button" data-act="oxl-resume">再開</button>':'<button class="btn primary" type="button" data-act="oxl-pause">一時停止</button>')
+   +'<button class="btn ghost" type="button" data-act="ox-close">停止</button></div><div class="ox-lrow"><button class="btn small ghost" type="button" data-act="tts-rate">速さ '+rateLabel()+'</button><button class="btn small ghost" type="button" data-act="oxl-gap">間 '+o.gap+'秒</button></div></div>';
+  return h;
+}
+
+/* ----- 読み上げ（共通） ----- */
+var TTS={ok:!!(window.speechSynthesis&&window.SpeechSynthesisUtterance),ja:null,voice:null,rate:1,mode:'',state:'',gen:0,u:null,wl:null,rd:null,mk:null};
+function ttsPref(){var o={r:1,gap:5};try{var j=JSON.parse(lsGet('-tts')||'{}');if(OX_RATES.indexOf(j.r)>=0)o.r=j.r;if(OX_GAPS.indexOf(j.gap)>=0)o.gap=j.gap;}catch(e){}return o;}
+function ttsPrefSet(k,v){var o=ttsPref();o[k]=v;lsSet('-tts',JSON.stringify(o));}
+TTS.rate=ttsPref().r;
+function ttsVoices(){
+  if(!TTS.ok)return;var vs=[];try{vs=window.speechSynthesis.getVoices()||[];}catch(e){}
+  if(!vs.length)return;   // まだ読み込んでいない端末がある（そのときは lang だけで読む）
+  var ja=vs.filter(function(v){return /^ja([-_]|$)/i.test(v.lang||'');}),was=TTS.ja;
+  TTS.ja=ja.length>0;TTS.voice=ja.filter(function(v){return v.localService;})[0]||ja[0]||null;
+  if(was!==TTS.ja){
+    if(TTS.ja===false&&TTS.mode){   // 声の一覧が後から届き、日本語の声がないと分かった：読んでいるものを止める（聞き流しは一時停止）
+      if(TTS.mode==='oxl'&&UI.ox&&UI.ox.mode==='listen')oxlPause();else{var m=TTS.mode;ttsStop();if(m==='ox1'&&UI.ox)oxRender();}
+      toast('この端末には日本語の読み上げの声がないため、読み上げを止めました',false,5000);
+    }
+    schedRender();if(UI.reader)rdTtsBar();
+  }
+}
+if(TTS.ok){ttsVoices();try{if(window.speechSynthesis.addEventListener)window.speechSynthesis.addEventListener('voiceschanged',ttsVoices);else window.speechSynthesis.onvoiceschanged=ttsVoices;}catch(e){}}
+function rateLabel(){return TTS.rate===1?'1.0':String(TTS.rate);}
+function ttsNorm(t){return String(t||'').replace(/[→⇒⇔]/g,'、').replace(/\s+/g,' ').trim();}
+function ttsSplit(t){   // 長い文は「。」（それでも長ければ「、」）で区切り、1回に読む長さを80〜100字に抑える（長いと途中で止まる端末がある）
+  t=ttsNorm(t);if(!t)return [];
+  var out=[],buf='';
+  t.replace(/([。！？])/g,'$1\n').split('\n').forEach(function(s){if(!s)return;if(buf&&(buf+s).length>80){out.push(buf);buf=s;}else buf+=s;});
+  if(buf)out.push(buf);
+  return out.reduce(function(a,s){while(s.length>100){var k=s.lastIndexOf('、',90);if(k<30)k=90;a.push(s.slice(0,k+1));s=s.slice(k+1);}if(s)a.push(s);return a;},[]);
+}
+function ttsSay(parts,cb){   // parts を順に読む。読み終えたら cb。止めたとき（ttsStop・ttsHush）は cb を呼ばない
+  var g=++TTS.gen,list=[],i=0;
+  parts.forEach(function(t){list=list.concat(ttsSplit(t));});
+  try{var ss=window.speechSynthesis;if(ss.speaking||ss.pending)ss.cancel();if(ss.paused)ss.resume();}catch(e){}
+  var next=function(){
+    if(g!==TTS.gen)return;
+    if(i>=list.length){TTS.u=null;if(cb)cb();return;}
+    var u=new window.SpeechSynthesisUtterance(list[i++]);u.lang='ja-JP';if(TTS.voice)u.voice=TTS.voice;u.rate=TTS.rate;
+    u.onend=function(){if(g===TTS.gen)setTimeout(next,0);};
+    u.onerror=function(e){if(g!==TTS.gen)return;var er=e&&e.error;if(er==='interrupted'||er==='canceled')return;if(er==='text-too-long'||er==='synthesis-failed'){setTimeout(next,0);return;}ttsFail(er);};
+    TTS.u=u;   // 読み終える前に消されないように持っておく
+    try{window.speechSynthesis.speak(u);}catch(e){ttsStop();toast('読み上げを始められませんでした');}
+  };
+  next();
+}
+function ttsFail(er){   // 読めなかった（声がない・許可がないなど）：止めて知らせる。聞き流しは一時停止にする
+  if(UI.ox&&UI.ox.mode==='listen'&&TTS.mode==='oxl')oxlPause();else{var m=TTS.mode;ttsStop();if(m==='ox1'&&UI.ox)oxRender();}
+  toast('読み上げできませんでした'+(er?'（'+er+'）':'')+'。端末の読み上げの設定を確かめてください',false,5000);
+}
+function ttsHush(){TTS.gen++;TTS.u=null;try{window.speechSynthesis.cancel();}catch(e){}}
+function ttsStop(){var m=TTS.mode;ttsHush();TTS.mode='';TTS.state='';TTS.rd=null;ttsMark(null);ttsWake(false);if(m==='rd')rdTtsBar();}
+function ttsMark(el){if(TTS.mk&&TTS.mk!==el)TTS.mk.classList.remove('tts-on');TTS.mk=el||null;if(el)el.classList.add('tts-on');}
+function ttsWake(on){
+  if(on){
+    if(TTS.wl||!navigator.wakeLock||!navigator.wakeLock.request)return;
+    navigator.wakeLock.request('screen').then(function(w){if(TTS.state!=='play'){w.release().catch(function(){});return;}if(TTS.wl&&TTS.wl!==w){w.release().catch(function(){});return;}TTS.wl=w;w.addEventListener('release',function(){if(TTS.wl===w)TTS.wl=null;});}).catch(function(){});
+  } else if(TTS.wl){var w=TTS.wl;TTS.wl=null;w.release().catch(function(){});}
+}
+document.addEventListener('visibilitychange',function(){   // 画面を戻したら、また点けたままにする。画面を消している間に読み上げが止められた端末では、読んでいた段落（カード）の頭から読み直す
+  if(document.visibilityState!=='visible'||TTS.state!=='play')return;
+  ttsWake(true);
+  var ss=window.speechSynthesis;try{if(ss.paused)ss.resume();}catch(e){}
+  var g=TTS.gen,u=TTS.u;if(!u)return;   // 間（考える時間）など、読んでいないときは何もしない
+  setTimeout(function(){
+    if(TTS.state!=='play'||TTS.gen!==g||TTS.u!==u)return;   // 読み進んでいる
+    try{if(ss.speaking||ss.pending)return;}catch(e){return;}
+    if(TTS.mode==='rd'){ttsHush();rdTtsGo();}
+    else if(TTS.mode==='oxl'&&UI.ox&&UI.ox.mode==='listen'&&(UI.ox.ph==='q'||UI.ox.ph==='a')){ttsHush();oxlGo();}
+    else if(TTS.mode==='ox1')oxSay(true);
+  },1500);
+});
+function ttsRate(){
+  var i=OX_RATES.indexOf(TTS.rate);TTS.rate=OX_RATES[(i+1)%OX_RATES.length];ttsPrefSet('r',TTS.rate);
+  if(TTS.state==='play'){   // 読んでいる途中なら、いまの所から新しい速さで読み直す
+    if(TTS.mode==='rd'){ttsHush();rdTtsGo();}
+    else if(TTS.mode==='oxl'&&UI.ox&&(UI.ox.ph==='q'||UI.ox.ph==='a')){ttsHush();oxlGo();}
+    else if(TTS.mode==='ox1')oxSay(true);
+  }
+  if(UI.ox)oxRender();rdTtsBar();
+}
+function oxSay(restart){
+  var o=UI.ox;if(!o||o.mode!=='card')return;
+  if(TTS.mode==='ox1'&&!restart){ttsStop();oxRender();return;}
+  if(TTS.ja===false){toast('この端末には日本語の読み上げの声がありません');return;}
+  var c=DATA.ox.by[o.q[o.i]];if(!c)return;
+  ttsStop();TTS.mode='ox1';TTS.state='play';ttsWake(true);oxRender();
+  ttsSay(oxSayParts(c,o.phase==='reveal'),function(){if(TTS.mode==='ox1'){ttsStop();oxRender();}});
+}
+
+/* ----- テキストの読み上げ ----- */
+function ttsBarRd(){return TTS.ok?'<div class="tts-bar gut" id="ttsbar" role="group" aria-label="読み上げ">'+ttsBarRdIn()+'</div>':'';}
+function ttsBarRdIn(){
+  if(TTS.ja===false)return '<span class="fine">この端末には日本語の読み上げの声がないため、読み上げは使えません。</span>';
+  var on=TTS.mode==='rd',st=on?TTS.state:'';
+  return (st==='play'?'<button class="btn small" type="button" data-act="tts-rd-pause">一時停止</button>':st==='pause'?'<button class="btn small primary" type="button" data-act="tts-rd-resume">再開</button>':'<button class="btn small primary" type="button" data-act="tts-rd-play">読み上げ</button>')
+   +(on?'<button class="btn small ghost" type="button" data-act="tts-rd-stop">停止</button>':'')
+   +'<button class="btn small ghost" type="button" data-act="tts-rate" aria-label="読む速さを変える">速さ '+rateLabel()+'</button>'
+   +'<span class="fine tts-note">'+(on?'画面を消すと止まる端末があります':'いま見ている所から読みます。画面を消すと止まる端末があります')+'</span>';
+}
+function rdTtsBar(){var e=document.getElementById('ttsbar');if(e)e.innerHTML=ttsBarRdIn();}
+function ttsRdReset(){if(TTS.mode==='rd')ttsStop();}   // テキストを描き直す（閉じる・章を移る）ときは止める
+function rdFigTable(lab){return /表(?:（[^）]*）)?(?:の例)?$/.test(lab||'');}
+function rdUnits(){   // 読む順の単位 {el：目立たせる要素, t：読む文, sec, b：節の中の要素の番号}
+  var root=$('#reader .p-body'),U=[];if(!root)return U;
+  root.querySelectorAll('.tx-sec').forEach(function(sec){
+    var bl=secBlocks(sec),sid=sec.dataset.id;
+    bl.forEach(function(b,bi){
+      var add=function(el,t){t=ttsNorm(t);if(t)U.push({el:el,t:t,sec:sid,b:bi});},tag=b.tagName,cls=b.classList;
+      if(tag==='UL'||tag==='OL'){Array.prototype.forEach.call(b.children,function(li){add(li,li.textContent);});return;}
+      if(tag==='FIGURE'){   // 図は中身を読まない：説明の一文（【図】）か題（aria-label）。表は題だけ
+        var sv=b.querySelector('svg'),lab=sv?(sv.getAttribute('aria-label')||((sv.querySelector('title')||{}).textContent)||''):'',nx=bl[bi+1],cap=nx&&nx.classList.contains('tx-figcap')?nx.textContent:'';
+        if(rdFigTable(lab))add(b,'表：'+lab);else if(cap||lab)add(b,'図：'+(cap||lab));
+        return;
+      }
+      if(cls.contains('tx-figcap')){var pv=bl[bi-1];if(!pv||pv.tagName!=='FIGURE')add(b,'図：'+b.textContent);return;}   // 図のすぐあとの説明は、図のところで読んだ
+      if(cls.contains('tx-point')||cls.contains('tx-trap')||cls.contains('tx-case')){var lb=b.querySelector('b'),sp=b.querySelector('span');add(b,(lb?lb.textContent+'。':'')+(sp?sp.textContent:b.textContent));return;}
+      if(tag==='PRE'){add(b,b.textContent.replace(/\n/g,'、'));return;}
+      add(b,b.textContent);
+    });
+  });
+  return U;
+}
+function rdTtsPlay(){
+  if(!UI.reader||!TTS.ok)return;
+  if(TTS.ja===false){toast('この端末には日本語の読み上げの声がありません');return;}
+  var U=rdUnits();if(!U.length)return;
+  var p=rdPos(),i=0;if(p){for(var k=0;k<U.length;k++){if(U[k].sec===p.sec&&U[k].b>=p.b){i=k;break;}}}
+  ttsStop();TTS.mode='rd';TTS.state='play';TTS.rd={U:U,i:i};ttsWake(true);rdTtsBar();rdTtsGo();
+}
+function rdTtsGo(){
+  var R=TTS.rd;if(TTS.mode!=='rd'||TTS.state!=='play'||!R)return;
+  if(R.i>=R.U.length){ttsStop();toast('この章の終わりまで読みました');return;}
+  var u=R.U[R.i];if(!u.el.isConnected){ttsStop();return;}
+  ttsMark(u.el);rtAct();   // 聞いている間は、テキストを読んだ時間の「操作なし」に数えない
+  var sc=rdScroll();if(sc){var rr=u.el.getBoundingClientRect(),sr=sc.getBoundingClientRect();if(rr.top<sr.top+8||rr.bottom>sr.bottom-8)rdScrollTo(u.el,72);}
+  ttsSay([u.t],function(){if(TTS.mode!=='rd'||TTS.rd!==R||TTS.state!=='play')return;R.i++;rdTtsGo();});
+}
+function rdTtsPause(){if(TTS.mode!=='rd'||TTS.state!=='play')return;ttsHush();TTS.state='pause';ttsWake(false);rdTtsBar();}
+function rdTtsResume(){if(TTS.mode!=='rd'||TTS.state!=='pause')return;TTS.state='play';ttsWake(true);rdTtsBar();rdTtsGo();}
+
+/* ----- 操作 ----- */
+document.addEventListener('click',function(ev){
+  var b=ev.target.closest('[data-act]');if(!b||b.disabled)return;
+  var a=b.dataset.act,o=UI.ox;
+  if(!/^(ox|g5|tts)-|^oxl-/.test(a))return;
+  switch(a){
+    case 'g5-go':g5Start();break;
+    case 'g5-again':UI.ox=null;UI.g5=null;oxRender();g5Start();break;
+    case 'ox-go':oxStart({lim:Number(b.dataset.n)||0});break;
+    case 'ox-listen':oxlStart();break;
+    case 'ox-ans':oxAnswer(b.dataset.v==='1');break;
+    case 'ox-next':oxNext();break;
+    case 'ox-close':oxClose();break;
+    case 'ox-done':UI.ox=null;UI.g5=null;oxRender();render();break;
+    case 'ox-more':{var sb=o&&o.sub,lm=o&&o.lim;UI.ox=null;oxRender();oxStart({sub:sb,lim:lm==null?10:lm||10});render();break;}
+    case 'ox-say':oxSay();break;
+    case 'ox-text':{if(!o||o.mode!=='card')break;var c=DATA.ox.by[o.q[o.i]];if(!c||!hasText(c.s,c.t))break;if(TTS.mode==='ox1'){ttsStop();oxRender();}openText(c.s,null,c.t,4,c.q);break;}
+    case 'ox-x':{if(!o||o.mode!=='card'||o.phase!=='reveal')break;var xid=o.q[o.i],xr=OXS.c[xid]||{};OXS.c[xid]=Object.assign({},xr,{x:1,at:Date.now()});oxSave();toast('このカードを外しました。「学習」タブの○×カードから戻せます',false,4000);oxNext();break;}
+    case 'ox-unx':{var uid0=b.dataset.id,ur=OXS.c[uid0];if(!ur)break;var nr=Object.assign({},ur,{at:Date.now()});delete nr.x;OXS.c[uid0]=nr;oxSave();toast('カードを戻しました');render();break;}
+    case 'oxl-pause':oxlPause();break;
+    case 'oxl-resume':oxlResume();break;
+    case 'oxl-gap':{if(!o||o.mode!=='listen')break;o.gap=OX_GAPS[(OX_GAPS.indexOf(o.gap)+1)%OX_GAPS.length];ttsPrefSet('gap',o.gap);oxRender();break;}
+    case 'tts-rate':ttsRate();break;
+    case 'tts-rd-play':rdTtsPlay();break;
+    case 'tts-rd-pause':rdTtsPause();break;
+    case 'tts-rd-resume':rdTtsResume();break;
+    case 'tts-rd-stop':ttsStop();break;
+  }
+});
+document.addEventListener('change',function(ev){var t=ev.target;if(!t||!t.hasAttribute||!t.hasAttribute('data-oxsub'))return;var v=t.value;UI.oxSub=v==='all'||SN[v]?v:'all';lsSet(OX_SUBK,UI.oxSub);render();});
+document.addEventListener('keydown',function(ev){
+  var o=UI.ox;if(!o||o.mode!=='card'||$('#oxp').hidden||(UI.reader&&!$('#reader').hidden))return;
+  if(ev.target.closest&&ev.target.closest('input,select,textarea'))return;
+  var k=ev.key;
+  if(o.phase==='answer'){if(k==='o'||k==='O'||k==='ArrowRight'){ev.preventDefault();oxAnswer(true);}else if(k==='x'||k==='X'||k==='ArrowLeft'){ev.preventDefault();oxAnswer(false);}}
+  else if(o.phase==='reveal'&&k==='Enter'){ev.preventDefault();oxNext();}
+});
+// 左右に払う：右＝○ 正しい、左＝× 誤り（答えたあとは、どちらでも次へ）
+var OXD=null;
+document.addEventListener('pointerdown',function(ev){
+  var o=UI.ox,cd=ev.target.closest&&ev.target.closest('#oxcard');
+  if(!cd||!o||o.mode!=='card'||o.phase==='done'||(ev.button&&ev.button>0))return;
+  OXD={x:ev.clientX,y:ev.clientY,id:ev.pointerId,el:cd,dx:0,on:false};
+});
+document.addEventListener('pointermove',function(ev){
+  var d=OXD;if(!d||ev.pointerId!==d.id)return;
+  var dx=ev.clientX-d.x,dy=ev.clientY-d.y;
+  if(!d.on){if(Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.3){d.on=true;d.el.classList.add('drag');}else{if(Math.abs(dy)>12)OXD=null;return;}}
+  d.dx=dx;d.el.style.transform='translateX('+dx+'px) rotate('+(dx/30).toFixed(2)+'deg)';
+  var ans=UI.ox&&UI.ox.phase==='answer',so=d.el.querySelector('.ox-stamp.o'),sx=d.el.querySelector('.ox-stamp.x');
+  if(so)so.style.opacity=ans?String(cl(dx/90,0,1)):'0';if(sx)sx.style.opacity=ans?String(cl(-dx/90,0,1)):'0';
+});
+function oxDragEnd(ev){
+  var d=OXD;if(!d||(ev&&ev.pointerId!==d.id))return;OXD=null;if(!d.on)return;
+  d.el.classList.remove('drag');
+  if(ev.type!=='pointercancel'&&Math.abs(d.dx)>=80){var o=UI.ox;if(o&&o.phase==='answer'){oxAnswer(d.dx>0);return;}if(o&&o.phase==='reveal'){oxNext();return;}}
+  d.el.style.transform='';d.el.querySelectorAll('.ox-stamp').forEach(function(s){s.style.opacity='0';});
+}
+document.addEventListener('pointerup',oxDragEnd);
+document.addEventListener('pointercancel',oxDragEnd);
 
 /* ---------- 端末間の同期（Firebase：Google ログイン＋Firestore） ---------- */
 // 記録の合わせ方
@@ -3471,6 +3984,33 @@ function sync2(M,u,dv){
     var mg=merge2(mine,R);tx.set(ref,{v:1,j:JSON.stringify(mg),at:Date.now(),dev:dv});return mg;});
   }).then(function(mg){put2(merge2(sync2Part(ST2),mg));try{localStorage.setItem('shindan2',JSON.stringify(ST2));}catch(e){}});   // 同期の途中で書いた分も残す
 }
+/* ---------- ○×カードの記録（ox） ----------
+   保存先：この端末の localStorage「shindan1-ox」（OXS.c＝{カードのid: {lv,due,n,k,ok,at,x}}）。演習の記録（ST）とは別に置き、演習の正答率・論点の推移・弱点の補強・進み具合には入れない
+     lv：間隔の段（OX_IV の番号。正解で1つ上がる。間違えると -1）、due：次に出す時刻、n・k：答えた数・正解の数、ok：前回の正誤（1/0）、at：最後に答えた（外した・戻した）時刻、x：1＝外した
+   同期：users/{uid}/sync/ox（j に {c:…} の JSON）。カードごとに、変えた時刻（at）が新しいほうを残す（外した記録も at で残るので、ほかの端末で戻らない）。
+     1次の記録を「クラウドの記録にする」を選んだときも、○×カードは合わせる（回数を足さないので二重に数えない） */
+var OX_KEY=STORE+'-ox',OXS={v:1,c:{}},oxSaveT=0;
+try{(function(){var j=localStorage.getItem(OX_KEY);if(j){var o=JSON.parse(j);if(o&&o.c&&typeof o.c==='object')OXS={v:1,c:o.c};}})();}catch(e){}
+function oxSave(){clearTimeout(oxSaveT);oxSaveT=setTimeout(oxSaveNow,250);if(SYNC&&SYNC.user)syncSoon();}
+function oxSaveNow(){clearTimeout(oxSaveT);try{localStorage.setItem(OX_KEY,JSON.stringify(OXS));}catch(e){toast('保存できませんでした。空き容量を確認してください');}}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')oxSaveNow();});
+window.addEventListener('pagehide',oxSaveNow);
+function oxPart(S){S=S||{};return JSON.parse(JSON.stringify({c:S.c||{}}));}
+function mergeOx(L,R){
+  L=oxPart(L);if(!R)return L;R=oxPart(R);
+  var o={c:{}};
+  Object.keys(L.c).concat(Object.keys(R.c)).forEach(function(k){if(o.c.hasOwnProperty(k))return;var a=L.c[k],b=R.c[k];
+    o.c[k]=!a?b:!b?a:((b.at||0)>(a.at||0)||((b.at||0)===(a.at||0)&&(b.n||0)>(a.n||0)))?b:a;});
+  return o;
+}
+function putOx(mg){OXS={v:1,c:(mg&&mg.c)||{}};}
+function syncOx(M,u,dv){
+  var F=M.F,ref=F.doc(M.db,'users',u.uid,'sync','ox'),mine=oxPart(OXS);
+  return F.runTransaction(M.db,function(tx){return tx.get(ref).then(function(s){
+    var R=null;if(s.exists()){try{R=JSON.parse(s.data().j||'null');}catch(e){R=null;}}
+    var mg=mergeOx(mine,R);tx.set(ref,{v:1,j:JSON.stringify(mg),at:Date.now(),dev:dv});return mg;});
+  }).then(function(mg){putOx(mergeOx(oxPart(OXS),mg));oxSaveNow();});   // 同期の途中で答えた分も残す
+}
 function fbLoad(){
   if(SYNC.mod)return Promise.resolve(SYNC.mod);
   if(SYNC.loading)return SYNC.loading;
@@ -3515,7 +4055,7 @@ function syncNow(mode){
     }).then(function(){return F.getDocs(F.collection(M.db,'users',u.uid,'days'));}).then(function(qs){
       var X={};qs.forEach(function(d){if(d.id===dv)return;try{X[d.id]=JSON.parse(d.data().j||'{}')||{};}catch(e){}});
       ST.daysX=X;SYNC.ask=null;SYNC.last=Date.now();lsSet('-synced',u.uid);lsSet('-last',String(SYNC.last));saveNow();
-      return sync2(M,u,dv).catch(function(e){SYNC.err='2次の記録だけ同期できませんでした。'+syncErr(e);});   // 1次の記録の同期は済んでいる
+      return sync2(M,u,dv).catch(function(e){SYNC.err='2次の記録だけ同期できませんでした。'+syncErr(e);}).then(function(){return syncOx(M,u,dv).catch(function(e){SYNC.err='○×カードの記録だけ同期できませんでした。'+syncErr(e);});});   // 1次の記録の同期は済んでいる
     });
   }).catch(function(e){SYNC.err=syncErr(e);}).then(function(){
     SYNC.busy=false;schedRender();if(SYNC.again){SYNC.again=false;syncSoon(2000);}
@@ -3534,7 +4074,7 @@ function viewSync(){
   var u=SYNC.user,h='<section class="sec"><div class="sec-h"><span>端末間の同期</span></div>';
   if(!SYNC.mod&&!SYNC.loading&&navigator.onLine!==false)fbLoad().then(schedRender,function(){});
   if(!u){
-    h+='<p class="fine">Google でログインすると、スマホとパソコンで学習記録（演習・過去問・模擬試験の結果、学習時間、設定、2次の答案と採点の結果）がそろいます。記録は、あなたの Google アカウントだけが読み書きできる場所（Firebase）に保存されます。</p>'
+    h+='<p class="fine">Google でログインすると、スマホとパソコンで学習記録（演習・○×カード・過去問・模擬試験の結果、学習時間、設定、2次の答案と採点の結果）がそろいます。記録は、あなたの Google アカウントだけが読み書きできる場所（Firebase）に保存されます。</p>'
      +'<div class="row-act"><button class="btn small primary" type="button" data-act="sync-login">Google でログインして同期</button></div>';
   }else{
     var last=SYNC.last||Number(lsGet('-last'))||0;
