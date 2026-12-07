@@ -498,6 +498,260 @@
      "e": "・**題意**：今後、1件の数量がさらに小さくなる（段取りの回数が増える）ことを見越した、製織工程の段取りの改善。\n・**組み立て**：①データの作成と糸の準備は、織機を止めてから行っている（第4段落）→前の注文を織っている間に済ませる（内段取りを外段取りに移す）。②段取りの時間が担当者によって60〜120分とばらつく（第4段落）→手順をそろえて標準化する。③効果：段取りが短くなれば、小さな注文もためずに織れて、待ちの時間が減る。\n・**別の答え方**：「図柄のデータを受注の時点で作っておく」「速い担当者のやり方を手順書にして教える」。\n【ひっかけ注意】「注文をためて段取りの回数を減らす」は今のやり方で、数量が小さくなるほど待ちが長くなる（設問の「今後」と逆の向き）。「織機を増やす」は社長の考え（第6段落）に反する。\n【試験のポイント】段取りの改善は、①内段取りを外段取りに移す、②残る内段取りを短くする（手順の標準化・道具）、③短くなった分で小ロットに分けて作る、の順に考える。\n【2次】j3.prod.flow|ボトルネック・段取りと納期\n【1次】unei.1.2.1|JITシステム（平準化・かんばん方式）\n【1次】unei.1.3.1|作業管理（標準作業・標準時間・多能工化）"
     }
    ]
+  },
+  {
+   "id": "ex1-03",
+   "jirei": 1,
+   "title": "事例Ⅰ 短い演習3：ビル管理会社A社（3問・60点）",
+   "yoken": "A社は、地方都市X市で、オフィスビルや商業施設、病院などの清掃と設備の点検を請け負うビル管理会社である。創業は45年前で、現在の社長は2代目である。従業員は正社員40名とパート従業員約160名で、清掃部、設備部、営業部、総務部の4部からなる。\n\n清掃部では、契約先ごとに正社員の班長1名がパート従業員をまとめ、毎日の清掃を行っている。班長の多くはパート従業員から正社員になった人で、勤続は20年を超える。清掃の手順や道具の使い方は、昔から契約先ごとに班長が決め、口頭で伝えている。班長が集まる会議は年に1回である。\n\nA社は8年前に初めて病院の清掃を受注し、その後、病院との契約は年々増えて、今では売上の3割を占める。病院の契約先からは、5年ほど前から、院内の感染を防ぐための清掃の手順を文書で示すよう求められることが増えた。\n\n2年前、A社は、病院の清掃を専門に請け負う会社で清掃の手順書と新人の研修の仕組みを作ってきたB氏を中途採用し、清掃部の課長に就けた。B氏は手順書と作業後の点検表を作り、班長に使うよう求めたが、多くの班長は「契約先ごとに求められることが違う」と言い、使っていない。社長は、手順書と点検表の扱いをB氏に任せている。\n\nパート従業員の約7割は60歳以上で、求人を出しても応募は少ない。時給は地域の同業とほぼ同じである。新しく入ったパート従業員は、初日から配属先の現場に入り、自らも清掃を受け持つ班長について作業を覚える。昨年採用した30名のうち12名は、3か月以内に辞めた。\n\n昨年、A社は、ある病院との契約の更新の際に清掃の手順を文書で示せず、契約を他社に移された。社長は、今後も病院との契約を増やしたいと考えている。",
+   "questions": [
+    {
+     "no": 1,
+     "q": "A社が2年前にB氏を中途採用し、清掃部の課長に就けた理由として考えられることを、80字以内で述べよ。",
+     "limit": 80,
+     "count": 1,
+     "model": [
+      "病院との契約が年々増え、感染を防ぐ手順を文書で示す要望が増えたが、手順は班長ごとに口頭だったため、病院清掃で手順書を作った人に清掃部の手順をそろえさせるため。"
+     ],
+     "points": [
+      "病院との契約が年々増えた",
+      "手順を文書で示す要望が増えた",
+      "手順は班長ごとに口頭だった",
+      "病院清掃で手順書を作った人材",
+      "清掃部の手順をそろえる"
+     ],
+     "w": [
+      3,
+      5,
+      5,
+      4,
+      3
+     ],
+     "score": 20,
+     "aim": "A社が2年前にB氏を中途採用し、清掃部の課長に就けた理由を、その時点までの与件の事実から推し量る力をみる。",
+     "e": "・**題意**：2年前にB氏を中途採用し、清掃部の課長に就けた理由を答える。2年前までにあった事実だけを使い、文末は「〜ため」で結ぶ。\n・**組み立て**：①外部の変化（第3段落：8年前から病院との契約が年々増え、5年ほど前から、感染を防ぐ清掃の手順を文書で示すよう求められることが増えた）→②A社の弱み（第2段落：手順は昔から契約先ごとに班長が決め、口頭で伝えている）→③B氏の経験（第4段落：病院の清掃の会社で、手順書と新人の研修の仕組みを作ってきた）→④課長に就けたのは、班長ごとに違う手順を清掃部全体でそろえる立場に置くため。\n**時点で仕分ける**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 354\" role=\"img\" aria-label=\"2年前の判断の理由に使う事実\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"36.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">時点</text><text x=\"180.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"324.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第1問</text><text x=\"6\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">昔から</text><text x=\"78\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">手順は契約先ごとに班長が決め、</text><text x=\"78\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">口頭で伝える（第2段落）</text><text x=\"324.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"83.3\" font-size=\"11\" style=\"fill:currentColor\">8年前〜</text><text x=\"78\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">病院の清掃を受注し、</text><text x=\"78\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">病院との契約が年々増える（第3段落）</text><text x=\"324.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"120.7\" font-size=\"11\" style=\"fill:currentColor\">5年ほど</text><text x=\"6\" y=\"135.9\" font-size=\"11\" style=\"fill:currentColor\">前〜</text><text x=\"78\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">病院から、感染を防ぐ清掃の手順を</text><text x=\"78\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">文書で示すよう求められることが増える</text><text x=\"78\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">（第3段落）</text><text x=\"324.0\" y=\"128.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">2年前</text><text x=\"78\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">手順書と新人の研修の仕組みを</text><text x=\"78\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">作ってきたB氏を中途採用し、</text><text x=\"78\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">課長に（第4段落）</text><text x=\"324.0\" y=\"180.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">問われる</text><path d=\"M1 203.2L359 203.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"225.9\" font-size=\"11\" style=\"fill:currentColor\">その後</text><text x=\"78\" y=\"218.3\" font-size=\"11\" style=\"fill:currentColor\">多くの班長が、B氏の手順書と</text><text x=\"78\" y=\"233.5\" font-size=\"11\" style=\"fill:currentColor\">点検表を使わない（第4段落）</text><text x=\"324.0\" y=\"225.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">時点が後</text><path d=\"M1 240.6L359 240.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"263.3\" font-size=\"11\" style=\"fill:currentColor\">昨年</text><text x=\"78\" y=\"255.7\" font-size=\"11\" style=\"fill:currentColor\">採用したパート従業員30名のうち</text><text x=\"78\" y=\"270.9\" font-size=\"11\" style=\"fill:currentColor\">12名が、3か月以内に辞める（第5段落）</text><text x=\"324.0\" y=\"263.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">時点が後</text><path d=\"M1 278.0L359 278.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"300.7\" font-size=\"11\" style=\"fill:currentColor\">昨年</text><text x=\"78\" y=\"293.1\" font-size=\"11\" style=\"fill:currentColor\">病院との契約の更新で手順を文書で</text><text x=\"78\" y=\"308.3\" font-size=\"11\" style=\"fill:currentColor\">示せず、他社に移される（第6段落）</text><text x=\"324.0\" y=\"300.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">時点が後</text><path d=\"M1 315.4L359 315.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"338.1\" font-size=\"11\" style=\"fill:currentColor\">今</text><text x=\"78\" y=\"330.5\" font-size=\"11\" style=\"fill:currentColor\">病院との契約が売上の3割</text><text x=\"78\" y=\"345.7\" font-size=\"11\" style=\"fill:currentColor\">（第3段落）。2年前の割合は与件にない</text><text x=\"324.0\" y=\"338.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">数字は今</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M72 0L72 351.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M288 0L288 351.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"351.8\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の事実を時点の順に並べ、2年前の判断の理由に使える事実と、後に起きた事実を分けた。\n・**別の答え方**：B氏の経験から「新人の研修の仕組みを整えるため」を添えてもよい。ただし、パート従業員が辞めた数（第5段落）は昨年の採用の結果なので、2年前の理由にはしない。\n【ひっかけ注意】昨年、病院との契約を他社に移された（第6段落）のは、B氏の採用より後の出来事で、理由にならない（第2問で使う）。病院との契約が売上の3割という数字は今のもので、2年前の割合は与件にない。「3割に増えたため」とは書かず、「年々増え」と書く。\n【試験のポイント】過去の判断の理由を問う設問は、判断した時点を確かめ、その時点までの外部の変化と社内の弱みを結ぶ。課長に就けたような登用の理由は、その人に何をさせたかったかまで書く。\n【2次】j1.ans.reason|過去の判断を問う設問の答え方\n【2次】j1.hr.staffing|採用・配置と定着\n【1次】kigyo.2.8.2|雇用管理（採用・配置・人事異動・資格制度）"
+    },
+    {
+     "no": 2,
+     "q": "B氏が作った手順書と点検表を清掃部で使うようにするために、A社はどのように進めるべきか。100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "社長が自ら班長に、病院との契約を移された経緯と、手順を文書で示す必要を説明する。会議を毎月開き、契約先ごとの違いを班長と一緒に手順書と点検表に加え、使った結果を会議で確かめて定着させる。"
+     ],
+     "points": [
+      "社長が自ら班長に説明",
+      "契約を移された経緯と文書の手順の必要を伝える",
+      "会議を毎月開く",
+      "契約先ごとの違いを班長と一緒に加える",
+      "使った結果を会議で確かめ定着させる"
+     ],
+     "w": [
+      5,
+      4,
+      3,
+      5,
+      3
+     ],
+     "score": 20,
+     "aim": "B氏が作った手順書と点検表を清掃部で使うようにする進め方を、与件の事実に基づいて助言する力をみる。",
+     "e": "・**題意**：B氏が作った手順書と点検表を、清掃部で使うようにする進め方を答える。誰が、何を、どの順で行うかを書く。\n・**組み立て**：①使われていない理由（第4段落：班長は「契約先ごとに求められることが違う」と言う。社長はB氏に任せている）と、班長の立場（第2段落：班長の多くは勤続20年を超え、手順を自ら決めて口頭で伝えてきた。会議は年に1回）をつかむ。→②変える必要を示す：社長が自ら、昨年病院との契約を移された経緯（第6段落）を伝え、手順を文書で示す必要を説明する。→③班長の言い分を生かす：会議を増やし、契約先ごとの違いを班長と一緒に手順書と点検表に加える。→④使った結果を会議で確かめ、清掃部のやり方として定着させる。\n**変革の3つの段階に当てはめる**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 178\" role=\"img\" aria-label=\"変革の3段階に当てはめる\" font-size=\"12\"><rect x=\"2.0\" y=\"2\" width=\"167.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"85.5\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">今</text><text x=\"85.5\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">手順は班長が決めて</text><text x=\"85.5\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">口頭で伝える。</text><text x=\"85.5\" y=\"65.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">手順書と点検表は使われない</text><rect x=\"191.0\" y=\"2\" width=\"167.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"274.5\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">解凍</text><text x=\"274.5\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">社長が自ら、契約を移された</text><text x=\"274.5\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">経緯と、手順を文書で</text><text x=\"274.5\" y=\"65.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">示す必要を班長に説明</text><rect x=\"2.0\" y=\"102\" width=\"167.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"85.5\" y=\"120.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">変化</text><text x=\"85.5\" y=\"135.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">毎月の会議で、契約先ごとの</text><text x=\"85.5\" y=\"150.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">違いを班長と一緒に</text><text x=\"85.5\" y=\"165.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">手順書と点検表に加える</text><rect x=\"191.0\" y=\"102\" width=\"167.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"274.5\" y=\"120.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">再凍結</text><text x=\"274.5\" y=\"135.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">使った結果を会議で確かめ、</text><text x=\"274.5\" y=\"150.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">清掃部のやり</text><text x=\"274.5\" y=\"165.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">方として定着させる</text><path d=\"M171.0 39.0 L189.0 39.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M189.0 39.0L183.5 41.4L183.5 36.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M274.5 77 L274.5 89.0 L85.5 89.0 L85.5 100\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M85.5 100L83.1 94.5L87.9 94.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M171.0 139.0 L189.0 139.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M189.0 139.0L183.5 141.4L183.5 136.6Z\" style=\"fill:currentColor;stroke:none\"/></svg>\n【図】解答例の進め方を、レヴィンの3段階（解凍・変化・再凍結）に当てはめた。\n・**別の答え方**：「病院の現場の班長から使い始め、うまくいった例を会議で他の班長に伝える」と、小さく始めて広げる進め方でもよい。\n【ひっかけ注意】「使わない班長を評価で下げる」「B氏の権限を強めて使わせる」は、与件に根拠がなく、班長の言い分（契約先ごとの違い）にも応えていない。パート従業員の研修は第3問の範囲。\n【試験のポイント】変革の進め方は、変える必要の共有（解凍）→当事者の参加（変化）→仕組みでの定着（再凍結）の順で書く。抵抗する側の言い分を、施策の中に取り込む。\n【2次】j1.org.culture|組織文化と組織の変革\n【1次】kigyo.2.7.1|変革の段階\n【1次】kigyo.2.3.3|組織文化の変革"
+    },
+    {
+     "no": 3,
+     "q": "パート従業員の定着を高めるために、A社は、求人の方法以外にどのような取組みを行うべきか。100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "B氏の研修の経験を生かし、現場に出る前に手順書で道具の使い方と手順を教える研修を行う。班長とは別に相談できる先輩を付け、1か月後と3か月後に面談して不安を聞き、早く辞める人を減らす。"
+     ],
+     "points": [
+      "現場に出る前の研修",
+      "手順書で教え方をそろえる",
+      "班長とは別の相談相手",
+      "入社後の面談で不安を聞く",
+      "3か月以内の離職を減らす"
+     ],
+     "w": [
+      6,
+      4,
+      3,
+      3,
+      4
+     ],
+     "score": 20,
+     "aim": "パート従業員の定着を高める取組みを、求人の方法以外で、与件の事実に基づいて助言する力をみる。",
+     "e": "・**題意**：パート従業員の定着を高める取組みを、求人の方法以外で答える。\n・**組み立て**：①今の受け入れ（第5段落：初日から配属先の現場に入り、自らも清掃を受け持つ班長について作業を覚える）→②結果（昨年採用した30名のうち12名が、3か月以内に辞めた）→③使える資源（第4段落：B氏は新人の研修の仕組みを作ってきた。手順書もある）→④入社してすぐの研修で、教え方を手順書でそろえる（第2問で班長と一緒に契約先ごとの違いを加えた手順書を使えば、研修と現場のやり方が食い違わない）。班長は自らも清掃を受け持つので、新人の相談に乗る余裕は少ないとみて、班長とは別の相談相手と面談を設け、早い時期の離職を防ぐ。\n・**与件から推す要素**：辞めた理由は与件にない。相談相手と面談（1か月後と3か月後）は、上の事実から推した施策なので、配分を軽くした（各3点）。\n・**別の答え方**：「班長が新人に教える時間を、勤務の中に設ける」。班長は自らも清掃を受け持ちながら教えている（第5段落）ことと結べる。\n・**法令の注意**：参加することが業務上義務づけられている研修の時間は、労働時間に当たる（厚生労働省「労働時間の適正な把握のために使用者が講ずべき措置に関するガイドライン」）。研修の時間にも賃金を払う。\n【ひっかけ注意】時給は地域の同業とほぼ同じ（第5段落）なので、「時給を上げる」は与件から結べない。求人の出し方や、求人の段階で仕事のよい面も悪い面も伝える工夫（RJP）は、設問が除く「求人の方法」に入る。60歳以上が多いこと（第5段落）は、研修の進め方に配慮する材料にはなるが、それだけでは施策にならない。\n【試験のポイント】定着の設問は、辞めた時期（ここでは3か月以内）に目を向け、入社してすぐの受け入れ（研修・相談・面談）を書く。\n【2次】j1.hr.staffing|採用・配置と定着\n【1次】kigyo.2.8.4|人材育成（能力開発・キャリア開発・メンタリング）\n【1次】kigyo.2.8.5|労働条件管理（労働時間・安全・衛生）"
+    }
+   ]
+  },
+  {
+   "id": "ex2-03",
+   "jirei": 2,
+   "title": "事例Ⅱ 短い演習3：駅前通りの金物店B社（3問・60点）",
+   "yoken": "B社は、人口約15万人のY市の駅前通りにある金物店で、創業70年になる。従業員は、3代目の店主（55歳）とその妻、パート1名である。約100㎡の売場で、包丁や鍋などの調理道具、大工道具、洗剤や電球などの日用の雑貨を扱っている。\n\n店主は包丁の研ぎの腕に定評があり、店の奥の作業場で研ぎを受けている。研ぎを頼む客は、昔からの常連客と、駅前通りの飲食店の料理人が多い。店主は刃物の職人から手作りの包丁を直接仕入れており、研ぎを待つ客と手入れの方法を話すうちに、1本1万円を超える包丁が売れることもある。料理人からは、業務用の鍋や道具の取り寄せを頼まれることがある。\n\n10年前に郊外にホームセンターが開店してから、B社の売上は3割減った。売場の4割を占める日用の雑貨は、同じ商品でもB社の値段がホームセンターより2割ほど高く、売上はこの10年で半分になった。大工道具は市内の大工が主な客だが、大工の数は年々減っている。B社の客の多くは60歳以上で、20〜30代の客はほとんどいない。\n\n駅前通りでは空き店舗が増える一方、この3年で、若い店主が営む飲食店が4軒開き、どの店もB社に研ぎを頼んでいる。駅の近くにある料理教室には、20〜30代の生徒が多く通っている。\n\nB社はウェブサイトを持たず、商品や研ぎの案内は店頭だけで行っている。遠方に引っ越した常連客に頼まれ、宅配便で包丁を受け取って研ぎ、送り返したことが何度かある。\n\n店主は、品揃えを見直すとともに、新たな顧客を増やしたいと考えている。",
+   "questions": [
+    {
+     "no": 1,
+     "q": "B社は、売場の品揃えを見直すことにした。どのような見直しを行うべきか。理由とともに80字以内で助言せよ。",
+     "limit": 80,
+     "count": 1,
+     "model": [
+      "ホームセンターより2割ほど高い日用の雑貨を減らし、職人の包丁と業務用の調理道具を広げる。研ぎと手入れの説明で、1万円を超える包丁も売れることがあるため。"
+     ],
+     "points": [
+      "ホームセンターより高い日用の雑貨を減らす",
+      "職人の包丁を広げる",
+      "業務用の調理道具を広げる",
+      "研ぎと手入れの説明で高い包丁も売れる"
+     ],
+     "w": [
+      6,
+      5,
+      3,
+      6
+     ],
+     "score": 20,
+     "aim": "売場の品揃えの見直しを、理由とともに、与件の事実に基づいて助言する力をみる。",
+     "e": "・**題意**：売場の品揃えの見直しを、理由とともに答える。何を減らし、何を広げるかと、その理由を書く。\n・**組み立て**：①減らすもの（第3段落：日用の雑貨は売場の4割を占めるが、同じ商品でもB社の値段がホームセンターより2割ほど高く、売上はこの10年で半分）→②広げるもの（第2段落：職人の手作りの包丁は、研ぎを待つ客と手入れの方法を話すうちに、1本1万円を超えても売れることがある。料理人から業務用の鍋や道具の取り寄せを頼まれる）→③理由：研ぎの腕と手入れの説明で、価格に見合う価値を伝えられる。ホームセンターと価格で競わずに済む。\n・**別の答え方**：「空いた売場で、研ぎを待つ客に包丁を見てもらう」と、売場の使い方まで書いてもよい。\n【ひっかけ注意】日用の雑貨の値段を下げてホームセンターに対抗するのは、同じ商品での価格の勝負になり、B社の強み（研ぎの腕・職人の包丁）を生かさない。大工道具は「大工の数は年々減っている」（第3段落）とあるが、B社の大工道具の売上の動きは与件にない。「大工道具をやめる」とまで書くのは与件より強い。\n【試験のポイント】品揃えの設問は、競合と同じ物は減らし、強みと結びつく物を深くする（品揃えの幅と深さ）。理由には、競合との違いと自社の強みを書く。\n【2次】j2.mix.product|商品・サービス（何を）\n【2次】j2.mix.price|価格と販路\n【1次】kigyo.3.2.1|企業の競争市場戦略"
+    },
+    {
+     "no": 2,
+     "q": "B社は、地域の他の事業者と協業して、これまで店に来ていなかった顧客を獲得したいと考えている。誰と、どのような協業を行うべきか。100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "駅の近くの料理教室と協業し、教室で包丁の選び方と手入れの講座を開き、生徒の包丁の研ぎを引き受ける。客にほとんどいない20〜30代の生徒に研ぎの腕と職人の包丁を知ってもらい、来店と購買につなげる。"
+     ],
+     "points": [
+      "誰と：駅の近くの料理教室",
+      "包丁の選び方と手入れの講座",
+      "生徒の包丁の研ぎを引き受ける",
+      "20〜30代の生徒を新たな客にする",
+      "来店と購買につなげる"
+     ],
+     "w": [
+      5,
+      4,
+      4,
+      4,
+      3
+     ],
+     "score": 20,
+     "aim": "地域の他の事業者との協業で、これまで店に来ていなかった顧客を獲得するための相手と中身を、与件の事実に基づいて助言する力をみる。",
+     "e": "・**題意**：これまで店に来ていなかった顧客を獲得するための、地域の他の事業者との協業を、「誰と」「どのような協業か」の2つで答える。\n・**組み立て**：①来ていない客（第3段落：客の多くは60歳以上で、20〜30代はほとんどいない）→②その客が集まる所（第4段落：駅の近くの料理教室には、20〜30代の生徒が多く通う）→③B社の強み（第2段落：研ぎの腕と職人の包丁。手入れの方法を話すうちに包丁が売れることもある）→④協業の中身：教室で包丁の選び方と手入れの講座を開き、生徒の包丁の研ぎを引き受ける→⑤効果：生徒が店を知り、来店して研ぎを頼み、包丁を買う。\n**誰と協業するか**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 257\" role=\"img\" aria-label=\"これまで来ていなかった客と、協業の相手\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"48.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">相手・客の候補</text><text x=\"193.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実</text><text x=\"325.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">駅の近くの</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">料理教室</text><text x=\"102\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">20〜30代の生徒が多い</text><text x=\"102\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">（第4段落）。B社の客に</text><text x=\"102\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">20〜30代はほとんどいない</text><text x=\"102\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">（第3段落）</text><text x=\"325.0\" y=\"61.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 91.0L359 91.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">若い店主の</text><text x=\"6\" y=\"128.9\" font-size=\"11\" style=\"fill:currentColor\">飲食店4軒</text><text x=\"102\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">この3年で開いた新しい店だが、</text><text x=\"102\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">どの店もB社に研ぎを頼んでいる</text><text x=\"102\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">（第4段落）</text><text x=\"325.0\" y=\"121.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">除く</text><path d=\"M1 143.6L359 143.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">駅前通りの</text><text x=\"6\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">飲食店の料理人</text><text x=\"102\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">研ぎを頼む客に多い。業務用の</text><text x=\"102\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">道具の取り寄せも頼む（第2段落）</text><text x=\"325.0\" y=\"166.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">除く</text><path d=\"M1 181.0L359 181.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"203.7\" font-size=\"11\" style=\"fill:currentColor\">昔からの常連客</text><text x=\"102\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">研ぎを頼む客に多い（第2段落）。</text><text x=\"102\" y=\"211.3\" font-size=\"11\" style=\"fill:currentColor\">客の多くは60歳以上（第3段落）</text><text x=\"325.0\" y=\"203.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">除く</text><path d=\"M1 218.4L359 218.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"241.1\" font-size=\"11\" style=\"fill:currentColor\">ホームセンター</text><text x=\"102\" y=\"233.5\" font-size=\"11\" style=\"fill:currentColor\">日用の雑貨をB社より安く売る競合</text><text x=\"102\" y=\"248.7\" font-size=\"11\" style=\"fill:currentColor\">（第3段落）</text><text x=\"325.0\" y=\"241.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">使わない</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M96 0L96 254.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M290 0L290 254.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"254.8\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】協業の相手と客の候補を、設問の条件（これまで店に来ていなかった顧客）で仕分けた。\n・**別の答え方**：協業の中身は「教室の生徒を店に招き、研ぎの実演と包丁の選び方の会を開く」でもよい。生徒が店に来るきっかけになり、研ぎを待つ間に包丁を案内できる（第2段落）。\n【ひっかけ注意】この3年で開いた若い店主の飲食店（第4段落）は、新しい店だが、どの店もすでにB社に研ぎを頼んでいる。昔からの常連客や飲食店の料理人（第2段落）と同じく、設問の「これまで店に来ていなかった顧客」に当たらない。ホームセンターは競合で、協業の相手ではない。\n【試験のポイント】協業の設問は、誰と組むか、相手にとっての利点（教室の講座が充実する）、自社が得るもの（新しい客）を書く。\n【2次】j2.rel.collab|協業と地域の資源\n【2次】j2.mix.target|ターゲット（誰に）\n【1次】kigyo.3.2.2|マーケティング・マネジメント（STPと4P）"
+    },
+    {
+     "no": 3,
+     "q": "B社は、ウェブサイトを開設することにした。ウェブサイトと店舗を組み合わせて売上を伸ばすには、どのような施策を行うべきか。100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "サイトで研ぎの腕と手入れの方法を紹介し、宅配便での研ぎも受け付けて遠方の客の注文を取る。サイトを見て来店した客には、研ぎを待つ間に職人の包丁を案内し、高い価格の包丁の購買につなげる。"
+     ],
+     "points": [
+      "サイトで研ぎの腕と手入れの方法を紹介",
+      "宅配便での研ぎを受け付ける",
+      "遠方の客の注文を取る",
+      "来店客に研ぎを待つ間に包丁を案内",
+      "職人の包丁の購買につなげる"
+     ],
+     "w": [
+      4,
+      5,
+      3,
+      5,
+      3
+     ],
+     "score": 20,
+     "aim": "ウェブサイトと店舗を組み合わせて売上を伸ばす施策を、与件の事実に基づいて助言する力をみる。",
+     "e": "・**題意**：ウェブサイトと店舗を組み合わせて売上を伸ばす施策を答える。サイトで何をし、店で何をするかの両方を書く。\n・**組み立て**：①今（第5段落：サイトがなく、案内は店頭だけ。遠方に引っ越した常連客に頼まれ、宅配便で包丁を受け取って研いだことが何度かある）→②サイトの役割：研ぎの腕と手入れの方法を知らせ、宅配便での研ぎを受け付けて、店に来られない客の注文を取る→③店の役割（第2段落：研ぎを待つ客と手入れの方法を話すうちに、1万円を超える包丁が売れることがある）：サイトを見て来た客に、研ぎを待つ間に職人の包丁を案内する。\n**サイトと店舗の役割**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 130\" role=\"img\" aria-label=\"サイトと店舗の役割\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"52.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">客</text><text x=\"168.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">サイトで</text><text x=\"296.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">店舗で</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">店に来られない客</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">（遠方に引っ越</text><text x=\"6\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">した常連客など）</text><text x=\"110\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">研ぎの腕を知らせ、</text><text x=\"110\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">宅配便での</text><text x=\"110\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">研ぎを受け付ける</text><text x=\"238\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">届いた包丁を</text><text x=\"238\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">研いで送り返す</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">店に</text><text x=\"6\" y=\"113.7\" font-size=\"11\" style=\"fill:currentColor\">来たことのない客</text><text x=\"110\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">研ぎの腕と手入れの</text><text x=\"110\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">方法を知らせ、</text><text x=\"110\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">来店のきっかけにする</text><text x=\"238\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">研ぎを待つ間に</text><text x=\"238\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">職人の包丁を案内し、</text><text x=\"238\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">購買につなげる</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M104 0L104 127.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M232 0L232 127.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"127.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】サイトと店舗の役割を、店に来られない客と、店に来たことのない客に分けて並べた。\n・**法令の注意**：消費者からサイトなどで研ぎの申込みを受けるのは、特定商取引法の通信販売（役務の提供）に当たる。サイトに、料金と送料、支払の時期と方法、研いで送り返す時期、事業者の名称・住所・電話番号などを表示する。\n【ひっかけ注意】「ネットで日用の雑貨を売る」は、ホームセンターと同じ物を売ることになり、第1問の見直しとも食い違う。「SNSで発信する」だけでは、店舗との組み合わせ（来店や研ぎの注文につなぐ所）が書けていない。\n【試験のポイント】ネットと店舗の組み合わせは、ネットで知る・頼む、店で体験する・買う、の流れで書く。店に来られない客には、ネットで済む手段（宅配便での研ぎ）を用意する。\n【2次】j2.rel.digital|デジタルの活用\n【1次】kigyo.3.11.3|デジタル化と流通（オムニチャネル・O2O・OMO）\n【1次】homu.1.4.7|消費者保護法"
+    }
+   ]
+  },
+  {
+   "id": "ex3-03",
+   "jirei": 3,
+   "title": "事例Ⅲ 短い演習3：アクリル加工のC社（3問・60点）",
+   "yoken": "C社は、従業員35名で、アクリル樹脂の板を加工し、店舗の陳列台や案内の表示などを作るメーカーである。主な顧客は店舗の内装を手がける会社で、注文のほとんどは、形や大きさが1件ごとに違う個別の注文である。1件の数量は1〜50個で、顧客が希望する納期は注文から2週間以内が多い。\n\n工程は、設計、切断、曲げ、接着、磨き、検査・梱包の順である。設計の担当者3名が、注文ごとに図面を作り、使う板の色と厚みを決める。ロゴや文字の印刷が要る注文は全体の3割で、切断した板を協力会社2社に送って印刷してもらい、戻った板を曲げの工程に回している。\n\n材料のアクリル板は、色と厚みの違いで約80種類ある。在庫の数は記録しておらず、設計の担当者が倉庫の棚を見て足りないと判断すると、そのつど問屋に電話で注文している。昨年は、同じ板を2人の担当者が別々に注文して在庫が膨らんだ一方、板が足りずに取り寄せに3日かかり、納期に遅れた注文も出た。\n\n接着の工程では、接着した部分に気泡が入ったり、白く濁ったりする不良が出ており、夏場に多い。接着は熟練者2名と経験3年未満の若手3名が受け持ち、接着剤の量や押さえておく時間は人によって違う。不良は検査・梱包の工程でまとめて見つかり、作り直しになる。不良の数は月ごとに記録しているが、どの製品で誰が作業したかは記録していない。\n\n印刷の色や位置は、営業担当が協力会社に電話で伝えている。昨年は、印刷の色が指定と違うとして、顧客から作り直しを求められたことが何度かあった。印刷を終えた板がいつ戻るかはC社では分からず、営業担当は顧客から納期を聞かれるたびに、協力会社に電話で尋ねている。",
+   "questions": [
+    {
+     "no": 1,
+     "q": "C社の材料のアクリル板の在庫と調達について、問題点を80字以内で述べよ。",
+     "limit": 80,
+     "count": 1,
+     "model": [
+      "在庫の数を記録せず、設計の担当者が棚を見てそのつど個別に問屋へ注文するため、同じ板の重複注文で在庫が膨らんだり、板が足りず取り寄せを待って納期に遅れたりする点。"
+     ],
+     "points": [
+      "在庫の数を記録していない",
+      "担当者がそのつど個別に注文する",
+      "重複注文で在庫が膨らむ",
+      "板が足りず納期に遅れる"
+     ],
+     "w": [
+      6,
+      5,
+      4,
+      5
+     ],
+     "score": 20,
+     "aim": "材料のアクリル板の在庫と調達について、与件の事実から問題点を読み取る力をみる。",
+     "e": "・**題意**：材料のアクリル板の在庫と調達について、問題点を答える。在庫が膨らむことと、足りないことの両方が起きている点に気づく。文末は「〜点」で結ぶ。\n・**組み立て**：①在庫のつかみ方（第3段落：在庫の数を記録せず、棚を見て判断する）→②発注の仕方（第2・3段落：設計の担当者3名が注文ごとに板を決め、足りないと判断するとそのつど問屋に電話で注文する）→③起きたこと（第3段落：同じ板を別々に注文して在庫が膨らんだ一方、板が足りず取り寄せに3日かかり、納期に遅れた）。顧客が希望する納期は2週間以内が多く（第1段落）、3日の待ちは大きい。\n**在庫と調達の事実を仕分ける**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 256\" role=\"img\" aria-label=\"在庫と調達の事実を仕分ける\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"135.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"315.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">第1問</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">在庫の数を記録せず、</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">棚を見て判断する（第3段落）</text><text x=\"315.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">設計の担当者3名が、</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">足りないと判断するとそのつど問屋に</text><text x=\"6\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">電話で注文する（第2・3段落）</text><text x=\"315.0\" y=\"90.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 113.2L359 113.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">同じ板を2人が別々に注文し、</text><text x=\"6\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">在庫が膨らんだ（第3段落）</text><text x=\"315.0\" y=\"135.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">板が足りず取り寄せに3日かかり、</text><text x=\"6\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">納期に遅れた（第3段落）</text><text x=\"315.0\" y=\"173.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">使う</text><path d=\"M1 188.0L359 188.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">板は色と厚みの違いで約80種類（第3段落）</text><text x=\"315.0\" y=\"203.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">背景</text><path d=\"M1 210.2L359 210.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"225.3\" font-size=\"11\" style=\"fill:currentColor\">取り寄せに3日かかる問屋の事情（C社の外のこと）</text><text x=\"315.0\" y=\"225.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">除く</text><path d=\"M1 232.4L359 232.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"247.5\" font-size=\"11\" style=\"fill:currentColor\">印刷の外注（第5段落）。材料の調達ではない</text><text x=\"315.0\" y=\"247.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">使わない</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M270 0L270 253.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"253.6\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】在庫と調達の事実を、問題点に使うものと、使わないものに分けた。\n・**別の答え方**：「発注の窓口が一つでなく、誰が何を注文したかを共有していない点」と、発注の仕組みの面から書いてもよい。\n【ひっかけ注意】「問屋の取り寄せに3日かかる」は問屋の側のことで、C社の管理の問題ではない。問題は、在庫の数をつかまず、担当者がそのつど個別に注文している仕組みにある。印刷の外注（第5段落）は材料の調達ではないので、ここでは使わない。\n【試験のポイント】在庫の設問は、「多すぎる」と「足りない」が同時に起きていないかを見る。両方あれば、原因は数のつかみ方と発注の仕組みにあることが多い。\n【2次】j3.link.material|資材・在庫・外注と原価\n【1次】unei.1.5.3|在庫管理（ABC分析・発注方式・EOQ）\n【1次】unei.1.5.1|資材管理"
+    },
+    {
+     "no": 2,
+     "q": "接着の工程で出ている不良を減らすために、C社はどのような対応策をとるべきか。100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "不良を製品・作業者・時期ごとに記録して原因を分析し、接着剤の量と押さえておく時間を決めて作業を標準化し、若手に教える。接着の直後に作業者が確かめ、不良を後の工程に流さず作り直しを減らす。"
+     ],
+     "points": [
+      "製品・作業者・時期ごとに記録",
+      "原因を分析する",
+      "接着剤の量と時間を決めて標準化",
+      "接着の直後に作業者が確かめる",
+      "後の工程に流さず作り直しを減らす"
+     ],
+     "w": [
+      4,
+      3,
+      6,
+      4,
+      3
+     ],
+     "score": 20,
+     "aim": "接着の工程で出ている不良を減らす対応策を、与件の事実に基づいて助言する力をみる。",
+     "e": "・**題意**：接着の工程の不良を減らす対応策を答える。不良を見つける策ではなく、出さない策（品質の作り込み）を中心にする。\n・**組み立て**：①原因をつかむ（第4段落：不良の数は月ごとに記録しているが、どの製品で誰が作業したかは記録していない）→記録を細かくして原因を分析する。②作業のばらつき（第4段落：接着剤の量や押さえておく時間が人によって違う。熟練者2名と経験3年未満の若手3名）→量と時間を決めて標準化し、若手に教える。③見つける時点（第4段落：検査・梱包の工程でまとめて見つかり、作り直しになる。工程の順は第2段落）→接着の直後に作業者が確かめ、後の工程に流さない。\n**今と対応策**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 205\" role=\"img\" aria-label=\"今と対応策（接着の不良）\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"35.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\"></text><text x=\"140.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今（与件）</text><text x=\"285.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">対応策（解答例）</text><text x=\"6\" y=\"53.5\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">記録</text><text x=\"76\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">不良の数を月ごとに</text><text x=\"76\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">記録。どの製品で誰が</text><text x=\"76\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">作業したかは記録しない</text><text x=\"216\" y=\"45.9\" font-size=\"11\" style=\"fill:currentColor\">製品・作業者・時期ごとに</text><text x=\"216\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">記録し、原因を分析する</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"98.5\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">作業</text><text x=\"76\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">接着剤の量や押さえてお</text><text x=\"76\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">く時間が人によって違う</text><text x=\"216\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">量と時間を決めて</text><text x=\"216\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">標準化し、若手に教える</text><path d=\"M1 113.2L359 113.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"143.5\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">見つける所</text><text x=\"76\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">検査・</text><text x=\"76\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">梱包の工程でまとめて</text><text x=\"76\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">見つかり、作り直し</text><text x=\"216\" y=\"135.9\" font-size=\"11\" style=\"fill:currentColor\">接着の直後に</text><text x=\"216\" y=\"151.1\" font-size=\"11\" style=\"fill:currentColor\">作業者が確かめる</text><path d=\"M1 165.8L359 165.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"188.5\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">夏場に多い</text><text x=\"76\" y=\"188.5\" font-size=\"11\" style=\"fill:currentColor\">原因は与件にない</text><text x=\"216\" y=\"180.9\" font-size=\"11\" style=\"fill:currentColor\">記録で理由を</text><text x=\"216\" y=\"196.1\" font-size=\"11\" style=\"fill:currentColor\">確かめてから対策する</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M70 0L70 202.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M210 0L210 202.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"202.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】与件の今のやり方と、解答例の対応策を並べた。\n・**別の答え方**：「熟練者のやり方を基に標準を作る」。ただし、どの作業者の不良が多いかは与件にないので、記録で確かめてから決める、と書くとよい。\n【ひっかけ注意】「検査の人を増やす」「全数を検査する」は、不良を見つける策で、減らす策ではない（接着の直後に作業者が確かめるのは、工程の中で品質を作り込む自主検査で、最後に検査を増やすのとは違う）。夏場に不良が多い（第4段落）理由は与件にない。「湿度が原因」と決めつけず、「夏場に多いので、作業場の温度や湿度も記録して確かめ、管理する」のように原因を確かめる手順と合わせて書けば、記録と原因の分析の要素として認めてよい。\n【試験のポイント】品質の設問は、①記録と原因の分析、②作業の標準化と教育、③工程の中での確認（自主検査）の3つで組み立てる。\n【2次】j3.prod.quality|品質（不良の原因と作り込み）\n【1次】unei.1.5.5|品質管理（QC七つ道具・新QC七つ道具・TQM・ISO9000）\n【1次】unei.1.3.1|作業管理（標準作業・標準時間・多能工化）"
+    },
+    {
+     "no": 3,
+     "q": "印刷を協力会社に外注している製品について、C社は外注の管理をどのように見直すべきか。品質と納期の両面から、100字以内で助言せよ。",
+     "limit": 100,
+     "count": 1,
+     "model": [
+      "色や位置は色見本を付けた指示書で伝え、戻った板は受け入れる時に色を確かめる。協力会社と送った日と戻る予定の日を共有する仕組みを作り、遅れを早くつかんで、顧客の問い合わせにすぐ答える。"
+     ],
+     "points": [
+      "色見本を付けた指示書で伝える",
+      "戻った板の色を受け入れる時に確かめる",
+      "送った日と戻る予定の日を共有",
+      "遅れを早くつかむ",
+      "顧客の問い合わせにすぐ答える"
+     ],
+     "w": [
+      5,
+      5,
+      4,
+      3,
+      3
+     ],
+     "score": 20,
+     "aim": "印刷を外注している製品の外注の管理の見直しを、品質と納期の両面から助言する力をみる。",
+     "e": "・**題意**：印刷を外注している製品について、外注の管理の見直しを、品質と納期の両面から答える。片方だけでは半分の点にとどまる。\n・**組み立て**：品質：①指示の仕方（第5段落：色や位置を営業担当が電話で伝える）→色見本を付けた指示書で伝える。②戻った後（第2段落：戻った板は曲げの工程に回す。第5段落：色が指定と違うとして、顧客から作り直しを求められた。色の違いは、C社の中では見つかっていない）→受け入れる時に色を確かめ、後の工程に流さない。納期：③進み具合（第5段落：いつ戻るかC社では分からず、営業担当はそのつど電話で尋ねる）→送った日と戻る予定の日を協力会社と共有し、遅れを早くつかむ。営業担当は顧客の問い合わせにすぐ答えられる。\n・**別の答え方**：共有の仕組みは「ネット上の共有の表」など、具体的に書いてもよい。協力会社2社の品質と納期の守り具合を記録して評価し、発注に生かすのも外注の管理になる。\n・**法令の注意**：協力会社への発注が取適法（中小受託取引適正化法）の対象の取引なら、発注の内容を書面または電磁的方法で明示する義務がある。指示書で伝えることは、この面にも合う。中小受託事業者の責めに帰すべき理由がないのに、やり直させて利益を不当に害することも禁じられている。対象になるかは両社の資本金と従業員の数で決まる。従業員の数の基準は委託する側が300人を超えるときなので、35名のC社は資本金しだいで、資本金は与件にない。\n【ひっかけ注意】「印刷を内製にする」「協力会社を替える」は、印刷の設備や技術、協力会社どうしの比べ方が与件になく、根拠がない。営業担当の電話の手間を減らすことだけを書くと、納期を守る（遅れを早くつかむ）ことに結びつかない。\n【試験のポイント】外注の管理は、指示（何をどう作るか）・受け入れ（確かめる）・進み具合（いつ戻るか）の3つで考える。進み具合をITで共有すると、問い合わせに速く答えられる。\n【2次】j3.link.material|資材・在庫・外注と原価\n【2次】j3.link.it|ITとデータの活用\n【1次】unei.1.5.2|調達（外注管理・製造委託）\n【1次】homu.1.4.4|独占禁止法"
+    }
+   ]
   }
  ]
 }
