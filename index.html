@@ -863,7 +863,7 @@ figure.tts-on,div.tts-on{box-shadow:0 0 0 3px var(--warn)}
 <script>
 (function(){
 'use strict';
-var APP_VER='v104';   // sw.js の VER と同じ値にする
+var APP_VER='v105';   // sw.js の VER と同じ値にする
 var STORE='shindan1';
 
 /* ---------- 定数 ---------- */
@@ -2591,7 +2591,7 @@ function viewK2(){
   var h='<section class="sec"><div class="sec-h"><span>過去問（令和元〜6年度）</span></div><div class="sheet">'
     +'<p class="lead">協会の問題PDFで与件と設問を読み、80分を計って、解答欄（字数のマス目）に書きます。解き終えたら、解答例・解説・採点の観点で見直します。</p>'
     +'<p class="fine">解答例と採点の観点はこのアプリが作ったものです（協会は模範解答も採点基準も公表していません）。解答例ができた事例から順に載せます。令和7・8年度は、仕上げに初見で解くために残しています。</p>'
-    +(d.mock&&d.mock.length?'<button class="linkbtn" type="button" data-act="k2-m2jump">模試（第1〜3回）は、この一覧の下にあります</button>':'')+'</div></section>';
+    +(d.mock&&d.mock.length?'<button class="linkbtn" type="button" data-act="k2-m2jump">模試（第1〜'+Math.max.apply(null,d.mock.map(function(c){return c.r;}))+'回）は、この一覧の下にあります</button>':'')+'</div></section>';
   h+='<section class="sec"><div class="sec-h"><span>年度と事例を選ぶ</span></div><div class="k2-years">';
   for(var y=6;y>=1;y--){
     h+='<div class="k2-yr"><h3>令和'+(y===1?'元':y)+'年度（'+(2018+y)+'）</h3><div class="k2-cards">';
@@ -2779,7 +2779,7 @@ function k2Open(id){
 }
 window.addEventListener('resize',function(){if(UI.k2Id)k2Side();});
 
-/* ---------- 2次の模試（第1〜3回 × 事例Ⅰ〜Ⅳ） ----------
+/* ---------- 2次の模試（第1〜4回 × 事例Ⅰ〜Ⅳ。回の数は m2.json から） ----------
    このアプリが作った新しい事例（一覧は data/m2.json、中身は data/m2-<回>-<事例>.json）。問題PDFがないので、与件（段落の番号つき）と設問文をアプリの中に出す。
    解き方・見直し・自己採点・AI採点・記録は過去問と同じ（ST2.k2[id]・ST2.log の k:'k2'。id が m2- で始まるものが模試）。
    印刷（A4 縦）：模試は ①問題（与件と設問）と ②解答用紙、過去問は ②解答用紙だけ。#prt に描いて window.print()（画面の飾りは @media print で消す） */
@@ -2789,7 +2789,7 @@ function k2All(){return DATA2.k2?DATA2.k2.cases.concat(DATA2.k2.mock||[]):[];}
 function m2Lines(t){return String(t||'').split('\n').map(function(x){return x.trim();}).filter(Boolean);}
 function m2IsFig(p){return /^<svg[\s>]/.test(String(p||''));}   // 図表の段落（ビルドで [[図:名前]] を SVG にしたもの）
 function m2SubH(x){return /^（設問\d+）$/.test(x);}
-/* 一覧：第1〜3回 × 事例Ⅰ〜Ⅳ。中身のない枠は「準備中」（押せない） */
+/* 一覧：第1〜R回 × 事例Ⅰ〜Ⅳ（R は m2.json の枠の回の最大）。中身のない枠は「準備中」（押せない） */
 function m2List(d){
   var L=d.mock||[];if(!L.length)return '';
   var R=Math.max.apply(null,L.map(function(c){return c.r;})),h='<section class="sec" id="m2list"><div class="sec-h"><span>模試（第1〜'+R+'回）</span></div><div class="sheet">'
