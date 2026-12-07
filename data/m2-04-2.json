@@ -1,0 +1,415 @@
+{
+ "id": "m2-04-2",
+ "r": 4,
+ "j": 2,
+ "theme": "地方都市の自動車整備工場：長年の個人客・新しい住宅地・法人客",
+ "yoken": [
+  "B社は、X県Y市で自動車の整備業を営んでいる。資本金は1,000万円で、従業員は、社長、経理を担う社長の妻、整備士の長男、整備士7名（うち1名は工場長）、板金塗装の担当2名、受付の担当1名、車の引き取りと納車を担うパートタイマー1名の計14名である。主な仕事は、国が定める自動車の検査（以下、車検）と定期点検、故障や事故の修理、板金塗装である。2025年度の売上高は約2億1,000万円で、個人客が約55％、法人客が約45％を占める。",
+  "Y市はX県の中部にある人口約6万人の市で、県庁所在地のZ市（人口約50万人）までは車で40分ほどである。鉄道は1時間に1〜2本で、路線バスも少なく、市民の移動の多くは車に頼っている。1世帯で2台以上の車を持つ家も多い。市の北部は古くからの市街地と農村で、65歳以上の人の割合が4割に近い。市の南部では2012年頃から宅地の造成が進み、Z市に通勤する子育て世帯が多く移り住んだ。南部の世帯数は、2015年の約3,000世帯から、2025年には約6,500世帯に増えた。B社の工場は市の中部の国道沿いにあり、北部からも南部からも車で10分ほどである。",
+  "B社は、1971年に社長の父が創業した。近所の家の車や商店の配達の車、建設会社のトラックの修理から始め、北部の住民を中心に客を増やした。客の車の整備の内容は、1台ごとに紙のカードに記録してきた。当時は、親が車を任せていたB社に、独立した子も自分の車を任せるという家が多かった。現社長は、Z市の自動車販売店（以下、ディーラー）で整備士として7年働いた後、1995年にB社に入社し、2008年に社長に就いた。B社は2001年に設備を整えて国の指定を受け、車を国の検査場に持ち込まずに、車検を工場の中で終えられるようになった。",
+  "社長は、作業の前に見積もりを示し、客の了解を得てから整備を始めること、交換した部品を客に見せて交換の理由を説明すること、急ぎでない整備は「次の点検まで様子を見てもよい」と伝えることを、整備士に徹底させている。代車は12台あり、車検や修理の間、無料で貸している。代車には、車いすのまま乗れる車はない。受付は工場の一角にあり、待合には椅子が4脚と雑誌があるだけで、子どもが遊べる場所はない。作業の様子は待合からは見えない。受付の時間は、平日が8時半から18時、土曜は12時までで、日曜と祝日は休みである。",
+  "2000年代に入ると、ディーラーは新車を売る際に、3年分などの点検やオイルの交換の代金を前払いで受ける契約（以下、点検パック）を勧めるようになった。カー用品店やガソリンスタンドも車検を手がけるようになり、車検の基本料金をチラシやホームページ（以下、HP）に示している。こうした店の多くは、土曜・日曜も車を受け付け、HPから予約もできる。また、車の性能が上がって故障が減り、修理の仕事は少なくなった。一方で、自動ブレーキなど、カメラやセンサーを使って運転を支える装置（以下、先進安全装置）を備えた車が増え、事故の修理や部品の交換の後に、カメラやセンサーの調整が要ることが多くなった。2020年には制度が改められ、先進安全装置の整備を行う工場は、国の認証を受けることになった。",
+  "社長の長男は、Z市のディーラーで8年間整備士として働き、先進安全装置の整備を多く手がけた後、2021年にB社に入社した。長男は2022年から、紙のカードの記録をパソコンに入力しており、客の車ごとの整備の記録をすぐに見られるようにした。また、長男の提案で、B社は2023年に先進安全装置の調整に必要な設備を入れ、国の認証を受けた。長男は、ディーラーにいた頃、点検パックが終わった後の最初の車検を機に、ディーラーに来なくなる客が少なくなかったと話す。",
+  "B社の顧客の名簿に載っている車の台数の推移は、図1のとおりである。個人客の車の持ち主は、約半数が70歳以上である。B社は、車検の2か月前に、はがきで案内を送っている。2025年度に名簿から外れた個人客の車は約110台で、そのうち約7割は、持ち主が運転をやめたり、運転免許を返したりしたことによるものだった。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 292\" role=\"img\" aria-label=\"図1　顧客の車の台数の推移\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"44.9\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"180.0\" y=\"16\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">図1　顧客の名簿に載っている車の台数（台。各年度末）</text><path d=\"M1 22L359 22\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><text x=\"84.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">区分</text><text x=\"200.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2015年度</text><text x=\"264.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2020年度</text><text x=\"328.0\" y=\"37.6\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">2025年度</text><text x=\"6\" y=\"61.5\" font-size=\"11.5\" style=\"fill:currentColor\">個人客：北部</text><text x=\"226\" y=\"61.5\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">1,180</text><text x=\"290\" y=\"61.5\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">1,090</text><text x=\"354\" y=\"61.5\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">940</text><path d=\"M1 68.8L359 68.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"84.4\" font-size=\"11.5\" style=\"fill:currentColor\">個人客：中部</text><text x=\"226\" y=\"84.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">430</text><text x=\"290\" y=\"84.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">410</text><text x=\"354\" y=\"84.4\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">380</text><path d=\"M1 91.7L359 91.7\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"107.3\" font-size=\"11.5\" style=\"fill:currentColor\">個人客：南部</text><text x=\"226\" y=\"107.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">30</text><text x=\"290\" y=\"107.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">50</text><text x=\"354\" y=\"107.3\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">60</text><path d=\"M1 114.6L359 114.6\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"130.2\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">個人客の計</text><text x=\"226\" y=\"130.2\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">1,640</text><text x=\"290\" y=\"130.2\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">1,550</text><text x=\"354\" y=\"130.2\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">1,380</text><path d=\"M1 137.5L359 137.5\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"153.1\" font-size=\"11.5\" style=\"fill:currentColor\">法人客：建設業</text><text x=\"226\" y=\"153.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">140</text><text x=\"290\" y=\"153.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">130</text><text x=\"354\" y=\"153.1\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">110</text><path d=\"M1 160.4L359 160.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"176.0\" font-size=\"11.5\" style=\"fill:currentColor\">法人客：運送業</text><text x=\"226\" y=\"176.0\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">90</text><text x=\"290\" y=\"176.0\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">85</text><text x=\"354\" y=\"176.0\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">35</text><path d=\"M1 183.3L359 183.3\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"198.9\" font-size=\"11.5\" style=\"fill:currentColor\">法人客：介護事業</text><text x=\"226\" y=\"198.9\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">—</text><text x=\"290\" y=\"198.9\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">24</text><text x=\"354\" y=\"198.9\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">48</text><path d=\"M1 206.2L359 206.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"221.8\" font-size=\"11.5\" style=\"fill:currentColor\">法人客：その他</text><text x=\"6\" y=\"237.7\" font-size=\"11.5\" style=\"fill:currentColor\">（商店・農業法人など）</text><text x=\"226\" y=\"229.7\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">70</text><text x=\"290\" y=\"229.7\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">65</text><text x=\"354\" y=\"229.7\" text-anchor=\"end\" font-size=\"11.5\" style=\"fill:currentColor\">60</text><path d=\"M1 245.0L359 245.0\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"260.6\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">法人客の計</text><text x=\"226\" y=\"260.6\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">300</text><text x=\"290\" y=\"260.6\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">304</text><text x=\"354\" y=\"260.6\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">253</text><path d=\"M1 267.9L359 267.9\" style=\"stroke:currentColor\" stroke-width=\"1\" fill=\"none\"/><text x=\"6\" y=\"283.5\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">合計</text><text x=\"226\" y=\"283.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">1,940</text><text x=\"290\" y=\"283.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">1,854</text><text x=\"354\" y=\"283.5\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">1,633</text><path d=\"M1 45.9L359 45.9\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M168 22L168 289.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M232 22L232 289.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M296 22L296 289.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"289.8\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>",
+  "北部の高齢の客からは、「夜や雨の日の運転が怖くなった」「家族から運転をやめるよう言われている」という声を聞くことが増えた。高齢の客の車は、新車から10年を超えたものが多く、先進安全装置が付いていない車も多い。B社は、ペダルの踏み間違いによる急発進を抑える後付けの装置の取り付けも行っているが、受付に案内の紙を置いているだけである。高齢の客から頼まれた時には、パートタイマーが代車に乗って客の自宅に行き、客の車を工場まで運び、整備の後に届けている。車検の時には、Z市や南部に住む子どもが付き添って来る客もいる。こうした子どもの多くは、自分の車をディーラーなどで整備している。",
+  "南部の住宅地は、共働きの子育て世帯が多い。1台はディーラーで買った新車、もう1台は通勤や買い物に使う軽自動車という家が多い。南部の住民からB社への電話の多くは、「車検はいくらかかるか」という問い合わせである。受付の担当は「車を見ないと分からないので、一度持ってきてほしい」と答えているが、その後に来店する人は少ない。一方で、南部から初めて来店した客の多くは、見積もりの説明を受けた後に、そのまま作業を頼んでいる。",
+  "B社のHPは2010年に作ったもので、会社の概要と地図、電話番号を載せているだけである。料金や作業の流れは載せておらず、予約は電話でしか受けていない。長男がスマートフォンで市の名前と「車検」を入れて検索すると、カー用品店やガソリンスタンドの広告と料金が先に表示される。地図アプリには、B社への口コミが18件あり、評価の平均は5点満点の4.7点である。口コミには、「交換した部品を見せながら説明してくれた」「必要のない整備は勧められなかった」「急な故障の時に代車をすぐに出してくれた」といったものが多く、「父の車検に付き添った」と書いたものもある。",
+  "法人客の車の台数も、図1のとおりである。建設会社や運送会社のトラックの多くは毎年車検を受け、定期点検の回数も多い。B社は、トラックの車検を1日で終えて返してきた。しかし、建設会社には、仕事の減少や後継ぎがいないことから廃業するところも出ている。また、2022年には、運送会社の中で最も取引の大きかった1社が、自社で整備士を雇って近くに整備の拠点を設け、B社との取引がなくなった。",
+  "B社は2016年に、市内のデイサービスの事業所から、送迎車の車いす用のリフトの修理を頼まれた。その事業所は、ディーラーから、部品の取り寄せと修理に2週間ほどかかると言われていた。工場長はリフトの仕組みを調べて2日で直し、その後、その事業所の送迎車の整備をすべて任されるようになった。事業所どうしの紹介で取引は広がり、現在は11の事業所の送迎車を整備している。市内の介護事業所は、2015年の28か所から2025年には41か所に増え、市の資料によると、送迎に使われる車は約210台ある。",
+  "事業所の送迎は、朝の8時半から9時半と、夕方の16時から17時半に集中している。送迎のない時間は、送迎車を事業所の駐車場に止めている。事業所の事務の担当者は、車ごとに時期の異なる車検や点検を表にして管理しており、2025年には、ある事業所で車検の期限が切れる直前に気づいたこともあった。故障などで送迎車が1台使えなくなると、送迎の順番を組み替えることになり、利用者の待ち時間が長くなる。",
+  "2025年の秋には、Z市の自動車のリース会社から、提携する整備工場にならないかと誘われた。リース会社が企業に貸している営業車の点検と車検を、リース会社が決めた料金で引き受ける形で、提携すれば年に150台ほどの依頼が見込めるという。その料金は、B社が今の法人客から受け取っている料金より2割ほど低い。B社では、整備士の求人を出しても応募が少なく、車検が集中する3月などは、工場の作業の予定が埋まっている。",
+  "社長は、「親の代から続く客との付き合いを、これからも大切にしたい」と考えている。また、「整備士の技術に見合う料金を受け取れる仕事を増やしたい」とも話す。長男は、「若い世代の人にも、B社の整備を知ってもらいたい」と話す。そこでB社は、中小企業診断士に助言を求めた。"
+ ],
+ "gist": [
+  "B社の概要：従業員、仕事の中身、売上の構成",
+  "Y市の概要：車に頼る暮らし、北部と南部",
+  "創業、紙のカード、親子2代、指定工場",
+  "社長の整備の進め方、代車、受付と待合",
+  "点検パック、料金を示す車検、装置と認証",
+  "長男の入社、記録の入力、調整の設備",
+  "名簿の台数（図1）、70歳以上、外れる車",
+  "高齢の客の声、後付けの装置、引取、付き添い",
+  "南部の世帯と、料金の問い合わせ",
+  "HPと検索、地図アプリの口コミ",
+  "法人客：建設会社・運送会社のトラック",
+  "介護事業所との取引の始まりと広がり",
+  "介護事業所の送迎と、車の管理",
+  "リース会社の誘い、整備士の採用",
+  "社長と長男の思い"
+ ],
+ "lesson": [
+  "時点を分ける：親子2代の利用は創業の頃の姿で、今は付き添って来る子どもの多くが、車をディーラーなどに任せている。SWOTは今の事実で書き、過去の事実は第3問の手がかりに回す（第1問）。",
+  "知覚リスクは種類で捉える：料金（金銭）・作業の中身（機能）・預ける時間（時間）。料金の目安を示すのは値下げではない。口コミの投稿に高い評価やほめる内容を条件にするとステマになる（第2問）。",
+  "「誰に」を設問ごとに切り分ける：第2問は南部の新しい世帯、第3問は名簿の高齢の客と付き添う子ども、第4問は法人。引取・納車など同じ施策を使うときは、相手の事情に合わせて書き分ける。",
+  "図表は推移と余地で読む：台数が最も多い建設業ではなく、増えていて市内に余地の大きい介護事業所。年150台のリースは料金を先方が決める（第4問）。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 20,
+   "qtext": "B社の現在の内部環境と外部環境を、SWOT分析で整理したい。B社の強み、弱み、機会、脅威を、①〜④の解答欄にそれぞれ40字以内で述べよ。",
+   "ask": "B社の今の状況をSWOTで整理する。強み・弱み・機会・脅威を①〜④の欄に各40字以内。配点は第1問で計20点（欄ごとの内訳は示されていない。各5点は目安）。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "①強み（S）",
+     "limit": 40
+    },
+    {
+     "k": "b",
+     "label": "②弱み（W）",
+     "limit": 40
+    },
+    {
+     "k": "c",
+     "label": "③機会（O）",
+     "limit": 40
+    },
+    {
+     "k": "d",
+     "label": "④脅威（T）",
+     "limit": 40
+    }
+   ],
+   "model": {
+    "a": "指定工場で車検を社内で終えられ、先進安全装置の調整の認証とリフトの修理の技術。",
+    "b": "料金や作業の流れを発信せず南部の世帯の利用が少ない。個人客の約半数が70歳以上。",
+    "c": "南部の子育て世帯の増加と、市内の介護事業所の増加。先進安全装置を備えた車の増加。",
+    "d": "ディーラーの点検パックと、料金を示し土日も受け付けるカー用品店などの車検。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "指定工場で車検を社内で終える",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "装置の調整の認証・リフトの技術",
+     "w": 2
+    },
+    {
+     "f": "b",
+     "t": "料金や作業の流れを示していない",
+     "w": 3
+    },
+    {
+     "f": "b",
+     "t": "個人客の高齢化",
+     "w": 2
+    },
+    {
+     "f": "c",
+     "t": "南部の子育て世帯の増加",
+     "w": 2
+    },
+    {
+     "f": "c",
+     "t": "介護事業所の増加",
+     "w": 2
+    },
+    {
+     "f": "c",
+     "t": "装置を備えた車の増加",
+     "w": 1
+    },
+    {
+     "f": "d",
+     "t": "ディーラーの点検パック",
+     "w": 2
+    },
+    {
+     "f": "d",
+     "t": "料金を示し土日も受け付ける車検",
+     "w": 3
+    }
+   ],
+   "basis": [
+    [
+     3,
+     "2001年に国の指定を受け、検査場に車を持ち込まずに車検を終えられる"
+    ],
+    [
+     6,
+     "2023年、長男の提案で装置の調整の設備を入れ、認証を受けた"
+    ],
+    [
+     12,
+     "2016年、ディーラーで2週間と言われたリフトを工場長が2日で直した"
+    ],
+    [
+     10,
+     "HPは概要・地図・電話番号だけで、料金も作業の流れもない。予約は電話だけ"
+    ],
+    [
+     7,
+     "個人客の車の持ち主の約半数が70歳以上。2025年度に約110台が名簿から外れた"
+    ],
+    [
+     2,
+     "南部の世帯数：2015年に約3,000、2025年に約6,500"
+    ],
+    [
+     12,
+     "市内の介護事業所は28か所から41か所に"
+    ],
+    [
+     5,
+     "ディーラーの点検パック。競合は基本料金を示し、土日も受け付け、HPで予約できる。装置を備えた車が増えた"
+    ]
+   ],
+   "aim": "B社の現状を、内部の強み・弱みと外部の機会・脅威に分け、与件と図表から後の助言に使う要点を短く整理する力をみる。",
+   "e": "・**題意**：B社の今の状況を、内部（強み・弱み）と外部（機会・脅威）に分ける。各40字なので、1つの欄に要素は2つが目安。\n**与件の事実の仕分け**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 352\" role=\"img\" aria-label=\"与件の事実の仕分け\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"98.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（要約）</text><text x=\"226.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">SWOT</text><text x=\"308.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">使う設問</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">指定工場で、</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">車検を工場の中で終えられる</text><text x=\"226.0\" y=\"45.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"308.0\" y=\"45.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第4問</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">装置の調整の設備・</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">認証、リフトを直す技術</text><text x=\"226.0\" y=\"83.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"308.0\" y=\"83.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3・4問</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">見積もりの了解、</text><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">交換部品を見せる説明</text><text x=\"226.0\" y=\"120.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">強み</text><text x=\"308.0\" y=\"120.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 135.4L359 135.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"150.5\" font-size=\"11\" style=\"fill:currentColor\">料金や作業の流れを</text><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">外に示していない</text><text x=\"226.0\" y=\"158.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><text x=\"308.0\" y=\"158.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 172.8L359 172.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"187.9\" font-size=\"11\" style=\"fill:currentColor\">個人客の約半数が70歳以上</text><text x=\"226.0\" y=\"187.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">弱み</text><text x=\"308.0\" y=\"187.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3問</text><path d=\"M1 195.0L359 195.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"210.1\" font-size=\"11\" style=\"fill:currentColor\">南部の世帯が約2.2倍に</text><text x=\"226.0\" y=\"210.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">機会</text><text x=\"308.0\" y=\"210.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 217.2L359 217.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"232.3\" font-size=\"11\" style=\"fill:currentColor\">介護事業所が28→41か所</text><text x=\"226.0\" y=\"232.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">機会</text><text x=\"308.0\" y=\"232.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第4問</text><path d=\"M1 239.4L359 239.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"254.5\" font-size=\"11\" style=\"fill:currentColor\">点検パック、料金を示す車検</text><text x=\"226.0\" y=\"254.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">脅威</text><text x=\"308.0\" y=\"254.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2問</text><path d=\"M1 261.6L359 261.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"276.7\" font-size=\"11\" style=\"fill:currentColor\">建設の廃業、運送の自社整備（図1）</text><text x=\"226.0\" y=\"276.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">脅威</text><text x=\"308.0\" y=\"276.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第4問</text><path d=\"M1 283.8L359 283.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"298.9\" font-size=\"11\" style=\"fill:currentColor\">親子2代の利用（創業の頃）</text><text x=\"226.0\" y=\"298.9\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">過去</text><text x=\"308.0\" y=\"298.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第3問の手がかり</text><path d=\"M1 306.0L359 306.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"321.1\" font-size=\"11\" style=\"fill:currentColor\">リース会社の誘い（料金は先方）</text><text x=\"226.0\" y=\"321.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">要注意</text><text x=\"308.0\" y=\"321.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第4問で選ばない</text><path d=\"M1 328.2L359 328.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"343.3\" font-size=\"11\" style=\"fill:currentColor\">社長と長男の思い</text><text x=\"226.0\" y=\"343.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--ink-3)\">今後</text><text x=\"308.0\" y=\"343.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">第2〜4問の方向</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M196 0L196 349.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M256 0L256 349.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"349.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】後の設問の根拠になる事実を優先した。過去の事実（親子2代の利用）と今後の思いはSWOTに入れず、第3問や施策の方向を決めるのに使う。\n・**組み立て**：強み＝指定工場で車検を工場の中で終えられること（第3段落）と、装置の調整の認証・リフトを直した技術（第6・12段落）。弱み＝料金や作業の流れを外に示していないこと（第9・10段落）と、個人客の高齢化（第7段落）。機会＝南部の子育て世帯の増加（第2段落）と、介護事業所の増加（第12段落）。脅威＝点検パックと、料金を示し土日も受け付ける車検（第5段落）。\n・**別の答え方**：強みに「見積もりの了解と交換部品を見せる説明（第4段落。口コミの平均4.7点）」「無料の代車12台」。弱みに「土曜の午後と日曜は受け付けず、待合に子どもの場所がない（第4段落）」。機会に「点検パックが終わる最初の車検（第6段落）」。脅威に「建設会社の廃業と運送会社の自社整備（第11段落、図1）」「故障の減少（第5段落）」。\n【ひっかけ注意】親子2代の利用は創業の頃の話で、今は付き添って来る子どもの多くがディーラーなどで整備している（第3・8段落）。強みに書くなら、今の資源（車ごとの整備の記録。第6段落）に言い換える。リース会社の誘い（第14段落）は台数の見込みがあるが、料金は先方が決める。機会に入れるなら、第4問の判断と食い違わないようにする。\n【2次】j2.base.anal|現状分析の設問（SWOT・3C）\n【2次】jc.solve.yoken|与件文の読み方\n【1次】kigyo.1.1.3|戦略策定プロセス（SWOT分析）"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 25,
+   "qtext": "B社の長男は、南部の住宅地に住む世帯に、B社で車検や点検を受けてもらいたいと考えている。消費者の知覚リスクの観点から、価格の引き下げ以外の方法で、B社はどのような情報を、どのような手段で伝えるべきか。中小企業診断士として100字以内で助言せよ。",
+   "ask": "南部の住宅地の世帯に、B社で車検・点検を受けてもらう。観点は消費者の知覚リスク。値下げによらず、伝える情報と伝える手段を助言する。100字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "HPと電話で、車種ごとの車検の料金の目安と、了解を得てから整備し交換部品を見せる流れ、預かる時間や無料の代車を伝える。地図アプリの口コミも案内し、料金・作業の中身・時間への不安を減らして来店を促す。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "HPと電話で伝える",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "車種ごとの料金の目安（金銭）",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "了解・部品を見せる流れ（機能）",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "預かる時間・無料の代車（時間）",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "地図アプリの口コミを案内",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "不安を減らし来店を促す",
+     "w": 2
+    }
+   ],
+   "basis": [
+    [
+     9,
+     "料金の問い合わせに「見ないと分からない」と答え、その後の来店は少ない。初めて来た客の多くは説明の後に依頼。南部は共働き"
+    ],
+    [
+     10,
+     "HPに料金も作業の流れもなく、予約は電話だけ。検索では競合の料金が先に出る。口コミは18件・平均4.7点"
+    ],
+    [
+     4,
+     "了解を得てから整備し、交換部品を見せて理由を説明。無料の代車。作業は待合から見えない。土曜は12時まで"
+    ],
+    [
+     5,
+     "競合は基本料金を示し、土日も受け付け、HPから予約できる"
+    ],
+    [
+     15,
+     "長男：若い世代にもB社の整備を知ってほしい"
+    ]
+   ],
+   "aim": "新しい住宅地の世帯がB社を使わない理由を知覚リスクの種類で捉え、価格を下げずにその不安を減らす情報と伝え方を、B社の資源と結んで助言する力をみる。",
+   "e": "・**題意**：南部の世帯を、B社の車検・点検の客にする。観点は知覚リスク（買う前に客が感じる、結果への不安）。価格の引き下げ以外で、「どの情報を」「どの手段で」の2つを答える。\n**知覚リスクと伝える情報**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 198\" role=\"img\" aria-label=\"知覚リスクと伝える情報\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"37.4\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"28.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">知覚</text><text x=\"28.0\" y=\"30.3\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">リスク</text><text x=\"135.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事実（段落）</text><text x=\"287.0\" y=\"22.7\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">伝える情報（手段）</text><text x=\"28.0\" y=\"68.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">金銭</text><text x=\"62\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">料金を聞くと「見ないと</text><text x=\"62\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">分からない」（第9）。</text><text x=\"62\" y=\"83.9\" font-size=\"11\" style=\"fill:currentColor\">HPに料金がない（第10）</text><text x=\"220\" y=\"61.1\" font-size=\"11\" style=\"fill:currentColor\">車種ごとの車検の料金の</text><text x=\"220\" y=\"76.3\" font-size=\"11\" style=\"fill:currentColor\">目安（HP・電話）</text><path d=\"M1 91.0L359 91.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"28.0\" y=\"121.3\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">機能</text><text x=\"62\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">作業は待合から見えない</text><text x=\"62\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">（第4）。HPに作業の</text><text x=\"62\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">流れがない（第10）</text><text x=\"220\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">了解を得てから整備し、</text><text x=\"220\" y=\"121.3\" font-size=\"11\" style=\"fill:currentColor\">交換部品を見せる流れ。</text><text x=\"220\" y=\"136.5\" font-size=\"11\" style=\"fill:currentColor\">口コミ（第10）</text><path d=\"M1 143.6L359 143.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"28.0\" y=\"173.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">時間</text><text x=\"62\" y=\"158.7\" font-size=\"11\" style=\"fill:currentColor\">共働き（第9）。</text><text x=\"62\" y=\"173.9\" font-size=\"11\" style=\"fill:currentColor\">土曜は12時まで、</text><text x=\"62\" y=\"189.1\" font-size=\"11\" style=\"fill:currentColor\">日曜は休み（第4）</text><text x=\"220\" y=\"166.3\" font-size=\"11\" style=\"fill:currentColor\">預かる時間の目安、</text><text x=\"220\" y=\"181.5\" font-size=\"11\" style=\"fill:currentColor\">無料の代車（第4）</text><path d=\"M1 38.4L359 38.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M56 0L56 195.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M214 0L214 195.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"195.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】南部から初めて来店した客は、見積もりを聞いた後に多くが作業を頼む（第9段落）。来店した客が受けている説明の中身を、来店の前に伝える。\n・**組み立て**：南部の世帯は約2.2倍に増えたが、B社の南部の車は1,000世帯あたり10.0台から9.2台に下がった（第2段落・図1）。料金を聞かれて「見ないと分からない」と答えると、その後に来店する人は少ない（第9段落）→金銭の不安。HPには料金も作業の流れもない（第10段落）→機能の不安。共働きで、土曜は12時まで（第4・9段落）→時間の不安。伝える中身は、B社がすでに行っていること（了解を得てから整備・交換部品を見せる・無料の代車。第4段落）と、口コミで評価されている点（第10段落）。手段は、問い合わせが来る電話と、検索で見られるHP。\n・**別の答え方**：点検パックが終わる最初の車検を迎える世帯に向けて案内する（第6段落）。来店した客に、評価や書く内容を指定せずに口コミの投稿を頼み、18件と少ない件数を増やす。HPから予約できるようにする（第5段落の競合との差を埋める）。高齢の客に頼まれて行っている引取・納車（第8段落）を、平日に来にくい共働きの世帯にも案内する。\n【ひっかけ注意】料金の目安を示すのは、価格の引き下げではない（値下げ・初回の割引・クーポンは条件の外）。示すときは総額が分かるように、法定費用（税・保険料など）を含むかを書く。実際より安く見える示し方は、景品表示法の有利誤認表示に当たるおそれがある。\n【ひっかけ注意】口コミを増やそうとして、高い評価（星5など）やほめる感想を書くことを投稿の条件にすると、事業者の表示に当たり、広告と分かるようにしなければステルスマーケティング（景品表示法の不当表示。2023年10月から）になる。内容を指定せず、値引きなどで投稿を促すだけなら、通常は事業者の表示に当たらないとされる（消費者庁のQ&A）。「SNSで発信する」だけで、何を伝えるかがない答えも点になりにくい。\n【2次】j2.mix.promo|販促とコミュニケーション\n【2次】j2.rel.digital|デジタルの活用\n【1次】kigyo.3.7.2|消費者の意思決定（知覚リスク）"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 25,
+   "qtext": "B社の社長は、北部を中心とする長年の個人客との取引を、今後も続けたいと考えている。B社は、どのような客に、どのような取り組みを行うべきか。中小企業診断士として100字以内で助言せよ。",
+   "ask": "北部が中心の、長く付き合ってきた個人客との取引をこの先も続ける。どんな客に、どんな取り組みをするか。100字以内で助言する。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "運転に不安を持つ70歳以上の客に、引取・納車付きの点検で急発進を抑える装置を勧め、安全に乗れるよう支える。付き添う子どもにも整備の記録で説明し信頼を得て、運転をやめた後も子どもの車を任せてもらう。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "運転に不安を持つ70歳以上の客",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "引取・納車付きの点検",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "急発進を抑える装置を勧める",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "乗る間の安全を支える",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "付き添う子どもに記録で説明",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "やめた後も子どもの車へつなぐ",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     7,
+     "名簿から外れた個人客の車（約110台）の約7割は、運転をやめた・免許を返したもの。持ち主の約半数が70歳以上"
+    ],
+    [
+     8,
+     "運転が怖い・家族にやめるよう言われる声。装置のない古い車が多いのに、後付けの装置は紙で案内するだけ。頼まれれば引取・納車"
+    ],
+    [
+     8,
+     "車検の際に付き添う子どももいる。子どもの多くはディーラーなどで整備"
+    ],
+    [
+     3,
+     "創業の頃は、親の代からの整備工場に子の車も任せる家が多かった"
+    ],
+    [
+     10,
+     "口コミに「父の車検に付き添った」というものがある"
+    ],
+    [
+     6,
+     "長男は装置の整備に通じ、2022年から整備の記録をパソコンに入力"
+    ],
+    [
+     15,
+     "社長：親の代からの客との付き合いを大事にしたい"
+    ]
+   ],
+   "aim": "北部が中心の長年の個人客との取引を続けるために、どの客にどのような取り組みを行うかを、与件の客の声とB社の資源から助言する力をみる。",
+   "e": "・**題意**：北部が中心の長年の個人客と、この先も取引を続ける。「どの客に」と「どんな取り組みを」の2つを答える。新しい客を集める第2問とは切り分ける。\n・**組み立て（誰に）**：名簿から外れた個人客の車の約7割は、運転をやめたり免許を返したりしたもの（第7段落）。運転が怖くなった、家族にやめるよう言われている、という声も増えた（第8段落）。→運転に不安を感じ始めた70歳以上の客。\n・**組み立て（何を・どのように）**：装置のない古い車が多いのに、後付けの装置は紙で案内しているだけ（第8段落）。頼まれれば行っている引取・納車（第8段落）を点検に付け、装置の取付けを勧める。長男の装置の知識（第6段落）も生きる。\n・**組み立て（家族へ）**：親子2代の利用は創業の頃の姿（第3段落）で、今は付き添う子どもの多くがディーラーなどで整備している（第8段落）。一方で「父の車検に付き添った」口コミもある（第10段落）。パソコンに入れた整備の記録（第6段落）で親の車の状態を子どもにも説明し、信頼を得て、親が運転をやめた後も子どもの車の整備につなぐ（2025年度に名簿から外れた車の約7割は、運転をやめたり免許を返したりしたもの。第7段落。遠いZ市より、南部など近くに住む子どもが中心とみる）。社長の思い（第15段落）にも合う。\n・**別の答え方**：運転をやめる前に、装置の付いた車への乗り換えの相談に乗る。車検の案内のはがき（第7段落）に、引取・納車と装置の案内を添える。\n【ひっかけ注意】南部の新しい世帯への情報の発信は第2問の答え。ここは名簿の客とその家族が相手で、親との関係から入る点が第2問と違う。割引やポイントだけでは、運転をやめる理由（第7・8段落）に応えられない。運転を続けるかは本人と家族が決めること。運転を長く続けるよう勧めるのではなく、乗る間の安全を支え、やめる時の相談にも乗る。\n【ひっかけ注意】親の車の整備の内容を、子どもに別に知らせるときは、原則として本人（親）の同意を得る（個人データの第三者提供。個人情報保護法）。親が付き添いの子どもと一緒に聞く場での説明なら、親も承知している。後付けの装置は事故を防ぐと約束するものではないので、働きの範囲も説明する。\n【2次】j2.rel.crm|顧客との関係づくり\n【2次】j2.mix.target|ターゲット（誰に）\n【1次】kigyo.3.4.1|リレーションシップ・マーケティング（CRM）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 30,
+   "qtext": "B社は、法人客との取引を広げたいと考えている。図1と与件の内容を踏まえ、どの業種の法人客に、どのようなサービスを、どのように提供すべきか。中小企業診断士として150字以内で助言せよ。",
+   "ask": "法人客との取引を広げる。図1と与件を使い、どの業種に・どんなサービスを・どう提供するかを助言する。150字以内。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 150
+    }
+   ],
+   "model": {
+    "a": "市内で増えてきた介護事業所に、送迎車の整備を一括で請け負う。送迎の合間の日中に車を引き取り、指定工場で車検や点検をその日のうちに終え、リフトも点検して返す。車ごとの期限を管理して事前に知らせ、車いすのまま乗れる代車も備え送迎を止めない。今の事業所の紹介で取引を広げ、技術に見合う料金で収益を高める。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "増えてきた介護事業所",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "送迎車の整備を一括で請け負う",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "送迎の合間の日中に引き取る",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "指定工場で当日中に、リフトも",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "期限を管理し事前に知らせる",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "車いすのまま乗れる代車",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "紹介で広げ、技術に見合う料金",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     12,
+     "図1：介護事業は24台→48台。市内の事業所は28→41か所、送迎車は約210台。紹介で11の事業所に広がった。リフトを2日で直した"
+    ],
+    [
+     11,
+     "図1：建設業は減り、廃業する会社も出ている。運送業は取引の最も大きかった1社が自社で整備に。トラックの車検は1日で返してきた"
+    ],
+    [
+     13,
+     "送迎は朝夕に集中し、ほかの時間は車が止まっている。期限を表で管理し、切れかけた。1台欠けると待ち時間が延びる"
+    ],
+    [
+     4,
+     "代車12台は無料で貸す。車いすで乗れる代車はない"
+    ],
+    [
+     3,
+     "指定工場で、検査場に持ち込まずに車検を終えられる"
+    ],
+    [
+     6,
+     "整備の記録をパソコンで見られる"
+    ],
+    [
+     14,
+     "リース会社：年150台の見込みだが、料金は先方が決め約2割低い。3月などは予定が埋まり、整備士も集まりにくい"
+    ],
+    [
+     15,
+     "社長：整備士の技術に見合う料金の仕事を増やしたい"
+    ]
+   ],
+   "aim": "図表と与件から取引を広げる法人の業種を選び、その業種の事情に合うサービスと提供の仕方を、B社の強みと結んで助言する力をみる。",
+   "e": "・**題意**：法人客との取引を広げる。図1と与件から「どの業種に」を選び、「どんなサービスを」「どう提供するか」まで150字で書く。\n**法人の業種の比べ方**\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 212\" role=\"img\" aria-label=\"法人の業種の比べ方\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"36.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">業種</text><text x=\"114.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">図1（台）</text><text x=\"229.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">与件の事情</text><text x=\"331.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">判断</text><rect x=\"1\" y=\"23.2\" width=\"358\" height=\"52.6\" style=\"fill:var(--warn);fill-opacity:0.14;stroke:none\" stroke-width=\"1\"/><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">介護事業</text><text x=\"114.0\" y=\"53.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">—→24→48</text><text x=\"162\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">事業所28→41か所、</text><text x=\"162\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">送迎車約210台。リフトの</text><text x=\"162\" y=\"68.7\" font-size=\"11\" style=\"fill:currentColor\">技術、事業所どうしの紹介</text><text x=\"331.0\" y=\"53.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--good)\">広げる</text><path d=\"M1 75.8L359 75.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"98.5\" font-size=\"11\" style=\"fill:currentColor\">建設業</text><text x=\"114.0\" y=\"98.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">140→130→110</text><text x=\"162\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">仕事の減少や後継ぎの</text><text x=\"162\" y=\"106.1\" font-size=\"11\" style=\"fill:currentColor\">不在で、廃業する会社も</text><text x=\"331.0\" y=\"98.5\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">守る</text><path d=\"M1 113.2L359 113.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"135.9\" font-size=\"11\" style=\"fill:currentColor\">運送業</text><text x=\"114.0\" y=\"135.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">90→85→35</text><text x=\"162\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">取引の最も大きかった</text><text x=\"162\" y=\"143.5\" font-size=\"11\" style=\"fill:currentColor\">1社が2022年に自社で整備</text><text x=\"331.0\" y=\"135.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">—</text><path d=\"M1 150.6L359 150.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">その他</text><text x=\"114.0\" y=\"165.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">70→65→60</text><text x=\"162\" y=\"165.7\" font-size=\"11\" style=\"fill:currentColor\">商店・農業法人など</text><text x=\"331.0\" y=\"165.7\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">—</text><path d=\"M1 172.8L359 172.8\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"195.5\" font-size=\"11\" style=\"fill:currentColor\">リース会社</text><text x=\"114.0\" y=\"187.9\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">（図1に</text><text x=\"114.0\" y=\"203.1\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:currentColor\">ない）</text><text x=\"162\" y=\"187.9\" font-size=\"11\" style=\"fill:currentColor\">年150台の見込み。料金は</text><text x=\"162\" y=\"203.1\" font-size=\"11\" style=\"fill:currentColor\">先方が決め、約2割低い</text><text x=\"331.0\" y=\"195.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">選ばない</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M72 0L72 209.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M156 0L156 209.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><path d=\"M302 0L302 209.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"209.2\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】台数が最も多いのは建設業だが、2015年度から21%減った。2020年度から増えたのは介護事業だけで、図1の48台をすべて送迎車とみても、市内の送迎車約210台の約23%。まだ162台ほどの余地がある。\n・**組み立て**：誰に＝増えてきた介護事業所（第12段落、図1）。何を＝送迎車の整備の一括（車検・点検・リフト）。どのように＝送迎は朝夕に集まり、ほかの時間は車が止まっている（第13段落）ので、その間にパートタイマーが引き取り（第1・8段落）、指定工場でその日のうちに返す（第3段落。トラックを1日で返してきた実績は第11段落）。期限の管理（第13段落）はパソコンの記録（第6段落）で行い、前もって知らせる。1台欠けると利用者の待ち時間が延びる（第13段落）のに、車いすのまま乗れる代車はない（第4段落）ので備える。広げ方は、取引を広げてきた事業所どうしの紹介（第12段落）。\n・**別の答え方**：送迎車にも自動ブレーキなどの装置が増えれば、装置の調整の認証（第6段落）も生きる。建設会社には、トラックの車検を1日で返す今の強みで、残る会社との取引を守る（減っているので「広げる」の中心にはしにくい）。\n【ひっかけ注意】リース会社との提携（第14段落）は年150台と多いが、料金はリース会社が決め、今の法人客より約2割低い。3月などは予定が埋まり、整備士も採りにくい。社長の「技術に見合う料金」の思い（第15段落）とも合わない。\n【ひっかけ注意】代車を業として有料で貸すと、自家用自動車の有償貸渡し（レンタカー）に当たり、道路運送法（第80条）の許可が要る。今の代車と同じく無料で貸す。引き取りは事業所の車を運ぶもので、利用者や職員は乗せない。\n【2次】j2.mix.target|ターゲット（誰に）\n【2次】j2.mix.product|商品・サービス（何を）\n【1次】kigyo.3.4.5|生産財マーケティング\n【1次】kigyo.3.4.2|サービス・マーケティング"
+  }
+ ]
+}

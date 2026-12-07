@@ -1,0 +1,342 @@
+{
+ "id": "m2-04-3",
+ "r": 4,
+ "j": 3,
+ "theme": "コンクリート製品メーカー：標準品と特注品・大口の相談",
+ "yoken": [
+  "C社は、X県の内陸部にあるコンクリート製品のメーカーである。資本金は2,000万円、従業員は42名で、総務部3名、営業部5名、技術課2名、製造部32名からなる。2025年度の売上高は約9億円である。製品は、道路の脇に設ける水路（側溝）とそのふた、雨水を集めるます、斜面の土を支える擁壁のブロックなどである。工場で、鉄筋を入れた型枠にコンクリートを流して固めて作り、トラックで運んで、建設会社が工事の現場に据え付ける。製品には、形と寸法があらかじめ決まっている標準品と、工事の現場に合わせて形と寸法を決める特注品がある。標準品は見込みで作ってヤード（屋外の置き場）に置き、注文に応じて出荷する。特注品は、注文を受けてから設計して作る。",
+  "C社は、1972年に現社長の父である先代が創業した。県内で道路の整備が進んでいた時期で、当初は側溝の標準品だけを作った。創業のころは、県内にこうした製品を作る工場は少なかった。1990年代までは公共工事が多く、先代は、建設会社から求められるたびに標準品の品目と型枠を増やしてきた。現在、標準品は約150品目あり、鋼製の型枠を約220組持っている。",
+  "2000年代に入ると県の公共工事は減り、県内の同業5社との間で、標準品の値下げの競争が続いた。先代は、工事の現場に合わせた特注品に力を入れることにし、2005年に技術課を設けた。特注品のたびに新しい型枠を作ると費用と日数がかかるため、C社は、手持ちの型枠に鋼板を足したり仕切りを入れたりして寸法を変える「型枠の改造」によって、多くの特注品を作ってきた。特注品が売上高に占める割合は年々高まり、2025年度は約45%になった。",
+  "2015年に先代の長男が社長に就いた。現社長は営業部に長く勤め、県内の建設会社を回ってきた。今の取引先は、県内の建設会社約60社と、建材の販売店4社である。標準品は、販売店を通して、または建設会社に直接、販売している。特注品は、建設会社が県や市町村から請け負った工事のために注文するものが多い。営業部では、建設会社ごとに担当者を決めている。",
+  "工場での生産の流れは図1のとおりである。鉄筋班が鉄筋を切って曲げ、製品の形に合わせたかごに組む。打設班は、毎朝、前の日に打設した製品を型枠から外し（脱型）、型枠を清掃してコンクリートが付かないように薬剤を塗り、鉄筋のかごを入れて型枠を組み立てる。午後は、工場のプラントで練ったコンクリートを型枠に流し込み（打設）、振動機で揺らして中の空気を抜く（締固め）。打設した製品は、夕方から翌朝まで蒸気で温めて固めるため、1組の型枠で作れるのは1日に1回である。脱型した製品は、仕上げ班が表面を確かめ、欠けや穴があればモルタルで埋めて整え（補修）、検査する。その後、製品はヤードに運ばれ、出荷できる強さになるまで約2週間置かれる。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 371\" role=\"img\" aria-label=\"図1　C社の生産の流れ\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図1　C社の生産の流れ</text><text x=\"3\" y=\"38\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">特注品の手配（受注のたび）</text><g transform=\"translate(0,45)\"><rect x=\"2.0\" y=\"2\" width=\"104.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.0\" y=\"28.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">営業部</text><text x=\"54.0\" y=\"43.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">工事の</text><text x=\"54.0\" y=\"58.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">図面を受ける</text><rect x=\"128.0\" y=\"2\" width=\"104.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"28.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">技術課</text><text x=\"180.0\" y=\"43.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">製作図・</text><text x=\"180.0\" y=\"58.0\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">型枠の図面</text><rect x=\"254.0\" y=\"2\" width=\"104.0\" height=\"74\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"306.0\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">型枠の改造</text><text x=\"306.0\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">（打設班）</text><text x=\"306.0\" y=\"50.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">または新しい型枠</text><text x=\"306.0\" y=\"65.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">（鉄工所2社）</text><path d=\"M108.0 39.0 L126.0 39.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M126.0 39.0L120.5 41.4L120.5 36.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.0 39.0 L252.0 39.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M252.0 39.0L246.5 41.4L246.5 36.6Z\" style=\"fill:currentColor;stroke:none\"/></g><text x=\"3\" y=\"142\" font-weight=\"bold\" font-size=\"11\" style=\"fill:var(--drop)\">工場の工程（毎日）</text><g transform=\"translate(0,149)\"><rect x=\"2.0\" y=\"2\" width=\"104.0\" height=\"44\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.0\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">鉄筋の加工・組立</text><text x=\"54.0\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">鉄筋班5名</text><rect x=\"128.0\" y=\"2\" width=\"104.0\" height=\"44\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">型枠の清掃・組立</text><text x=\"180.0\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">打設班</text><rect x=\"254.0\" y=\"2\" width=\"104.0\" height=\"44\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"306.0\" y=\"20.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">打設・締固め</text><text x=\"306.0\" y=\"35.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">打設班14名</text><rect x=\"2.0\" y=\"72\" width=\"104.0\" height=\"44\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.0\" y=\"90.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">蒸気で養生</text><text x=\"54.0\" y=\"105.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">翌朝まで</text><rect x=\"128.0\" y=\"72\" width=\"104.0\" height=\"44\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"90.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">脱型</text><text x=\"180.0\" y=\"105.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">打設班</text><rect x=\"254.0\" y=\"72\" width=\"104.0\" height=\"44\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"306.0\" y=\"90.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">仕上げ・検査</text><text x=\"306.0\" y=\"105.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">仕上げ班6名</text><rect x=\"2.0\" y=\"142\" width=\"104.0\" height=\"44\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"54.0\" y=\"160.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">ヤードで保管</text><text x=\"54.0\" y=\"175.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">約2週間</text><rect x=\"128.0\" y=\"142\" width=\"104.0\" height=\"44\" rx=\"6\" style=\"fill:var(--sheet);stroke:currentColor\" stroke-width=\"1.2\"/><text x=\"180.0\" y=\"160.5\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11.5\" style=\"fill:currentColor\">出荷</text><text x=\"180.0\" y=\"175.5\" text-anchor=\"middle\" font-size=\"11.5\" style=\"fill:currentColor\">出荷班4名</text><path d=\"M108.0 24.0 L126.0 24.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M126.0 24.0L120.5 26.4L120.5 21.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.0 24.0 L252.0 24.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M252.0 24.0L246.5 26.4L246.5 21.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M306.0 47 L306.0 59.0 L54.0 59.0 L54.0 70\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M54.0 70L51.6 64.5L56.4 64.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M108.0 94.0 L126.0 94.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M126.0 94.0L120.5 96.4L120.5 91.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M234.0 94.0 L252.0 94.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M252.0 94.0L246.5 96.4L246.5 91.6Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M306.0 117 L306.0 129.0 L54.0 129.0 L54.0 140\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M54.0 140L51.6 134.5L56.4 134.5Z\" style=\"fill:currentColor;stroke:none\"/><path d=\"M108.0 164.0 L126.0 164.0\" fill=\"none\" style=\"stroke:currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M126.0 164.0L120.5 166.4L120.5 161.6Z\" style=\"fill:currentColor;stroke:none\"/></g><text x=\"3\" y=\"351\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">コンクリートは工場のプラント（担当2名）で練り、</text><text x=\"3\" y=\"365\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">打設のときに型枠へ流す。人数は2026年の時点。</text></svg>",
+  "製造部は、製造部長と、鉄筋班5名、打設班14名、プラントの担当2名、仕上げ班6名、出荷班4名の32名である。打設班では、締固めで振動機をかける時間を決めておらず、作業者が表面に浮く泡の様子を見て止めている。型枠の点検と手入れは、傷みが目立ったときに打設班が行う。仕上げ班の6名のうち3名は60歳代の熟練者で、大きな補修と、出荷してよいかの判断は、この3名が行う。残りの3名は勤めて5年に満たず、小さな補修を受け持つ。若手は熟練者の隣で作業を見ながら覚えており、補修の仕上がりの良し悪しを判断する基準を書いたものはない。",
+  "C社の製品は公共工事に使われるものが多い。工事は年度の後半に多いため、出荷は10月から3月に集中する。2025年度の出荷量は約24,600トンで、その約7割が10〜3月に出荷された。図2は2025年度の月ごとの打設量である。出荷の多い10〜3月（以下、繁忙期）は、打設班が残業や休日出勤をして打設を続ける。一方、4〜7月は打設が少なく、打設班は傷んだ型枠の手入れや敷地の清掃に時間を充てている。仕上げ班も、この時期は補修する製品が少ない。",
+  "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 290\" role=\"img\" aria-label=\"図2　月ごとの打設量（2025年度。単位は百トン）\" font-size=\"12\"><text x=\"3\" y=\"19\" font-weight=\"bold\" font-size=\"12\" style=\"fill:currentColor\">図2　月ごとの打設量（2025年度。単位は百トン）</text><g transform=\"translate(0,26)\"><rect x=\"195.0\" y=\"14\" width=\"155.0\" height=\"184\" style=\"fill:var(--drop);fill-opacity:0.1;stroke:none\" stroke-width=\"1\"/><text x=\"272.5\" y=\"24\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:var(--drop)\">10〜3月：繁忙期</text><path d=\"M40 198L350 198\" style=\"stroke:currentColor\" stroke-width=\"1.3\" fill=\"none\"/><path d=\"M40 198L40 20\" style=\"stroke:currentColor\" stroke-width=\"1.3\" fill=\"none\"/><text x=\"12\" y=\"112.0\" text-anchor=\"middle\" font-size=\"10\" transform=\"rotate(-90 12 112.0)\" style=\"fill:currentColor\">百トン</text><rect x=\"44.1\" y=\"124.1\" width=\"17.6\" height=\"73.9\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"52.9\" y=\"120.1\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">13</text><text x=\"52.9\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">4月</text><rect x=\"70.0\" y=\"124.1\" width=\"17.6\" height=\"73.9\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"78.8\" y=\"120.1\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">13</text><text x=\"78.8\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">5月</text><rect x=\"95.8\" y=\"118.4\" width=\"17.6\" height=\"79.6\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"104.6\" y=\"114.4\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">14</text><text x=\"104.6\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">6月</text><rect x=\"121.6\" y=\"112.7\" width=\"17.6\" height=\"85.3\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"130.4\" y=\"108.7\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">15</text><text x=\"130.4\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">7月</text><rect x=\"147.5\" y=\"107.0\" width=\"17.6\" height=\"91.0\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"156.2\" y=\"103.0\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">16</text><text x=\"156.2\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">8月</text><rect x=\"173.3\" y=\"89.9\" width=\"17.6\" height=\"108.1\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"182.1\" y=\"85.9\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">19</text><text x=\"182.1\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">9月</text><rect x=\"199.1\" y=\"50.1\" width=\"17.6\" height=\"147.9\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"207.9\" y=\"46.1\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">26</text><text x=\"207.9\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">10月</text><rect x=\"225.0\" y=\"44.4\" width=\"17.6\" height=\"153.6\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"233.7\" y=\"40.4\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">27</text><text x=\"233.7\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">11月</text><rect x=\"250.8\" y=\"55.8\" width=\"17.6\" height=\"142.2\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"259.6\" y=\"51.8\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">25</text><text x=\"259.6\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">12月</text><rect x=\"276.6\" y=\"50.1\" width=\"17.6\" height=\"147.9\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"285.4\" y=\"46.1\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">26</text><text x=\"285.4\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">1月</text><rect x=\"302.5\" y=\"44.4\" width=\"17.6\" height=\"153.6\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"311.2\" y=\"40.4\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">27</text><text x=\"311.2\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">2月</text><rect x=\"328.3\" y=\"55.8\" width=\"17.6\" height=\"142.2\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"337.1\" y=\"51.8\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">25</text><text x=\"337.1\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:currentColor\">3月</text><path d=\"M40 67.2L350 67.2\" style=\"stroke:var(--drop)\" stroke-width=\"1.4\" stroke-dasharray=\"5 3\" fill=\"none\"/></g><text x=\"3\" y=\"270\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">点線は、打設班が残業や休日出勤をせずに打設できる量の目安</text><text x=\"3\" y=\"284\" font-size=\"10.5\" style=\"fill:var(--ink-3)\">（月に約2,300トン）。</text></svg>",
+  "標準品の打設は製造部長が決めている。製造部長は毎週金曜日にヤードを見て回り、数が減ってきた品目を翌週の打設に入れる。品目ごとの在庫の数は記録しておらず、出荷の伝票は営業部が保管している。繁忙期は、出荷の日を建設会社と約束している特注品の打設を先に予定に入れ、標準品は、残った型枠と人手で打設する。2025年度の繁忙期には、販売店からの標準品の注文に在庫がなく応じられなかったことが延べ約50件あり、その多くは出荷量の多い品目であった。販売店は、C社に在庫がないと、同業の製品を代わりに仕入れることがある。標準品の出荷量の約7割は、上位の約30品目が占めている。",
+  "ヤードは工場の西側にあり、広さは約8,000m²である。製品の置き場所は品目ごとに決めておらず、空いている所に置く。出荷班は、トラックに積むたびにヤードの中で製品を探している。ヤードは毎年9月ごろにはほぼいっぱいになる。ヤードのおよそ2割には、3年以上出荷のない標準品と、特注品で予備として多めに作って残った製品が置かれたままになっている。",
+  "特注品では、営業部の担当者が建設会社から工事の図面を受け取り、技術課に渡す。技術課は、製品の製作図と型枠の図面を作る。手持ちの型枠を改造して使えるかどうかは技術課のB氏が判断し、改造はB氏の指示で打設班が行う。どの型枠をどこまで改造できるかや、過去にどの型枠をどう改造したかはB氏が覚えており、記録はない。改造で作れないときは、協力会社の鉄工所2社に新しい型枠を頼み、届くまでに3〜4週間かかる。B氏は64歳で、2028年3月に定年で退職する予定である。技術課のもう1名は入社3年目である。",
+  "特注品では、受注の後に、工事の都合で寸法や数量が変わることが少なくない。約束の出荷の日に間に合わせるため、製作図を建設会社に確かめてもらう前に、型枠の改造や手配を進めることもある。2025年度の特注品は約80件で、そのうち9件で型枠の作り直しや改造のやり直しがあり、その費用はC社が負担した。打設が予定より遅れ、約束の日に出荷できなかった注文もあった。",
+  "2025年度に補修が必要になった製品の割合は、仕上げ班の集計で、標準品が約1割、特注品が約3割であった。補修の多くは、製品の角の欠けと、表面に残った小さな穴（気泡の跡）である。仕上げ班によると、角の欠けは型枠の継ぎ目に当たる所に多い。改造した型枠は、足した鋼板の分だけ継ぎ目が多い。繁忙期には、仕上げの前に、脱型した製品が1〜2日分並ぶことがあり、ヤードへの運び出しが遅れている。",
+  "受注の内容は、営業部が表計算ソフトの受注台帳に入力している。特注品の寸法や数量の変更の連絡は、建設会社から営業部の担当者に電話で入り、担当者がメモにして技術課に渡している。打設の予定は、製造部長が事務所のホワイトボードに1週間分を書き、製作図は紙で製造部に渡される。出荷の日は、出荷班が建設会社と電話で決めている。",
+  "2026年7月、取引先の1社で、県内の大手の建設会社であるY社から、C社に相談があった。Y社は、県から農業用水路の改修工事を続けて請け負っている。建設業では現場で働く人が集まりにくく、Y社は、これまで現場で型枠を組みコンクリートを流して作っていた水路を、工場で作る箱形の水路に置き換えたいと考えている。製品は2種類の形で、1個は長さ約2m、重さ約3トンである。2027年度から4年間、毎年約400個を使う見込みで、形は4年間変わらない。工事は田に水を引かない11月から3月に行い、毎年の工事の区間と数量は4月ごろに決まる。Y社は工事の現場の近くに資材置き場を持ち、工事の前に資材を運び入れている。",
+  "社長は、4年間続く大口の注文であり、相談を受けたいと考えている。これに対し製造部長は、Y社の工事の時期は今の繁忙期と重なり、今の打設班の人手とヤードでは対応できないと話している。社長は、この数年、製造部の人を募集しても応募がほとんどないことも気にかけている。"
+ ],
+ "gist": [
+  "C社の概要：側溝などの製品、標準品と特注品",
+  "創業：側溝の量産、約150品目・型枠約220組",
+  "値下げの競争と、型枠の改造による特注品",
+  "現社長、建設会社約60社と販売店4社",
+  "生産の流れ：1組の型枠は1日1回（図1）",
+  "製造部32名、締固めと点検、仕上げの熟練者",
+  "出荷の約7割が10〜3月、4〜7月の打設（図2）",
+  "標準品の打設の決め方、延べ約50件の欠品",
+  "ヤード約8,000m²、置き場所、動かない約2割",
+  "特注品の図面、B氏の判断、鉄工所へ3〜4週間",
+  "寸法の変更、確認の前の手配、やり直し9件",
+  "補修の割合、角の欠けと継ぎ目、仕上げの前",
+  "受注台帳、変更の電話とメモ、紙の製作図",
+  "Y社の相談：箱形の水路、4年間・毎年約400個",
+  "社長の考え、製造部長の見方、少ない応募"
+ ],
+ "lesson": [
+  "第1問は「現在の」「生産面の」強み2つ：型枠の改造で特注品を作る技術（第3段落）と、鉄筋からプラント・仕上げまで社内でそろう工程（第5段落）。創業のころ工場が少なかったのは過去、取引先の数は販売面、Y社の相談は外部の機会。",
+  "第2問と第4問は範囲の条件：第2問は受注から型枠の手配までの業務（図面の確定、変更の書面化、型枠の台帳）。第4問は仕上げ班を増やす以外で、前の工程で欠けと気泡を減らし、若手も補修と判断を担えるようにする。",
+  "第3問と第5問は図2を読む：4〜7月の打設の空き（約3,700トン）を使い、置き場はヤードの約2割をふさぐ動かない在庫の整理で作る。第3問は上位約30品目に絞り、第5問はY社の数量が決まった後の5〜8月に、専用の型枠で作り、Y社の置き場へ分けて納める。"
+ ],
+ "qs": [
+  {
+   "k": "q1",
+   "h": "第1問",
+   "dai": 1,
+   "pts": 10,
+   "qtext": "C社の現在の生産面の強みを2つ、40字以内で述べよ。",
+   "ask": "今のC社の、生産面での強みを2つ。2つを合わせて40字以内（解答欄は1つ）。配点10点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "強み（2つ）",
+     "limit": 40
+    }
+   ],
+   "model": {
+    "a": "型枠の改造で現場に合う特注品を作る技術と、鉄筋から仕上げまで社内で行う一貫生産。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "型枠の改造で特注品を作る技術",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "鉄筋から仕上げまで社内で一貫",
+     "w": 5
+    }
+   ],
+   "basis": [
+    [
+     3,
+     "公共工事が減った後、手持ちの型枠に鋼板や仕切りを足す改造で特注品を作り、売上高の約45%まで伸ばした"
+    ],
+    [
+     5,
+     "鉄筋のかご、プラントで練ったコンクリートの打設、蒸気の養生、仕上げと検査まで工場の中で行う（図1）"
+    ],
+    [
+     2,
+     "標準品は約150品目、鋼製の型枠は約220組（別の答え方）"
+    ]
+   ],
+   "aim": "今のC社の生産面の強みを、過去の事業や販売面、外部の機会と区別して、与件の根拠から2つ挙げられるかをみる。",
+   "e": "・**題意**：「現在の」「生産面の」強みを2つ、合わせて40字（1つ20字ほど）。過去の事業、販売面、外部の機会は入れない。\n・**組み立て**：①特注品：2000年代の転機に始めた、手持ちの型枠に鋼板や仕切りを足して寸法を変えるやり方（第3段落）。新しい型枠を作らずに現場に合う形を作れ、特注品は売上高の約45%まで伸びた。②工程：鉄筋の加工から、コンクリートを練るプラント、打設・養生、仕上げ・検査まで社内でそろう（第5段落・図1）。\n・**別の答え方**：「約150品目の標準品と約220組の型枠をそろえる」（第2段落）も今の生産面の強みとして成り立ち、②に代えて書いてもよい（自己採点では同じ5点。手持ちの型枠は①の改造の元でもある）。\n【ひっかけ注意】創業のころ県内に工場が少なかったのは過去の話で、今は同業が5社ある（第3段落）。建設会社約60社・販売店4社との取引と、担当者の決め方は販売面。Y社の相談は外部の機会。熟練者3名の補修は、判断がその3名に偏る弱みの面もあるので、強みの中心には置かない。\n【試験のポイント】強みは「今も続く、他社と違う生産のしくみ」で書く。改造の判断がB氏の記憶だけに頼る点は、同じ強みの裏側の弱みで、第2問と第5問で手を打つ。\n【2次】j3.over.company|与件のC社の姿と生産の形\n【1次】unei.1.2.5|生産方式"
+  },
+  {
+   "k": "q2",
+   "h": "第2問",
+   "dai": 2,
+   "pts": 20,
+   "qtext": "C社では、特注品で、型枠の作り直しや改造のやり直しが起きている。受注から型枠の手配までの業務について、これを防ぐための対応策を100字以内で述べよ。",
+   "ask": "設問文の前提：特注品で、型枠を作り直したり改造をやり直したりすることがある。受注してから型枠を手配するまでの業務に限り、それを防ぐ対応策。100字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "対応策",
+     "limit": 100
+    }
+   ],
+   "model": {
+    "a": "建設会社の確認を得て製作図の寸法と数量を確定してから型枠を改造・手配する。変更は書面で受けて技術課と共有し、履歴を残す。型枠ごとの寸法と改造の記録を台帳にし、B氏以外も流用を判断できるようにする。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "確認を受け確定してから手配",
+     "w": 8
+    },
+    {
+     "f": "a",
+     "t": "変更は書面で受け共有・履歴",
+     "w": 7
+    },
+    {
+     "f": "a",
+     "t": "型枠の寸法と改造の台帳",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "B氏以外も判断できる",
+     "w": 2
+    }
+   ],
+   "basis": [
+    [
+     11,
+     "受注の後の寸法や数量の変更は少なくない。確認を受ける前に改造や手配を進めることがあり、やり直しは9件"
+    ],
+    [
+     10,
+     "改造できるかはB氏が判断し、どの型枠をどう改造したかの記録はない。B氏は2028年3月に退職"
+    ],
+    [
+     13,
+     "寸法や数量の変更は電話で営業へ、メモで技術課へ。製作図も紙で製造部へ渡る"
+    ]
+   ],
+   "aim": "特注品の型枠のやり直しの原因を、受注から型枠の手配までの業務の中に見つけ、範囲を守って対応策を示せるかをみる。",
+   "e": "・**題意**：型枠の作り直し・改造のやり直しを防ぐ対応策。範囲は「受注から型枠の手配までの業務」に限る（打設・仕上げの作業は入れない）。100字で3〜4要素。\n・**組み立て**：やり直しの元を、離れた段落から拾う。①確定の前に手配する：出荷の日に間に合わせるため、建設会社の確認の前に改造や手配を進める（第11段落）→確認を受けて寸法と数量を確定してから手配。②変更の伝え方：電話→担当者のメモ→技術課（第13段落）→書面で受け、図面に反映して履歴を残す。③型枠の情報がB氏の記憶だけ（第10段落）、B氏は2028年3月に退職→型枠ごとの寸法と改造の履歴を台帳にする。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 137\" role=\"img\" aria-label=\"第2問の事実と対応策\" font-size=\"12\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"22.2\" style=\"fill:var(--paper);stroke:none\" stroke-width=\"1\"/><text x=\"90.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">今（与件）</text><text x=\"270.0\" y=\"15.1\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"11\" style=\"fill:currentColor\">対応策</text><text x=\"6\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">確認の前に改造・</text><text x=\"6\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">手配を進める（第11段落）</text><text x=\"186\" y=\"38.3\" font-size=\"11\" style=\"fill:currentColor\">建設会社の確認で寸法と</text><text x=\"186\" y=\"53.5\" font-size=\"11\" style=\"fill:currentColor\">数量を確定してから手配</text><path d=\"M1 60.6L359 60.6\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">変更は電話→担当者のメモ→技術課</text><text x=\"6\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">（第13段落）</text><text x=\"186\" y=\"75.7\" font-size=\"11\" style=\"fill:currentColor\">変更は書面で受け、</text><text x=\"186\" y=\"90.9\" font-size=\"11\" style=\"fill:currentColor\">図面に反映して履歴を残す</text><path d=\"M1 98.0L359 98.0\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"6\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">改造の可否と過去の改造は</text><text x=\"6\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">B氏の記憶だけ（第10段落）</text><text x=\"186\" y=\"113.1\" font-size=\"11\" style=\"fill:currentColor\">型枠ごとの寸法と改造の台帳。</text><text x=\"186\" y=\"128.3\" font-size=\"11\" style=\"fill:currentColor\">B氏の退職前に</text><path d=\"M1 23.2L359 23.2\" style=\"stroke:var(--ink-3)\" stroke-width=\"1\" fill=\"none\"/><path d=\"M180 0L180 134.4\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.6\" fill=\"none\"/><rect x=\"1\" y=\"1\" width=\"358\" height=\"134.4\" style=\"fill:none;stroke:var(--ink-3)\" stroke-width=\"1\"/></svg>\n【図】事実と対応策を1対1に。①②はやり直しにつながる今の手順（第11・13段落）を正す手で、配分を重くする。③は改造の判断を1人の記憶に頼らないための手で、やり直しとのつながりは与件から推すものなので、配分を軽くしている。\n・**別の答え方**：受注の初めに営業部と技術課で打ち合わせ、変わりやすい寸法と数量を建設会社と先に詰める。製作図と型枠の図面を電子データで共有し、いつも最新の版だけを使う（紙の製作図：第13段落）。\n【ひっかけ注意】「仕上げで寸法を確かめる」「打設班に改造の手順を教える」は手配の後の作業で、範囲の外。「技術課を増やす」「協力会社を増やす」は業務の見直しではない。確認を待つと日数がかかるので、新しい型枠が届くまでの3〜4週間（第10段落）から逆算して、確認の締め切りを建設会社と決めておくと、出荷の約束も守りやすい。\n【2次】j3.link.design|設計・開発と営業の連携\n【1次】unei.1.2.4|製品開発・製品設計"
+  },
+  {
+   "k": "q3",
+   "h": "第3問",
+   "dai": 3,
+   "pts": 20,
+   "qtext": "C社では、繁忙期に標準品の一部が欠品し、販売店からの注文に応じられないことがある。ヤードを広げずに欠品を減らすための対応策を、120字以内で述べよ。",
+   "ask": "設問文の前提：10〜3月に標準品の一部が品切れし、販売店の注文を受けきれない。置き場（ヤード）の面積を増やさない条件で、品切れを減らす対応策。120字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "対応策",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "出荷実績から上位約30品目を見分け、打設に余裕のある4〜7月に計画的に作りためる。3年以上出荷のない製品と特注品の余りを整理して置き場を空け、出荷の少ない品目は在庫を絞る。品目ごとの在庫を記録して補充の基準を決め、置き場を区画する。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "上位の品目を見分ける",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "4〜7月に計画的に作りためる",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "動かない在庫を整理し置き場を空ける",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "品目ごとの在庫の記録と補充の基準",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "置き場の区画",
+     "w": 2
+    }
+   ],
+   "basis": [
+    [
+     7,
+     "出荷の約7割が10〜3月。4〜7月の打設は図2の点線を大きく下回り、打設班に時間の余裕がある"
+    ],
+    [
+     8,
+     "製造部長が週ごとに減った品目を補うだけで、在庫の数は記録していない。10〜3月は特注品が先。品切れは延べ約50件で、多くは出荷量の多い品目。上位約30品目で出荷量の約7割"
+    ],
+    [
+     9,
+     "ヤードは9月ごろにほぼいっぱい。約2割を3年以上動かない標準品と特注品の余りがふさぐ。置き場所は決めていない"
+    ]
+   ],
+   "aim": "季節で偏る需要の中で、見込みで作る標準品の欠品を、置き場の制約を守りながら、生産の時期と在庫の持ち方の見直しで減らせるかをみる。",
+   "e": "・**題意**：標準品の欠品を減らす対応策。条件は「ヤードを広げずに」。置き場を増やせないので、何を・いつ・どれだけ作って置くかを変える。120字で4〜5要素。\n・**組み立て**：①原因：打設は製造部長が週ごとに減った品目を補うだけで、在庫の数の記録もない。繁忙期は特注品を先に入れ、標準品は後回しになる（第8段落）。一方、4〜7月は打設に余裕がある（第7段落・図2）。②置き場：ヤードは9月にほぼいっぱいで、その約2割を3年以上動かない製品と特注品の余りがふさぐ（第9段落）。③対応：出荷の上位約30品目（出荷量の約7割で、欠品の多く）を見分け、4〜7月に計画的に作りためる。動かない在庫を整理して置き場を空け、出荷の少ない品目は在庫を絞る。品目ごとの在庫を記録し、補充の基準と置き場を決める。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"図2の点線と打設量の差（4〜9月）\" font-size=\"12\"><path d=\"M40 168L350 168\" style=\"stroke:currentColor\" stroke-width=\"1.3\" fill=\"none\"/><path d=\"M40 168L40 8\" style=\"stroke:currentColor\" stroke-width=\"1.3\" fill=\"none\"/><text x=\"44\" y=\"12\" font-size=\"10\" style=\"fill:currentColor\">百トン</text><rect x=\"48.3\" y=\"30.5\" width=\"35.1\" height=\"137.5\" style=\"fill:var(--good);fill-opacity:0.3;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"65.8\" y=\"26.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">10</text><text x=\"65.8\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">4月</text><rect x=\"99.9\" y=\"30.5\" width=\"35.1\" height=\"137.5\" style=\"fill:var(--good);fill-opacity:0.3;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"117.5\" y=\"26.5\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">10</text><text x=\"117.5\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">5月</text><rect x=\"151.6\" y=\"44.3\" width=\"35.1\" height=\"123.7\" style=\"fill:var(--good);fill-opacity:0.3;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"169.2\" y=\"40.3\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">9</text><text x=\"169.2\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">6月</text><rect x=\"203.3\" y=\"58.0\" width=\"35.1\" height=\"110.0\" style=\"fill:var(--good);fill-opacity:0.3;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"220.8\" y=\"54.0\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">8</text><text x=\"220.8\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">7月</text><rect x=\"254.9\" y=\"71.8\" width=\"35.1\" height=\"96.2\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"272.5\" y=\"67.8\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">7</text><text x=\"272.5\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">8月</text><rect x=\"306.6\" y=\"113.0\" width=\"35.1\" height=\"55.0\" style=\"fill:var(--ink-3);fill-opacity:0.18;stroke:currentColor\" stroke-width=\"1\"/><text x=\"324.2\" y=\"109.0\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">4</text><text x=\"324.2\" y=\"181\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:currentColor\">9月</text></svg>\n【図】図2の点線（月約2,300トン）と打設量の差。4〜7月の空きは計約3,700トンある。全品目を作りためると置き場が足りないので、上位の品目に絞る（9月はほぼいっぱい）。\n・**別の答え方**：営業部が持つ出荷の伝票（第8段落）を品目ごとに集計し、前年の繁忙期の出荷量から、品目ごとに作りためる量を決める。販売店から繁忙期の見込みを早めに聞く。\n【ひっかけ注意】「ヤードを広げる」は条件の外。「人を増やす」は応募がほとんどない事実（第15段落）と合わない。全品目を同じように作りためるのは、9月にほぼいっぱいになるヤード（第9段落）と合わない。製品を探す手間（第9段落）は出荷の作業の問題で、欠品の主な原因ではない（置き場の区画は補いとして入れる）。\n【2次】j3.link.material|資材・在庫・外注と原価\n【2次】j3.prod.plan|生産計画と生産統制\n【1次】unei.1.5.3|在庫管理（ABC分析・発注方式・EOQ）\n【1次】unei.1.2.1|JITシステム（平準化・かんばん方式）"
+  },
+  {
+   "k": "q4",
+   "h": "第4問",
+   "dai": 4,
+   "pts": 20,
+   "qtext": "C社では、繁忙期に、仕上げの工程の前に製品が滞留し、ヤードへの運び出しが遅れることがある。仕上げ班の人員を増やす以外の方法で、この滞留を減らすための対応策を、120字以内で述べよ。",
+   "ask": "設問文の前提：10〜3月に、仕上げの前で製品がたまり、ヤードへ運ぶのが遅れる。仕上げ班の人を増やすこと以外で、たまりを減らす対応策。120字以内。配点20点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "対応策",
+     "limit": 120
+    }
+   ],
+   "model": {
+    "a": "補修の中身を型枠ごとに記録して原因を分析し、締固めの時間など打設の作業を標準化し、型枠を計画的に点検・手入れして欠けと気泡を減らし、補修の量を減らす。補修と合否の基準を見本で示し、4〜7月に若手が熟練者から学び、判断も担えるようにする。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "補修を型枠ごとに記録し原因を分析",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "締固めなど打設の作業の標準化",
+     "w": 5
+    },
+    {
+     "f": "a",
+     "t": "型枠の計画的な点検・手入れ",
+     "w": 4
+    },
+    {
+     "f": "a",
+     "t": "補修と合否の基準を見本で示す",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "手の空く時期に若手へ教える",
+     "w": 4
+    }
+   ],
+   "basis": [
+    [
+     12,
+     "補修は標準品で約1割、特注品で約3割。多くは角の欠けと気泡の跡で、欠けは型枠の継ぎ目に多い。改造した型枠は継ぎ目が多い"
+    ],
+    [
+     6,
+     "振動機をかける時間は作業者任せ。型枠の点検は傷みが目立ったときだけ。大きな補修と合否は熟練者3名で、基準を書いたものはない"
+    ],
+    [
+     5,
+     "締固めで中の空気を抜き、補修は仕上げ班が行う"
+    ],
+    [
+     7,
+     "4〜7月は打設が少なく、仕上げ班も補修する製品が少ない"
+    ]
+   ],
+   "aim": "仕上げの前の滞留を、仕上げ班の人員を増やさずに、前の工程で補修の元を減らす面と、補修と判断のできる人を育てる面の両方から減らせるかをみる。",
+   "e": "・**題意**：繁忙期に仕上げの前で製品がたまる（滞留）のを減らす対応策。条件は「仕上げ班の人員を増やす以外」。仕上げに回る仕事（補修）を減らす面と、仕上げの能力を上げる面の両方から。\n・**組み立て**：①仕事を減らす：補修は標準品で約1割、特注品で約3割。角の欠けは型枠の継ぎ目に多く、改造した型枠は継ぎ目が多い（第12段落）。気泡の跡は、締固め（第5段落）で抜ききれなかった空気とみられ、振動機の時間は作業者任せ、型枠の点検も傷みが目立ったときだけ（第6段落）→補修の中身を型枠ごとに記録して原因を確かめ、締固めの時間を決め、型枠を計画的に点検・手入れする（前の工程で品質を作り込む）。②能力を上げる：大きな補修と合否の判断は熟練者3名だけで、基準を書いたものもない（第6段落）→基準を見本で示し、補修の少ない4〜7月（第7段落）に若手へ教え、若手も大きな補修と判断を担えるようにする。\n・**別の答え方**：仕上げ班が集計している補修の数を、欠け・気泡の別と型枠ごとに分け、多いものから手を打つ（パレート図）。改造した型枠の継ぎ目をふさぐやり方を決めておく。繁忙期の打設を減らす（第3問の4〜7月の作りため）も、仕上げに来る製品を減らすので滞留は減るが、第3問の答えと重なる。書くなら1要素までにし、中心は補修を減らす手と、仕上げのできる人を育てる手にする。\n【ひっかけ注意】「仕上げ班を増やす」は条件の外。「熟練者が残業する」は今のやり方を続けるだけ。「打設班が応援する」は、打設班も繁忙期は残業や休日出勤をしている（第7段落）ので成り立ちにくい。若手に判断を任せるだけで基準を示さないと、出荷する製品の品質がぶれる。\n【試験のポイント】滞留した工程の能力だけを見ず、その工程に来る仕事を前の工程で減らせないかを考える。第3問・第5問で4〜8月の打設を増やすと、その時期の仕上げの仕事も増える。補修を減らす手は全体の前提になり、若手に教える時間も、作りためと並べて計画に入れる（今の「補修の少ない4〜7月」のままではない）。\n【2次】j3.prod.quality|品質（不良の原因と作り込み）\n【2次】j3.prod.skill|作業の標準化と技能の継承\n【1次】unei.1.5.5|品質管理（QC七つ道具・新QC七つ道具・TQM・ISO9000）\n【1次】unei.1.3.1|作業管理（標準作業・標準時間・多能工化）"
+  },
+  {
+   "k": "q5",
+   "h": "第5問",
+   "dai": 5,
+   "pts": 30,
+   "qtext": "C社の社長は、Y社からの相談を受けたいと考えている。相談を受ける場合、2027年度からの生産に向けて、C社は生産面でどのような取り組みを行うべきか。中小企業診断士として140字以内で助言せよ。",
+   "ask": "設問文の前提：社長はY社の相談に応じたい。応じる場合に、2027年度から作り始めるために、C社が生産面でとるべき取り組みの、中小企業診断士としての助言。140字以内。配点30点。",
+   "fields": [
+    {
+     "k": "a",
+     "label": "助言",
+     "limit": 140
+    }
+   ],
+   "model": {
+    "a": "形が4年間同じなので、2027年度の前に製作図の確認を得て専用の型枠を用意し、継ぎ目による補修を減らす。毎年4月に決まる区間と数量をY社から早く受け、打設に余裕のある5〜8月に計画的に作る。ヤードの動かない在庫を整理し、工事前にY社の資材置き場へ分けて納め、置き場を確保する。"
+   },
+   "points": [
+    {
+     "f": "a",
+     "t": "専用の型枠を前もって用意",
+     "w": 7
+    },
+    {
+     "f": "a",
+     "t": "継ぎ目による補修を減らす",
+     "w": 3
+    },
+    {
+     "f": "a",
+     "t": "図面の確定と数量の早い共有",
+     "w": 6
+    },
+    {
+     "f": "a",
+     "t": "5〜8月に計画的に打設（平準化）",
+     "w": 8
+    },
+    {
+     "f": "a",
+     "t": "ヤードの整理とY社の置き場への分納",
+     "w": 6
+    }
+   ],
+   "basis": [
+    [
+     14,
+     "Y社：2種類の形が4年間同じ。毎年約400個、1個約3トン。工事は11〜3月。その年の区間と数量が固まるのは4月ごろ。現場の近くに資材置き場"
+    ],
+    [
+     7,
+     "出荷の約7割が10〜3月。4〜7月は打設が少ない（図2）"
+    ],
+    [
+     9,
+     "ヤードは9月ごろにほぼいっぱいで、約2割を動かない在庫がふさぐ"
+    ],
+    [
+     12,
+     "欠けは型枠の継ぎ目に多く、改造した型枠は継ぎ目が多い"
+    ]
+   ],
+   "aim": "繁忙期と重なる大口の注文に応じる場合に、時期・置き場・型枠・人手の制約を与件の離れた事実と結び付け、2027年度に向けた生産面の取り組みにできるかをみる。",
+   "e": "・**題意**：Y社の相談に応じる場合の、生産面の取り組み（2027年度に作り始めるまでの準備を含む）。応じるか否かは問われていない。価格や契約の条件は生産面の外。140字で4〜5要素。\n・**組み立て**：制約を与件から拾い、それぞれに手を当てる。①時期：工事は11〜3月で今の繁忙期と重なる（第14・15段落）→数量が決まる4月の後、打設に余裕のある5〜8月に作る。量の確かめ：約400個×約3トン＝年約1,200トン。5〜8月の空きは図2で約3,400トン（2025年度と同じ波なら）。②置き場：ヤードは9月にほぼいっぱい（第9段落）→動かない在庫の整理と、Y社の資材置き場への工事前の分納（第14段落。Y社との協議が要る）。空いた置き場は第3問の作りためとも分け合う。③型枠：形が4年間同じ（第14段落）→改造でなく専用の型枠を2027年度の前に用意。改造した型枠は継ぎ目が多く補修が増え（第12段落）、改造の判断はB氏に頼り、B氏は2028年3月に退職（第10段落）。④図面と数量：2種類の形の製作図は2027年度の前にY社の確認を得て確定し（第2問の教訓）、毎年の区間と数量は4月に早く受ける。⑤人：募集しても応募がほとんどない（第15段落）→時期をならし、今の人手で作る。\n<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 154\" role=\"img\" aria-label=\"第5問：Y社の分の1年の流れ\" font-size=\"12\"><text x=\"129.8\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">4</text><text x=\"149.5\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">5</text><text x=\"169.2\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">6</text><text x=\"188.8\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">7</text><text x=\"208.5\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">8</text><text x=\"228.2\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">9</text><text x=\"247.8\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">10</text><text x=\"267.5\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">11</text><text x=\"287.2\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">12</text><text x=\"306.8\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">1</text><text x=\"326.5\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">2</text><text x=\"346.2\" y=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">3</text><text x=\"114\" y=\"14\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">月</text><text x=\"114\" y=\"37.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">図2の空き（百トン）</text><path d=\"M120 46L356 46\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><text x=\"129.8\" y=\"37.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"9.5\" style=\"fill:var(--good)\">+10</text><text x=\"149.5\" y=\"37.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"9.5\" style=\"fill:var(--good)\">+10</text><text x=\"169.2\" y=\"37.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"9.5\" style=\"fill:var(--good)\">+9</text><text x=\"188.8\" y=\"37.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"9.5\" style=\"fill:var(--good)\">+8</text><text x=\"208.5\" y=\"37.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"9.5\" style=\"fill:var(--good)\">+7</text><text x=\"228.2\" y=\"37.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"9.5\" style=\"fill:var(--good)\">+4</text><text x=\"247.8\" y=\"37.0\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:var(--warn)\">-3</text><text x=\"267.5\" y=\"37.0\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:var(--warn)\">-4</text><text x=\"287.2\" y=\"37.0\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:var(--warn)\">-2</text><text x=\"306.8\" y=\"37.0\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:var(--warn)\">-3</text><text x=\"326.5\" y=\"37.0\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:var(--warn)\">-4</text><text x=\"346.2\" y=\"37.0\" text-anchor=\"middle\" font-size=\"9.5\" style=\"fill:var(--warn)\">-2</text><text x=\"114\" y=\"63.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">Y社の数量が決まる</text><path d=\"M120 72L356 72\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><circle cx=\"129.8\" cy=\"59.0\" r=\"5\" style=\"fill:var(--drop)\"/><text x=\"114\" y=\"89.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">打設（専用の型枠）</text><path d=\"M120 98L356 98\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><rect x=\"140.7\" y=\"76\" width=\"76.7\" height=\"18\" rx=\"3\" style=\"fill:var(--good);fill-opacity:0.3;stroke:var(--good)\" stroke-width=\"1\"/><text x=\"179.0\" y=\"89.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">約1,200トン</text><text x=\"114\" y=\"115.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">Y社の置き場へ</text><path d=\"M120 124L356 124\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><rect x=\"239.0\" y=\"102\" width=\"96.3\" height=\"18\" rx=\"3\" style=\"fill:var(--warn);fill-opacity:0.3;stroke:var(--warn)\" stroke-width=\"1\"/><text x=\"287.2\" y=\"115.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">工事の前に分けて</text><text x=\"114\" y=\"141.0\" text-anchor=\"end\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">Y社の工事</text><path d=\"M120 150L356 150\" style=\"stroke:var(--ink-3)\" stroke-width=\"0.5\" stroke-dasharray=\"2 2\" fill=\"none\"/><rect x=\"258.7\" y=\"128\" width=\"96.3\" height=\"18\" rx=\"3\" style=\"fill:var(--ink-3);fill-opacity:0.16;stroke:currentColor\" stroke-width=\"1\"/><text x=\"306.8\" y=\"141.0\" text-anchor=\"middle\" font-weight=\"bold\" font-size=\"10\" style=\"fill:currentColor\">11〜3月</text><path d=\"M120 20L120 150\" style=\"stroke:currentColor\" stroke-width=\"1.2\" fill=\"none\"/></svg>\n【図】打設を5〜8月に寄せ、工事の前にY社の置き場へ分けて納める。10〜3月は図2の点線を超えているので、Y社の分は入れない。\n・**別の答え方**：専用の型枠の組数は、1組で1日1回（第5段落）なので、5〜8月の稼働日と年約400個から決める。第3問の標準品の作りため（4〜7月）とは打設の空きを分け合う（4〜8月で約4,400トン）ので、Y社の分（約1,200トン）を先に枠として計画に入れる。\n【ひっかけ注意】「受けるべきでない」と書くのは設問とずれる（応じる場合の取り組みを問う）。「人を採用する」は応募がほとんどない事実と合わない。「手持ちの型枠を改造して作る」は、継ぎ目と補修、B氏の退職の点で、4年続く大口には向かない。「ヤードを広げる」は与件に手がかりがなく、まず今のヤードの整理とY社との分納で考える。\n【2次】j3.strat.future|新規事業と今後の戦略\n【2次】j3.prod.plan|生産計画と生産統制\n【1次】unei.1.2.9|スケジューリング（日程計画・PERT・負荷計画）"
+  }
+ ]
+}
