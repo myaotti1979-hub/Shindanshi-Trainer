@@ -863,7 +863,7 @@ figure.tts-on,div.tts-on{box-shadow:0 0 0 3px var(--warn)}
 <script>
 (function(){
 'use strict';
-var APP_VER='v108';   // sw.js の VER と同じ値にする
+var APP_VER='v109';   // sw.js の VER と同じ値にする
 var STORE='shindan1';
 
 /* ---------- 定数 ---------- */
@@ -3509,7 +3509,7 @@ function oxQueue(sub,n,skip){
   return out;
 }
 function oxSubName(k){return k==='all'||!SN[k]?'全科目':SN[k].n;}
-function oxReasonLabel(c){return c.k==='fix'?'理由（演習の誤りの選択肢を、正しく直した文）':c.re?'元の問題の解説':'理由';}
+function oxReasonLabel(c){return c.re?'元の問題の解説':'理由';}
 
 /* ----- 今日・学習のタブ ----- */
 function g5Btn(){
