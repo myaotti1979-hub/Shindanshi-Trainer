@@ -863,7 +863,7 @@ figure.tts-on,div.tts-on{box-shadow:0 0 0 3px var(--warn)}
 <script>
 (function(){
 'use strict';
-var APP_VER='v112';   // sw.js の VER と同じ値にする
+var APP_VER='v113';   // sw.js の VER と同じ値にする
 var STORE='shindan1';
 
 /* ---------- 定数 ---------- */
@@ -3580,7 +3580,7 @@ function oxClose(){
   if(o.g5&&!g5Over(o.g5))o.g5.quit=true;
   oxFinish();
 }
-function oxSayParts(c,ans){var s=oxSrc(c),p=[];if(s.h)p.push(s.h+'。');if(s.p)p.push('前提、'+s.p);p.push(c.x);if(ans){p.push('答えは、'+(c.o?'正しい':'誤り')+'。');p.push(c.r);}return p;}
+function oxSayParts(c,ans){var s=oxSrc(c),p=[];if(s.h)p.push(s.h+'。');if(s.p)p.push('前提、'+s.p);p.push(c.x);if(ans){p.push({t:'答えは、'+(c.o?'正しい':'誤り')+'。',pre:500});p.push(c.r);}return p;}
 function oxCardHTML(c,showAns){
   var s=oxSrc(c);
   return '<div class="oxc" id="oxcard" data-id="'+esc(c.id)+'">'+(s.h?'<p class="ox-h">'+esc(s.h)+'</p>':'')+(s.p?'<p class="ox-pre">前提：'+esc(s.p)+'</p>':'')+'<p class="ox-x">'+esc(c.x)+'</p>'
@@ -3723,7 +3723,9 @@ function ttsPref(){var o={r:1,gap:5,v:''};try{var j=JSON.parse(lsGet('-tts')||'{
 // 読み上げの声の点数：iPad・iPhone の一覧には昔の機械的な声（Eddy・Flo・Grandma など）や遊びの声が先に並ぶことがあるので下げ、
 // 拡張・プレミアム・Natural・Online の声と、よく知られた日本語の声（Kyoko・O-Ren・Otoya・Hattori・Nanami・Google など）を上げる（v112）
 var TTS_BAD=/(^|[^a-z])(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy)([^a-z]|$)/i;
-function ttsScore(v){var n=String(v&&v.name||''),s=0;if(TTS_BAD.test(n))s-=10;if(/premium|プレミアム|enhanced|拡張|natural|neural|online/i.test(n))s+=6;if(/kyoko|o-?ren|otoya|hattori|nanami|keita|mayu|naoki|shiori|google/i.test(n))s+=3;if(v&&v.default)s+=2;if(v&&v.localService)s+=1;return s;}
+function ttsVid(v){return v?String(v.voiceURI||v.name||''):'';}   // 声の見分け（voiceURI。なければ名前）
+function ttsQual(v){var u=String(v&&v.voiceURI||'')+' '+String(v&&v.name||'');return /premium|プレミアム/i.test(u)?'プレミアム':/enhanced|拡張/i.test(u)?'拡張':/compact/i.test(u)?'標準':'';}
+function ttsScore(v){var n=String(v&&v.name||'')+' '+String(v&&v.voiceURI||''),s=0;if(TTS_BAD.test(n))s-=10;if(/premium|プレミアム|enhanced|拡張|natural|neural|online/i.test(n))s+=6;if(/kyoko|o-?ren|otoya|hattori|nanami|keita|mayu|naoki|shiori|google/i.test(n))s+=3;if(v&&v.default)s+=2;if(v&&v.localService)s+=1;return s;}
 function ttsBest(L,local){var c=(L||[]).filter(function(v){return !local||v.localService;}).slice();c.sort(function(a,b){return ttsScore(b)-ttsScore(a);});return c[0]||null;}
 function ttsPrefSet(k,v){var o=ttsPref();o[k]=v;lsSet('-tts',JSON.stringify(o));}
 TTS.rate=ttsPref().r;
@@ -3731,7 +3733,7 @@ function ttsVoices(){
   if(!TTS.ok)return;var vs=[];try{vs=window.speechSynthesis.getVoices()||[];}catch(e){}
   if(!vs.length)return;   // まだ読み込んでいない端末がある（そのときは lang だけで読む）
   var ja=vs.filter(function(v){return /^ja([-_]|$)/i.test(v.lang||'');}),was=TTS.ja;
-  var n0=(TTS.list||[]).length;TTS.ja=ja.length>0;TTS.list=ja;var want=ttsPref().v,pick=want?ja.filter(function(v){return v.name===want;})[0]:null;TTS.voice=pick||ttsBest(ja)||null;   // 選んだ声があればそれ、なければ点数のいちばん高い声（v112）
+  var n0=(TTS.list||[]).length;TTS.ja=ja.length>0;TTS.list=ja;var want=ttsPref().v,pick=want&&want!=='-'?ja.filter(function(v){return ttsVid(v)===want;})[0]||ja.filter(function(v){return v.name===want;})[0]:null;TTS.voice=want==='-'?null:(pick||ttsBest(ja)||null);TTS.sys=want==='-';   // 選んだ声があればそれ、なければ点数のいちばん高い声（v112）
   if(n0!==ja.length&&UI.tab==='log')schedRender();   // 記録タブの「読み上げの声」の一覧を出し直す
   if(was!==TTS.ja){
     if(TTS.ja===false&&TTS.mode){   // 声の一覧が後から届き、日本語の声がないと分かった：読んでいるものを止める（聞き流しは一時停止）
@@ -3763,13 +3765,13 @@ function ttsNorm(t){   // 読む文の形を整える：かっこは区切りに
 }
 function ttsVoiceSec(){   // 記録タブ「読み上げの声」：端末の日本語の声から選ぶ（端末ごとに覚える。v112）
   if(!TTS.ok)return '';
-  var L=TTS.list||[],cur=TTS.voice&&TTS.voice.name,best=ttsBest(L),h='<section class="sec"><div class="sec-h"><span>読み上げの声</span></div>';
+  var L=TTS.list||[],best=ttsBest(L),h='<section class="sec"><div class="sec-h"><span>読み上げの声</span></div>';
   if(!L.length)h+='<p class="fine">'+(TTS.ja===false?'この端末には日本語の読み上げの声がありません。':'端末の声の一覧を読み込んでいます。')+'</p>';
-  else h+='<div class="row-act"><select data-ttsv aria-label="読み上げの声">'+L.map(function(v){return '<option value="'+esc(v.name)+'"'+(v.name===cur?' selected':'')+'>'+esc(v.name)+(best&&v.name===best.name?'（おすすめ）':'')+(v.localService?'':'（通信が要る）')+'</option>';}).join('')+'</select>'
+  else h+='<div class="row-act"><select data-ttsv aria-label="読み上げの声"><option value="-"'+(TTS.sys?' selected':'')+'>端末の設定どおり</option>'+L.map(function(v){var q=ttsQual(v);if(q&&String(v.name).indexOf(q)>=0)q='';return '<option value="'+esc(ttsVid(v))+'"'+(!TTS.sys&&TTS.voice===v?' selected':'')+'>'+esc(v.name)+(q?'（'+q+'）':'')+(best===v?'（おすすめ）':'')+(v.localService?'':'（通信が要る）')+'</option>';}).join('')+'</select>'
     +'<button class="btn small" type="button" data-act="tts-vtest">試しに聞く</button></div>';
-  return h+'<p class="fine">声の質は、端末に入っている読み上げの声で決まります。iPad・iPhone では、端末の設定の「アクセシビリティ」→「読み上げコンテンツ」→「声」→「日本語」で、Kyoko や O-Ren などの「拡張」の声をダウンロードすると自然になります（入れたら、このアプリを開き直して、ここで選んでください）。Android は「Google 音声サービス」の声を使います。</p></section>';
+  return h+'<p class="fine">声の質は、端末に入っている読み上げの声で決まります。iPad・iPhone では、端末の設定の「アクセシビリティ」→「読み上げコンテンツ」→「声」→「日本語」で、Kyoko や O-Ren などの「拡張」の声をダウンロードすると自然になります（入れたら、このアプリを開き直して、ここで選んでください）。一覧に拡張の声が出ないときは「端末の設定どおり」を選び、「試しに聞く」で比べてください（端末の設定で選んだ声で読むことがあります）。Android は「Google 音声サービス」の声を使います。</p></section>';
 }
-function ttsVoiceSet(name){var L=TTS.list||[],v=L.filter(function(x){return x.name===name;})[0];if(!v)return;TTS.voice=v;ttsPrefSet('v',name===(ttsBest(L)||{}).name?'':name);}
+function ttsVoiceSet(id){var L=TTS.list||[];if(id==='-'){TTS.voice=null;TTS.sys=true;ttsPrefSet('v','-');return '端末の設定どおり';}var v=L.filter(function(x){return ttsVid(x)===id;})[0];if(!v)return '';TTS.voice=v;TTS.sys=false;ttsPrefSet('v',v===ttsBest(L)?'':id);var q=ttsQual(v);if(q&&String(v.name).indexOf(q)>=0)q='';return v.name+(q?'（'+q+'）':'');}
 function ttsVoiceTest(){if(TTS.ja===false){toast('この端末には日本語の読み上げの声がありません');return;}ttsStop();TTS.mode='vt';TTS.state='play';ttsSay(['これは読み上げの見本です。中小企業診断士の1次試験は、例年8月に、2日間で行われます。'],function(){if(TTS.mode==='vt'){TTS.mode='';TTS.state='';}});}
 function ttsSplit(t){   // 長い文は「。」（それでも長ければ「、」）で区切り、1回に読む長さを80〜100字に抑える（長いと途中で止まる端末がある）
   t=ttsNorm(t);if(!t)return [];
@@ -3780,12 +3782,13 @@ function ttsSplit(t){   // 長い文は「。」（それでも長ければ「�
 }
 function ttsSay(parts,cb){   // parts を順に読む。読み終えたら cb。止めたとき（ttsStop・ttsHush）は cb を呼ばない
   var g=++TTS.gen,list=[],i=0;
-  parts.forEach(function(t){list=list.concat(ttsSplit(t));});
+  parts.forEach(function(t){var o=typeof t==='object'&&t?t:{t:t},ch=ttsSplit(o.t);ch.forEach(function(x,k){list.push({t:x,pre:k?0:(o.pre||0),rate:o.rate||1});});});   // 区切った最初の文の前にだけ間を置く（v113）
   try{var ss=window.speechSynthesis;if(ss.speaking||ss.pending)ss.cancel();if(ss.paused)ss.resume();}catch(e){}
   var next=function(){
     if(g!==TTS.gen)return;
     if(i>=list.length){TTS.u=null;if(cb)cb();return;}
-    var u=new window.SpeechSynthesisUtterance(list[i++]);u.lang='ja-JP';if(TTS.voice)u.voice=TTS.voice;u.rate=TTS.rate;
+    var it=list[i];if(it.pre>0){var d=it.pre;it.pre=0;setTimeout(function(){if(g===TTS.gen)next();},d);return;}i++;
+    var u=new window.SpeechSynthesisUtterance(it.t);u.lang='ja-JP';if(TTS.voice)u.voice=TTS.voice;u.rate=Math.round(TTS.rate*it.rate*100)/100;
     u.onend=function(){if(g===TTS.gen)setTimeout(next,0);};
     u.onerror=function(e){if(g!==TTS.gen)return;var er=e&&e.error;if(er==='interrupted'||er==='canceled')return;
       if(TTS.voice&&!TTS.voice.localService&&(er==='network'||er==='synthesis-failed'||er==='synthesis-unavailable'||er==='voice-unavailable')){var lv=ttsBest(TTS.list,true);if(lv&&lv!==TTS.voice){TTS.voice=lv;i--;setTimeout(next,0);return;}}   // 通信が要る声が読めなかった：端末の中の声で読み直す（v112）
@@ -3857,7 +3860,9 @@ function rdUnits(){   // 読む順の単位 {el：目立たせる要素, t：読
   root.querySelectorAll('.tx-sec').forEach(function(sec){
     var bl=secBlocks(sec),sid=sec.dataset.id;
     bl.forEach(function(b,bi){
-      var add=function(el,t){t=ttsNorm(t);if(t)U.push({el:el,t:t,sec:sid,b:bi});},tag=b.tagName,cls=b.classList;
+      var add=function(el,t,o){t=ttsNorm(t);if(t)U.push({el:el,t:t,sec:sid,b:bi,pre:(o&&o.pre)||0,rate:(o&&o.rate)||1});},tag=b.tagName,cls=b.classList;
+      if(tag==='H3'){add(b,'ここから、'+b.textContent+'。',{pre:900});return;}   // 要点を強めて読む（v113）：節の頭は言ってから間を置く
+      if(tag==='H4'){add(b,b.textContent+'。',{pre:500});return;}
       if(tag==='UL'||tag==='OL'){Array.prototype.forEach.call(b.children,function(li){add(li,li.textContent);});return;}
       if(tag==='FIGURE'){   // 図は中身を読まない：説明の一文（【図】）か題（aria-label）。表は題だけ
         var sv=b.querySelector('svg'),lab=sv?(sv.getAttribute('aria-label')||((sv.querySelector('title')||{}).textContent)||''):'',nx=bl[bi+1],cap=nx&&nx.classList.contains('tx-figcap')?nx.textContent:'';
@@ -3865,7 +3870,7 @@ function rdUnits(){   // 読む順の単位 {el：目立たせる要素, t：読
         return;
       }
       if(cls.contains('tx-figcap')){var pv=bl[bi-1];if(!pv||pv.tagName!=='FIGURE')add(b,'図：'+b.textContent);return;}   // 図のすぐあとの説明は、図のところで読んだ
-      if(cls.contains('tx-point')||cls.contains('tx-trap')||cls.contains('tx-case')){var lb=b.querySelector('b'),sp=b.querySelector('span');add(b,(lb?lb.textContent+'。':'')+(sp?sp.textContent:b.textContent));return;}
+      if(cls.contains('tx-point')||cls.contains('tx-trap')||cls.contains('tx-case')){var lb=b.querySelector('b'),sp=b.querySelector('span');add(b,(lb?lb.textContent+'。':'')+(sp?sp.textContent:b.textContent),cls.contains('tx-case')?{pre:300}:{pre:700,rate:0.9});return;}   // ポイント・ひっかけ注意は、間を置いて少しゆっくり
       if(tag==='PRE'){add(b,b.textContent.replace(/\n/g,'、'));return;}
       add(b,b.textContent);
     });
@@ -3877,7 +3882,7 @@ function rdTtsPlay(){
   if(TTS.ja===false){toast('この端末には日本語の読み上げの声がありません');return;}
   var U=rdUnits();if(!U.length)return;
   var p=rdPos(),i=0;if(p){for(var k=0;k<U.length;k++){if(U[k].sec===p.sec&&U[k].b>=p.b){i=k;break;}}}
-  ttsStop();TTS.mode='rd';TTS.state='play';TTS.rd={U:U,i:i};ttsWake(true);rdTtsBar();rdTtsGo();
+  ttsStop();TTS.mode='rd';TTS.state='play';TTS.rd={U:U,i:i,go:true};ttsWake(true);rdTtsBar();rdTtsGo();
 }
 function rdTtsGo(){
   var R=TTS.rd;if(TTS.mode!=='rd'||TTS.state!=='play'||!R)return;
@@ -3885,10 +3890,11 @@ function rdTtsGo(){
   var u=R.U[R.i];if(!u.el.isConnected){ttsStop();return;}
   ttsMark(u.el);rtAct();   // 聞いている間は、テキストを読んだ時間の「操作なし」に数えない
   var sc=rdScroll();if(sc){var rr=u.el.getBoundingClientRect(),sr=sc.getBoundingClientRect();if(rr.top<sr.top+8||rr.bottom>sr.bottom-8)rdScrollTo(u.el,72);}
-  ttsSay([u.t],function(){if(TTS.mode!=='rd'||TTS.rd!==R||TTS.state!=='play')return;R.i++;rdTtsGo();});
+  var pre=R.go?0:u.pre;R.go=false;   // 押した直後の1文は間を置かない（iPad などは、押してすぐ読み始めないと読まないことがある）
+  ttsSay([{t:u.t,pre:pre,rate:u.rate}],function(){if(TTS.mode!=='rd'||TTS.rd!==R||TTS.state!=='play')return;R.i++;rdTtsGo();});
 }
 function rdTtsPause(){if(TTS.mode!=='rd'||TTS.state!=='play')return;ttsHush();TTS.state='pause';ttsWake(false);rdTtsBar();}
-function rdTtsResume(){if(TTS.mode!=='rd'||TTS.state!=='pause')return;TTS.state='play';ttsWake(true);rdTtsBar();rdTtsGo();}
+function rdTtsResume(){if(TTS.mode!=='rd'||TTS.state!=='pause')return;TTS.state='play';if(TTS.rd)TTS.rd.go=true;ttsWake(true);rdTtsBar();rdTtsGo();}
 
 /* ----- 操作 ----- */
 document.addEventListener('click',function(ev){
@@ -3920,7 +3926,7 @@ document.addEventListener('click',function(ev){
     case 'tts-vtest':ttsVoiceTest();break;
   }
 });
-document.addEventListener('change',function(ev){var t=ev.target;if(!t||!t.hasAttribute||!t.hasAttribute('data-ttsv'))return;ttsVoiceSet(t.value);toast('読み上げの声を「'+t.value+'」にしました');});
+document.addEventListener('change',function(ev){var t=ev.target;if(!t||!t.hasAttribute||!t.hasAttribute('data-ttsv'))return;var nm=ttsVoiceSet(t.value);if(nm)toast('読み上げの声を「'+nm+'」にしました');});
 document.addEventListener('change',function(ev){var t=ev.target;if(!t||!t.hasAttribute||!t.hasAttribute('data-oxsub'))return;var v=t.value;UI.oxSub=v==='all'||SN[v]?v:'all';lsSet(OX_SUBK,UI.oxSub);render();});
 document.addEventListener('keydown',function(ev){
   var o=UI.ox;if(!o||o.mode!=='card'||$('#oxp').hidden||(UI.reader&&!$('#reader').hidden))return;
